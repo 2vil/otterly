@@ -24,12 +24,12 @@ msgstr "Rejet non géré"
 
 #: src/lib/components/activity_bar.svelte
 msgid "ActivityBar"
-msgstr ""
+msgstr "ActivityBar"
 
 #: src/lib/components/activity_bar.svelte
 #: src/lib/components/activity_bar.svelte
 msgid "ActivityBar__section"
-msgstr ""
+msgstr "ActivityBar__section"
 
 #: src/lib/components/activity_bar.svelte
 #: src/lib/components/activity_bar.svelte
@@ -37,11 +37,11 @@ msgstr ""
 #: src/lib/components/activity_bar.svelte
 #: src/lib/components/activity_bar.svelte
 msgid "ActivityBar__button"
-msgstr ""
+msgstr "ActivityBar__button"
 
 #: src/lib/components/activity_bar.svelte
 msgid "Explorer"
-msgstr ""
+msgstr "Explorateur"
 
 #: src/lib/components/activity_bar.svelte
 #: src/lib/components/activity_bar.svelte
@@ -49,29 +49,29 @@ msgstr ""
 #: src/lib/components/activity_bar.svelte
 #: src/lib/components/activity_bar.svelte
 msgid "ActivityBar__icon"
-msgstr ""
+msgstr "ActivityBar__icon"
 
 #: src/lib/components/activity_bar.svelte
 #: src/lib/components/workspace_layout.svelte
 msgid "Dashboard"
-msgstr ""
+msgstr "Tableau de bord"
 
 #: src/lib/components/activity_bar.svelte
 #: src/lib/components/workspace_layout.svelte
 msgid "Starred"
-msgstr ""
+msgstr "Favoris"
 
 #: src/lib/components/activity_bar.svelte
 #: src/lib/components/help_dialog.svelte
 #: src/lib/components/help_dialog.svelte
 msgid "Help"
-msgstr ""
+msgstr "Aide"
 
 #: src/lib/components/activity_bar.svelte
 #: src/lib/components/settings_dialog.svelte
 #: src/lib/components/settings_dialog.svelte
 msgid "Settings"
-msgstr ""
+msgstr "Paramètres"
 
 #: src/lib/components/checkpoint_dialog.svelte
 #: src/lib/components/create_folder_dialog.svelte
@@ -86,24 +86,24 @@ msgstr ""
 #: src/lib/components/vault_selection_panel.svelte
 #: src/lib/components/virtual_file_tree.svelte
 msgid "Enter"
-msgstr ""
+msgstr "Entrer"
 
 #: src/lib/components/checkpoint_dialog.svelte
 #: src/lib/components/checkpoint_dialog.svelte
 msgid "Create Checkpoint"
-msgstr ""
+msgstr "Créer un point de contrôle"
 
 #: src/lib/components/checkpoint_dialog.svelte
 msgid "Save a snapshot of the current state with a description."
-msgstr ""
+msgstr "Enregistrez un instantané de l'état actuel avec une description."
 
 #: src/lib/components/checkpoint_dialog.svelte
 msgid "CheckpointDialog__field"
-msgstr ""
+msgstr "CheckpointDialog__field"
 
 #: src/lib/components/checkpoint_dialog.svelte
 msgid "What changed?"
-msgstr ""
+msgstr "Qu'est-ce qui a changé ?"
 
 #: src/lib/components/checkpoint_dialog.svelte
 #: src/lib/components/confirm_cross_vault_open_dialog.svelte
@@ -125,42 +125,44 @@ msgstr ""
 #: src/lib/components/settings_dialog.svelte
 #: src/lib/components/tab_close_confirm_dialog.svelte
 msgid "Cancel"
-msgstr ""
+msgstr "Annuler"
 
 #: src/lib/components/checkpoint_dialog.svelte
 #: src/lib/components/create_folder_dialog.svelte
 msgid "Creating..."
-msgstr ""
+msgstr "Création..."
 
 #: src/lib/components/confirm_cross_vault_open_dialog.svelte
 #: src/lib/components/confirm_cross_vault_open_dialog.svelte
 msgid "Switch Vault"
-msgstr ""
+msgstr "Basculer le coffre"
 
 #: src/lib/components/confirm_cross_vault_open_dialog.svelte
 msgid ""
 "Switch to <0/> to open this\n"
 "note?"
 msgstr ""
+"Basculer vers <0/> pour ouvrir cette\n"
+"note ?"
 
 #: src/lib/components/confirm_cross_vault_open_dialog.svelte
 msgid "Switching..."
-msgstr ""
+msgstr "Basculement..."
 
 #: src/lib/components/confirm_vault_switch_dialog.svelte
 #: src/lib/components/tab_close_confirm_dialog.svelte
 msgid "Unsaved Changes"
-msgstr ""
+msgstr "Modifications non enregistrées"
 
 #. 0: note_display
 #: src/lib/components/confirm_vault_switch_dialog.svelte
 msgid "{0} has unsaved changes. Do you want to save before switching vaults?"
-msgstr ""
+msgstr "{0} contient des modifications non enregistrées. Voulez-vous enregistrer avant de basculer les coffres ?"
 
 #: src/lib/components/confirm_vault_switch_dialog.svelte
 #: src/lib/components/tab_close_confirm_dialog.svelte
 msgid "Don't Save"
-msgstr ""
+msgstr "Ne pas enregistrer"
 
 #: src/lib/components/confirm_vault_switch_dialog.svelte
 #: src/lib/components/image_paste_dialog.svelte
@@ -168,45 +170,45 @@ msgstr ""
 #: src/lib/components/save_note_dialog.svelte
 #: src/lib/components/settings_dialog.svelte
 msgid "Saving..."
-msgstr ""
+msgstr "Enregistrement..."
 
 #: src/lib/components/confirm_vault_switch_dialog.svelte
 msgid "Save & Switch"
-msgstr ""
+msgstr "Enregistrer et basculer"
 
 #: src/lib/components/context_rail.svelte
 #: src/lib/components/theme_settings.svelte
 msgid "Links"
-msgstr ""
+msgstr "Liens"
 
 #: src/lib/components/context_rail.svelte
 msgid "ContextRail"
-msgstr ""
+msgstr "ContextRail"
 
 #: src/lib/components/context_rail.svelte
 msgid "ContextRail__tabs"
-msgstr ""
+msgstr "ContextRail__tabs"
 
 #: src/lib/components/context_rail.svelte
 msgid "ContextRail__tab"
-msgstr ""
+msgstr "ContextRail__tab"
 
 #: src/lib/components/context_rail.svelte
 msgid "ContextRail__panel"
-msgstr ""
+msgstr "ContextRail__panel"
 
 #: src/lib/components/create_folder_dialog.svelte
 msgid "New folder"
-msgstr ""
+msgstr "Nouveau dossier"
 
 #. 0: parent_label
 #: src/lib/components/create_folder_dialog.svelte
 msgid "Create in {0}"
-msgstr ""
+msgstr "Créer dans {0}"
 
 #: src/lib/components/create_folder_dialog.svelte
 msgid "Folder name"
-msgstr ""
+msgstr "Nom du dossier"
 
 #: src/lib/components/create_folder_dialog.svelte
 #: src/lib/components/hotkey_recorder_dialog.svelte
@@ -214,33 +216,33 @@ msgstr ""
 #: src/lib/components/save_note_dialog.svelte
 #: src/lib/components/tab_close_confirm_dialog.svelte
 msgid "Save"
-msgstr ""
+msgstr "Enregistrer"
 
 #: src/lib/components/delete_folder_dialog.svelte
 #: src/lib/components/delete_note_dialog.svelte
 msgid "Delete Failed"
-msgstr ""
+msgstr "Suppression échouée"
 
 #: src/lib/components/delete_folder_dialog.svelte
 msgid "Delete Folder"
-msgstr ""
+msgstr "Supprimer le dossier"
 
 #: src/lib/components/delete_folder_dialog.svelte
 #: src/lib/components/rename_folder_dialog.svelte
 msgid "An unknown error occurred"
-msgstr ""
+msgstr "Une erreur inconnue s'est produite"
 
 #: src/lib/components/delete_folder_dialog.svelte
 msgid "Checking contents of <0/>..."
-msgstr ""
+msgstr "Vérification du contenu de <0/>..."
 
 #: src/lib/components/delete_folder_dialog.svelte
 msgid "<0/><1/> This will permanently delete: <2>{0} note{1}{0} subfolder{1}</2>"
-msgstr ""
+msgstr "<0/><1/> Ceci supprimera définitivement: <2>{0} note{1}{0} sous-dossier{1}</2>"
 
 #: src/lib/components/delete_folder_dialog.svelte
-msgid "Are you sure you want to delete the folder <0/>? <1/> <2/> This action cannot be undone."
-msgstr ""
+msgid "Are you sure you want to delete the folder <0/> ? <1/> <2/> This action cannot be undone."
+msgstr "Êtes-vous sûr de vouloir supprimer le dossier <0/> ? <1/> <2/> Cette action ne peut pas être annulée."
 
 #: src/lib/components/delete_folder_dialog.svelte
 #: src/lib/components/delete_note_dialog.svelte
@@ -249,16 +251,16 @@ msgstr ""
 #: src/lib/components/rename_note_dialog.svelte
 #: src/lib/components/save_note_dialog.svelte
 msgid "Retry"
-msgstr ""
+msgstr "Réessayer"
 
 #: src/lib/components/delete_folder_dialog.svelte
 msgid "Loading..."
-msgstr ""
+msgstr "Chargement..."
 
 #: src/lib/components/delete_folder_dialog.svelte
 #: src/lib/components/delete_note_dialog.svelte
 msgid "Deleting..."
-msgstr ""
+msgstr "Suppression..."
 
 #: src/lib/components/delete_folder_dialog.svelte
 #: src/lib/components/delete_note_dialog.svelte
@@ -266,45 +268,45 @@ msgstr ""
 #: src/lib/components/file_tree_row.svelte
 #: src/lib/components/tab_bar.svelte
 msgid "Delete"
-msgstr ""
+msgstr "Supprimer"
 
 #: src/lib/components/delete_note_dialog.svelte
 msgid "Delete Note"
-msgstr ""
+msgstr "Supprimer la note"
 
 #. 0: error
 #: src/lib/components/delete_note_dialog.svelte
 msgid "Failed to delete <0/>: {0}"
-msgstr ""
+msgstr "Échec de la suppression de <0/>: {0}"
 
 #: src/lib/components/delete_note_dialog.svelte
-msgid "Are you sure you want to delete <0/>? This action cannot be undone."
-msgstr ""
+msgid "Are you sure you want to delete <0/> ? This action cannot be undone."
+msgstr "Êtes-vous sûr de vouloir supprimer <0/> ? Cette action ne peut pas être annulée."
 
 #. 0: format_relative_time(last_saved_at, tick)
 #: src/lib/components/editor_status_bar.svelte
 msgid "Saved {0}"
-msgstr ""
+msgstr "Enregistré {0}"
 
 #: src/lib/components/editor_status_bar.svelte
 msgid "StatusBar"
-msgstr ""
+msgstr "StatusBar"
 
 #: src/lib/components/editor_status_bar.svelte
 #: src/lib/components/editor_status_bar.svelte
 msgid "StatusBar__section"
-msgstr ""
+msgstr "StatusBar__section"
 
 #: src/lib/components/editor_status_bar.svelte
 #: src/lib/components/editor_status_bar.svelte
 #: src/lib/components/editor_status_bar.svelte
 msgid "StatusBar__item"
-msgstr ""
+msgstr "StatusBar__item"
 
 #. 0: line ?? "--"; 1: column ?? "--"
 #: src/lib/components/editor_status_bar.svelte
 msgid "Ln {0}, Col {1}"
-msgstr ""
+msgstr "Ln {0}, Col {1}"
 
 #: src/lib/components/editor_status_bar.svelte
 #: src/lib/components/editor_status_bar.svelte
@@ -314,192 +316,192 @@ msgstr ""
 #: src/lib/components/editor_status_bar.svelte
 #: src/lib/components/editor_status_bar.svelte
 msgid "StatusBar__separator"
-msgstr ""
+msgstr "StatusBar__separator"
 
 #. 0: has_note ? word_count : "--"
 #: src/lib/components/editor_status_bar.svelte
 msgid "{0} words"
-msgstr ""
+msgstr "{0} mots"
 
 #. 0: has_note ? line_count : "--"
 #: src/lib/components/editor_status_bar.svelte
 msgid "{0} lines"
-msgstr ""
+msgstr "{0} lignes"
 
 #: src/lib/components/editor_status_bar.svelte
 msgid "StatusBar__item StatusBar__item--saved"
-msgstr ""
+msgstr "StatusBar__item StatusBar__item--saved"
 
 #: src/lib/components/editor_status_bar.svelte
 msgid "StatusBar__item StatusBar__item--indexing"
-msgstr ""
+msgstr "StatusBar__item StatusBar__item--indexing"
 
 #: src/lib/components/editor_status_bar.svelte
 msgid "StatusBar__spinner"
-msgstr ""
+msgstr "StatusBar__spinner"
 
 #. 0: index_progress.indexed; 1: index_progress.total
 #: src/lib/components/editor_status_bar.svelte
 msgid "Indexing {0}/{1}"
-msgstr ""
+msgstr "Indexation {0}/{1}"
 
 #: src/lib/components/editor_status_bar.svelte
 msgid "Indexing..."
-msgstr ""
+msgstr "Indexation..."
 
 #: src/lib/components/editor_status_bar.svelte
 msgid "StatusBar__item StatusBar__item--failed"
-msgstr ""
+msgstr "StatusBar__item StatusBar__item--failed"
 
 #: src/lib/components/editor_status_bar.svelte
 msgid "Index failed"
-msgstr ""
+msgstr "Indexation échouée"
 
 #: src/lib/components/editor_status_bar.svelte
 msgid "StatusBar__item StatusBar__item--completed"
-msgstr ""
+msgstr "StatusBar__item StatusBar__item--completed"
 
 #: src/lib/components/editor_status_bar.svelte
 msgid "Indexed"
-msgstr ""
+msgstr "Indexé"
 
 #: src/lib/components/editor_status_bar.svelte
 msgid "StatusBar__vault-action"
-msgstr ""
+msgstr "StatusBar__vault-action"
 
 #: src/lib/components/editor_status_bar.svelte
 msgid "Switch vault"
-msgstr ""
+msgstr "Basculer le coffre"
 
 #: src/lib/components/editor_status_bar.svelte
 msgid "StatusBar__action"
-msgstr ""
+msgstr "StatusBar__action"
 
 #: src/lib/components/editor_status_bar.svelte
 msgid "Note details"
-msgstr ""
+msgstr "Détails de la note"
 
 #: src/lib/components/file_tree_row.svelte
 msgid "TreeRow"
-msgstr ""
+msgstr "TreeRow"
 
 #: src/lib/components/file_tree_row.svelte
 #: src/lib/components/file_tree_row.svelte
 #: src/lib/components/file_tree_row.svelte
 msgid "TreeRow__toggle"
-msgstr ""
+msgstr "TreeRow__toggle"
 
 #: src/lib/components/file_tree_row.svelte
 msgid "Failed to load folder"
-msgstr ""
+msgstr "Echec du chargement du dossier"
 
 #: src/lib/components/file_tree_row.svelte
 #: src/lib/components/file_tree_row.svelte
 msgid "Retry loading"
-msgstr ""
+msgstr "Redémarrer le chargement"
 
 #: src/lib/components/file_tree_row.svelte
 #: src/lib/components/file_tree_row.svelte
 msgid "TreeRow__icon TreeRow__icon--error"
-msgstr ""
+msgstr "TreeRow__icon TreeRow__icon--error"
 
 #: src/lib/components/file_tree_row.svelte
 msgid "Collapse"
-msgstr ""
+msgstr "Réduire"
 
 #: src/lib/components/file_tree_row.svelte
 msgid "Expand"
-msgstr ""
+msgstr "Développer"
 
 #: src/lib/components/file_tree_row.svelte
 #: src/lib/components/file_tree_row.svelte
 msgid "TreeRow__icon TreeRow__icon--spin"
-msgstr ""
+msgstr "TreeRow__icon TreeRow__icon--spin"
 
 #: src/lib/components/file_tree_row.svelte
 #: src/lib/components/file_tree_row.svelte
 msgid "TreeRow__icon"
-msgstr ""
+msgstr "TreeRow__icon"
 
 #: src/lib/components/file_tree_row.svelte
 #: src/lib/components/file_tree_row.svelte
 msgid "TreeRow__label"
-msgstr ""
+msgstr "TreeRow__label"
 
 #: src/lib/components/file_tree_row.svelte
 #: src/lib/components/file_tree_row.svelte
 msgid "TreeRow__star-icon"
-msgstr ""
+msgstr "TreeRow__star-icon"
 
 #: src/lib/components/file_tree_row.svelte
 msgid "TreeRow__action"
-msgstr ""
+msgstr "TreeRow__action"
 
 #: src/lib/components/file_tree_row.svelte
 msgid "TreeRow__type-icon"
-msgstr ""
+msgstr "TreeRow__type-icon"
 
 #: src/lib/components/file_tree_row.svelte
 msgid "TreeRow TreeRow--load-more"
-msgstr ""
+msgstr "TreeRow TreeRow--load-more"
 
 #: src/lib/components/file_tree_row.svelte
 msgid "Retry loading more"
-msgstr ""
+msgstr "Réessayer le chargement plus"
 
 #: src/lib/components/file_tree_row.svelte
 #: src/lib/components/file_tree_row.svelte
 msgid "TreeRow__label TreeRow__label--muted"
-msgstr ""
+msgstr "TreeRow__label TreeRow__label--muted"
 
 #: src/lib/components/file_tree_row.svelte
 msgid "Failed to load more. Retry."
-msgstr ""
+msgstr "Echec du chargement. Réessayez."
 
 #: src/lib/components/file_tree_row.svelte
 msgid "TreeRow__spacer"
-msgstr ""
+msgstr "TreeRow__spacer"
 
 #: src/lib/components/file_tree_row.svelte
 msgid "Loading more..."
-msgstr ""
+msgstr "Chargement plus..."
 
 #. 0: selection_count
 #. 0: selection_count
 #: src/lib/components/file_tree_row.svelte
 #: src/lib/components/file_tree_row.svelte
 msgid "Unstar {0} items"
-msgstr ""
+msgstr "Retirer {0} éléments des favoris"
 
 #. 0: selection_count
 #. 0: selection_count
 #: src/lib/components/file_tree_row.svelte
 #: src/lib/components/file_tree_row.svelte
 msgid "Star {0} items"
-msgstr ""
+msgstr "Ajouter {0} éléments aux favoris"
 
 #: src/lib/components/file_tree_row.svelte
 #: src/lib/components/vault_dashboard_panel.svelte
 #: src/lib/components/workspace_layout.svelte
 msgid "New Note"
-msgstr ""
+msgstr "Nouvelle note"
 
 #: src/lib/components/file_tree_row.svelte
 #: src/lib/components/workspace_layout.svelte
 msgid "New Folder"
-msgstr ""
+msgstr "Nouveau dossier"
 
 #: src/lib/components/file_tree_row.svelte
 #: src/lib/components/file_tree_row.svelte
 #: src/lib/components/tab_bar.svelte
 msgid "Unstar"
-msgstr ""
+msgstr "Retirer des favoris"
 
 #: src/lib/components/file_tree_row.svelte
 #: src/lib/components/file_tree_row.svelte
 #: src/lib/components/tab_bar.svelte
 msgid "Star"
-msgstr ""
+msgstr "Ajouter aux favoris"
 
 #: src/lib/components/file_tree_row.svelte
 #: src/lib/components/file_tree_row.svelte
@@ -507,666 +509,670 @@ msgstr ""
 #: src/lib/components/rename_note_dialog.svelte
 #: src/lib/components/tab_bar.svelte
 msgid "Rename"
-msgstr ""
+msgstr "Renommer"
 
 #: src/lib/components/filetree_move_conflict_dialog.svelte
 msgid "Move Conflicts Detected"
-msgstr ""
+msgstr "Conflits de déplacement détectés"
 
 #. 0: conflicts.length; 1: destination_label
 #: src/lib/components/filetree_move_conflict_dialog.svelte
 msgid "{0} item(s) already exist in {1}."
-msgstr ""
+msgstr "{0} élément(s) existe(nt) déjà dans {1}."
 
 #: src/lib/components/filetree_move_conflict_dialog.svelte
 msgid "Skip Conflicts"
-msgstr ""
+msgstr "Ignorer les conflits"
 
 #: src/lib/components/filetree_move_conflict_dialog.svelte
 msgid "Overwrite All"
-msgstr ""
+msgstr "Tout remplacer"
 
 #: src/lib/components/find_in_file_bar.svelte
 msgid "No results"
-msgstr ""
+msgstr "Aucun résultat"
 
 #: src/lib/components/find_in_file_bar.svelte
 #: src/lib/components/hotkey_recorder_dialog.svelte
 #: src/lib/components/vault_selection_panel.svelte
 msgid "Escape"
-msgstr ""
+msgstr "Echapper"
 
 #: src/lib/components/find_in_file_bar.svelte
 msgid "FindInFileBar"
-msgstr ""
+msgstr "FindInFileBar"
 
 #: src/lib/components/find_in_file_bar.svelte
 msgid "FindInFileBar__input"
-msgstr ""
+msgstr "FindInFileBar__input"
 
 #: src/lib/components/find_in_file_bar.svelte
 msgid "Find in file..."
-msgstr ""
+msgstr "Chercher dans le fichier..."
 
 #: src/lib/components/find_in_file_bar.svelte
 msgid "FindInFileBar__count"
-msgstr ""
+msgstr "FindInFileBar__count"
 
 #: src/lib/components/find_in_file_bar.svelte
 #: src/lib/components/find_in_file_bar.svelte
 msgid "FindInFileBar__nav"
-msgstr ""
+msgstr "FindInFileBar__nav"
 
 #: src/lib/components/find_in_file_bar.svelte
 msgid "FindInFileBar__close"
-msgstr ""
+msgstr "FindInFileBar__close"
 
 #: src/lib/components/git_diff_view.svelte
 msgid "DiffView"
-msgstr ""
+msgstr "DiffView"
 
 #: src/lib/components/git_diff_view.svelte
 msgid "DiffView__hunk"
-msgstr ""
+msgstr "DiffView__hunk"
 
 #: src/lib/components/git_diff_view.svelte
 msgid "DiffView__header"
-msgstr ""
+msgstr "DiffView__header"
 
 #: src/lib/components/git_diff_view.svelte
 msgid "DiffView__line"
-msgstr ""
+msgstr "DiffView__line"
 
 #: src/lib/components/git_diff_view.svelte
 msgid "DiffView__gutter DiffView__gutter--old"
-msgstr ""
+msgstr "DiffView__gutter DiffView__gutter--old"
 
 #: src/lib/components/git_diff_view.svelte
 msgid "DiffView__gutter DiffView__gutter--new"
-msgstr ""
+msgstr "DiffView__gutter DiffView__gutter--new"
 
 #: src/lib/components/git_diff_view.svelte
 msgid "DiffView__content"
-msgstr ""
+msgstr "DiffView__content"
 
 #: src/lib/components/git_diff_view.svelte
 msgid "DiffView DiffView--empty"
-msgstr ""
+msgstr "DiffView DiffView--empty"
 
 #: src/lib/components/git_diff_view.svelte
 msgid "DiffView__placeholder"
-msgstr ""
+msgstr "DiffView__placeholder"
 
 #: src/lib/components/git_diff_view.svelte
 msgid "No changes to display"
-msgstr ""
+msgstr "Aucune modification à afficher"
 
 #: src/lib/components/git_status_widget.svelte
 msgid "Committing..."
-msgstr ""
+msgstr "Validation..."
 
 #: src/lib/components/git_status_widget.svelte
 msgid "Pushing..."
-msgstr ""
+msgstr "Envoi..."
 
 #: src/lib/components/git_status_widget.svelte
 msgid "Pulling..."
-msgstr ""
+msgstr "Extraction..."
 
 #: src/lib/components/git_status_widget.svelte
 msgid "Error"
-msgstr ""
+msgstr "Erreur"
 
 #: src/lib/components/git_status_widget.svelte
 msgid "GitStatusWidget"
-msgstr ""
+msgstr "GitStatusWidget"
 
 #. 0: branch; 1: is_dirty ? ' (modified)' : ''
 #: src/lib/components/git_status_widget.svelte
 msgid "Git status: {0}{1}"
-msgstr ""
+msgstr "État Git: {0}{1}"
 
 #: src/lib/components/git_status_widget.svelte
 msgid "GitStatusWidget__icon"
-msgstr ""
+msgstr "GitStatusWidget__icon"
 
 #: src/lib/components/git_status_widget.svelte
 msgid "GitStatusWidget__branch"
-msgstr ""
+msgstr "GitStatusWidget__branch"
 
 #: src/lib/components/git_status_widget.svelte
 msgid "GitStatusWidget__indicator"
-msgstr ""
+msgstr "GitStatusWidget__indicator"
 
 #: src/lib/components/git_status_widget.svelte
 msgid "GitStatusWidget__state"
-msgstr ""
+msgstr "GitStatusWidget__state"
 
 #: src/lib/components/git_status_widget.svelte
 msgid "GitStatusWidget__badge"
-msgstr ""
+msgstr "GitStatusWidget__badge"
 
 #: src/lib/components/help_dialog.svelte
 msgid "Shortcuts"
-msgstr ""
+msgstr "Raccourcis"
 
 #: src/lib/components/help_dialog.svelte
 msgid "Markdown"
-msgstr ""
+msgstr "Markdown"
 
 #: src/lib/components/help_dialog.svelte
 #: src/lib/components/hotkeys_panel.svelte
 msgid "General"
-msgstr ""
+msgstr "Général"
 
 #: src/lib/components/help_dialog.svelte
 #: src/lib/components/hotkeys_panel.svelte
 msgid "Navigation"
-msgstr ""
+msgstr "Navigation"
 
 #: src/lib/components/help_dialog.svelte
 #: src/lib/components/hotkeys_panel.svelte
 msgid "Tabs"
-msgstr ""
+msgstr "Onglets"
 
 #: src/lib/components/help_dialog.svelte
 #: src/lib/components/hotkeys_panel.svelte
 msgid "Editing"
-msgstr ""
+msgstr "Édition"
 
 #: src/lib/components/help_dialog.svelte
 #: src/lib/components/hotkeys_panel.svelte
 #: src/lib/components/settings_dialog.svelte
 #: src/lib/components/settings_dialog.svelte
 msgid "Git"
-msgstr ""
+msgstr "Git"
 
 #: src/lib/components/help_dialog.svelte
 msgid "HelpDialog"
-msgstr ""
+msgstr "HelpDialog"
 
 #: src/lib/components/help_dialog.svelte
 msgid "Keyboard shortcuts and markdown syntax"
-msgstr ""
+msgstr "Raccourcis clavier et syntaxe markdown"
 
 #: src/lib/components/help_dialog.svelte
 msgid "HelpDialog__panels"
-msgstr ""
+msgstr "HelpDialog__panels"
 
 #: src/lib/components/help_dialog.svelte
 msgid "HelpDialog__nav"
-msgstr ""
+msgstr "HelpDialog__nav"
 
 #: src/lib/components/help_dialog.svelte
 msgid "HelpDialog__nav-header"
-msgstr ""
+msgstr "HelpDialog__nav-header"
 
 #: src/lib/components/help_dialog.svelte
 msgid "HelpDialog__nav-item"
-msgstr ""
+msgstr "HelpDialog__nav-item"
 
 #: src/lib/components/help_dialog.svelte
 msgid "HelpDialog__content"
-msgstr ""
+msgstr "HelpDialog__content"
 
 #: src/lib/components/help_dialog.svelte
 #: src/lib/components/help_dialog.svelte
 msgid "HelpDialog__content-header"
-msgstr ""
+msgstr "HelpDialog__content-header"
 
 #: src/lib/components/help_dialog.svelte
 msgid "Keyboard Shortcuts"
-msgstr ""
+msgstr "Raccourcis clavier"
 
 #: src/lib/components/help_dialog.svelte
 #: src/lib/components/help_dialog.svelte
 msgid "HelpDialog__search-wrapper"
-msgstr ""
+msgstr "HelpDialog__search-wrapper"
 
 #: src/lib/components/help_dialog.svelte
 #: src/lib/components/help_dialog.svelte
 msgid "HelpDialog__search-icon"
-msgstr ""
+msgstr "HelpDialog__search-icon"
 
 #: src/lib/components/help_dialog.svelte
 msgid "Filter shortcuts..."
-msgstr ""
+msgstr "Filtrer les raccourcis..."
 
 #: src/lib/components/help_dialog.svelte
 #: src/lib/components/help_dialog.svelte
 msgid "HelpDialog__search"
-msgstr ""
+msgstr "HelpDialog__search"
 
 #: src/lib/components/help_dialog.svelte
 msgid "HelpDialog__shortcut-list"
-msgstr ""
+msgstr "HelpDialog__shortcut-list"
 
 #: src/lib/components/help_dialog.svelte
 #: src/lib/components/help_dialog.svelte
 msgid "HelpDialog__section"
-msgstr ""
+msgstr "HelpDialog__section"
 
 #: src/lib/components/help_dialog.svelte
 #: src/lib/components/help_dialog.svelte
 msgid "HelpDialog__section-header"
-msgstr ""
+msgstr "HelpDialog__section-header"
 
 #: src/lib/components/help_dialog.svelte
 #: src/lib/components/help_dialog.svelte
 msgid "HelpDialog__section-content"
-msgstr ""
+msgstr "HelpDialog__section-content"
 
 #: src/lib/components/help_dialog.svelte
 #: src/lib/components/help_dialog.svelte
 msgid "HelpDialog__shortcut-row"
-msgstr ""
+msgstr "HelpDialog__shortcut-row"
 
 #: src/lib/components/help_dialog.svelte
 #: src/lib/components/help_dialog.svelte
 msgid "HelpDialog__shortcut-label"
-msgstr ""
+msgstr "HelpDialog__shortcut-label"
 
 #: src/lib/components/help_dialog.svelte
 msgid "HelpDialog__unbound"
-msgstr ""
+msgstr "HelpDialog__unbound"
 
 #: src/lib/components/help_dialog.svelte
 #: src/lib/components/hotkey_recorder_dialog.svelte
 #: src/lib/components/hotkeys_panel.svelte
 msgid "Not bound"
-msgstr ""
+msgstr "Non lié"
 
 #: src/lib/components/help_dialog.svelte
 msgid "Editor"
-msgstr ""
+msgstr "Éditeur"
 
 #: src/lib/components/help_dialog.svelte
 #: src/lib/components/help_dialog.svelte
 msgid "HelpDialog__empty"
-msgstr ""
+msgstr "HelpDialog__empty"
 
 #. 0: search_query
 #: src/lib/components/help_dialog.svelte
 msgid "No shortcuts matching \"{0}\""
-msgstr ""
+msgstr "Aucun raccourci correspondant à \"{0}\""
 
 #: src/lib/components/help_dialog.svelte
 msgid "Markdown Syntax"
-msgstr ""
+msgstr "Syntaxe Markdown"
 
 #: src/lib/components/help_dialog.svelte
 msgid "Filter syntax..."
-msgstr ""
+msgstr "Filtrer la syntaxe..."
 
 #: src/lib/components/help_dialog.svelte
 msgid "HelpDialog__markdown-list"
-msgstr ""
+msgstr "HelpDialog__markdown-list"
 
 #: src/lib/components/help_dialog.svelte
 msgid "HelpDialog__markdown-row"
-msgstr ""
+msgstr "HelpDialog__markdown-row"
 
 #: src/lib/components/help_dialog.svelte
 msgid "HelpDialog__markdown-label"
-msgstr ""
+msgstr "HelpDialog__markdown-label"
 
 #. 0: search_query
 #: src/lib/components/help_dialog.svelte
 msgid "No syntax matching \"{0}\""
-msgstr ""
+msgstr "Aucune syntaxe correspondant à \"{0}\""
 
 #: src/lib/components/hotkey_key.svelte
 msgid "HotkeyKey"
-msgstr ""
+msgstr "HotkeyKey"
 
 #: src/lib/components/hotkey_key.svelte
 msgid "HotkeyKey__kbd"
-msgstr ""
+msgstr "HotkeyKey__kbd"
 
 #: src/lib/components/hotkey_key.svelte
 msgid "HotkeyKey__separator"
-msgstr ""
+msgstr "HotkeyKey__separator"
 
 #: src/lib/components/hotkey_recorder_dialog.svelte
 msgid "Control"
-msgstr ""
+msgstr "Contrôle"
 
 #: src/lib/components/hotkey_recorder_dialog.svelte
 msgid "Meta"
-msgstr ""
+msgstr "Méta"
 
 #: src/lib/components/hotkey_recorder_dialog.svelte
 msgid "Alt"
-msgstr ""
+msgstr "Alt"
 
 #: src/lib/components/hotkey_recorder_dialog.svelte
 msgid "Shift"
-msgstr ""
+msgstr "Maj"
 
 #: src/lib/components/hotkey_recorder_dialog.svelte
 msgid "CapsLock"
-msgstr ""
+msgstr "Verr. Maj."
 
 #: src/lib/components/hotkey_recorder_dialog.svelte
 msgid "Invalid hotkey"
-msgstr ""
+msgstr "Raccourci invalide"
 
 #: src/lib/components/hotkey_recorder_dialog.svelte
 msgid "This key is reserved by the system"
-msgstr ""
+msgstr "Cette clé est réservée par le système"
 
 #: src/lib/components/hotkey_recorder_dialog.svelte
 msgid "HotkeyRecorder"
-msgstr ""
+msgstr "HotkeyRecorder"
 
 #: src/lib/components/hotkey_recorder_dialog.svelte
 msgid "Edit Hotkey"
-msgstr ""
+msgstr "Éditer le raccourci"
 
 #: src/lib/components/hotkey_recorder_dialog.svelte
 msgid ""
 "Press a key combination to set the hotkey, or click \"Record\" to start\n"
 "listening."
 msgstr ""
+"Appuyez sur une combinaison de touches pour définir le raccourci, ou cliquez sur \"Enregistrer\" pour commencer\n"
+"l'écoute."
 
 #: src/lib/components/hotkey_recorder_dialog.svelte
 msgid "HotkeyRecorder__body"
-msgstr ""
+msgstr "HotkeyRecorder__body"
 
 #: src/lib/components/hotkey_recorder_dialog.svelte
 msgid "HotkeyRecorder__capture"
-msgstr ""
+msgstr "HotkeyRecorder__capture"
 
 #: src/lib/components/hotkey_recorder_dialog.svelte
 msgid "Hotkey capture area"
-msgstr ""
+msgstr "Zone de capture du raccourci"
 
 #: src/lib/components/hotkey_recorder_dialog.svelte
 msgid "HotkeyRecorder__recording-label"
-msgstr ""
+msgstr "HotkeyRecorder__recording-label"
 
 #: src/lib/components/hotkey_recorder_dialog.svelte
 msgid "Press a key combination..."
-msgstr ""
+msgstr "Appuyez sur une combinaison de touches..."
 
 #: src/lib/components/hotkey_recorder_dialog.svelte
 msgid "HotkeyRecorder__empty"
-msgstr ""
+msgstr "HotkeyRecorder__empty"
 
 #: src/lib/components/hotkey_recorder_dialog.svelte
 msgid "HotkeyRecorder__error"
-msgstr ""
+msgstr "HotkeyRecorder__error"
 
 #: src/lib/components/hotkey_recorder_dialog.svelte
 msgid "HotkeyRecorder__conflict"
-msgstr ""
+msgstr "HotkeyRecorder__conflict"
 
 #: src/lib/components/hotkey_recorder_dialog.svelte
 msgid "HotkeyRecorder__conflict-text"
-msgstr ""
+msgstr "HotkeyRecorder__conflict-text"
 
 #: src/lib/components/hotkey_recorder_dialog.svelte
 msgid ""
 "This key is already assigned to <0/>. Saving will unbind it\n"
 "from that action."
 msgstr ""
+"Cette clé est déjà assignée à <0/>. L'enregistrement la dissociera\n"
+"de cette action."
 
 #: src/lib/components/hotkey_recorder_dialog.svelte
 msgid "Record New Key"
-msgstr ""
+msgstr "Enregistrer une nouvelle clé"
 
 #: src/lib/components/hotkey_recorder_dialog.svelte
 msgid "HotkeyRecorder__footer"
-msgstr ""
+msgstr "HotkeyRecorder__footer"
 
 #: src/lib/components/hotkeys_panel.svelte
 msgid "HotkeysPanel"
-msgstr ""
+msgstr "HotkeysPanel"
 
 #: src/lib/components/hotkeys_panel.svelte
 msgid "HotkeysPanel__toolbar"
-msgstr ""
+msgstr "HotkeysPanel__toolbar"
 
 #: src/lib/components/hotkeys_panel.svelte
 msgid "HotkeysPanel__search-wrapper"
-msgstr ""
+msgstr "HotkeysPanel__search-wrapper"
 
 #: src/lib/components/hotkeys_panel.svelte
 msgid "HotkeysPanel__search-icon"
-msgstr ""
+msgstr "HotkeysPanel__search-icon"
 
 #: src/lib/components/hotkeys_panel.svelte
 msgid "Filter hotkeys..."
-msgstr ""
+msgstr "Filtrer les raccourcis..."
 
 #: src/lib/components/hotkeys_panel.svelte
 msgid "HotkeysPanel__search"
-msgstr ""
+msgstr "HotkeysPanel__search"
 
 #: src/lib/components/hotkeys_panel.svelte
 msgid "HotkeysPanel__reset-all transition-colors"
-msgstr ""
+msgstr "HotkeysPanel__reset-all transition-colors"
 
 #: src/lib/components/hotkeys_panel.svelte
 msgid "<0/> Reset All"
-msgstr ""
+msgstr "<0/> Réinitialiser tout"
 
 #: src/lib/components/hotkeys_panel.svelte
 msgid "HotkeysPanel__list"
-msgstr ""
+msgstr "HotkeysPanel__list"
 
 #: src/lib/components/hotkeys_panel.svelte
 msgid "HotkeysPanel__section"
-msgstr ""
+msgstr "HotkeysPanel__section"
 
 #: src/lib/components/hotkeys_panel.svelte
 msgid "HotkeysPanel__section-header"
-msgstr ""
+msgstr "HotkeysPanel__section-header"
 
 #: src/lib/components/hotkeys_panel.svelte
 msgid "HotkeysPanel__section-content"
-msgstr ""
+msgstr "HotkeysPanel__section-content"
 
 #: src/lib/components/hotkeys_panel.svelte
 msgid "HotkeysPanel__row"
-msgstr ""
+msgstr "HotkeysPanel__row"
 
 #: src/lib/components/hotkeys_panel.svelte
 msgid "HotkeysPanel__label-group"
-msgstr ""
+msgstr "HotkeysPanel__label-group"
 
 #: src/lib/components/hotkeys_panel.svelte
 msgid "HotkeysPanel__label"
-msgstr ""
+msgstr "HotkeysPanel__label"
 
 #: src/lib/components/hotkeys_panel.svelte
 msgid "HotkeysPanel__conflict-icon"
-msgstr ""
+msgstr "HotkeysPanel__conflict-icon"
 
 #: src/lib/components/hotkeys_panel.svelte
 msgid "HotkeysPanel__description"
-msgstr ""
+msgstr "HotkeysPanel__description"
 
 #: src/lib/components/hotkeys_panel.svelte
 msgid "HotkeysPanel__controls"
-msgstr ""
+msgstr "HotkeysPanel__controls"
 
 #: src/lib/components/hotkeys_panel.svelte
 #: src/lib/components/hotkeys_panel.svelte
 msgid "HotkeysPanel__icon-btn"
-msgstr ""
+msgstr "HotkeysPanel__icon-btn"
 
 #: src/lib/components/hotkeys_panel.svelte
 #: src/lib/components/theme_settings.svelte
 msgid "Reset to default"
-msgstr ""
+msgstr "Réinitialiser par défaut"
 
 #: src/lib/components/hotkeys_panel.svelte
 msgid "Clear hotkey"
-msgstr ""
+msgstr "Effacer le raccourci"
 
 #: src/lib/components/hotkeys_panel.svelte
 msgid "HotkeysPanel__key-btn"
-msgstr ""
+msgstr "HotkeysPanel__key-btn"
 
 #: src/lib/components/hotkeys_panel.svelte
 msgid "Click to change hotkey"
-msgstr ""
+msgstr "Cliquez pour modifier le raccourci"
 
 #: src/lib/components/hotkeys_panel.svelte
 msgid "HotkeysPanel__unbound"
-msgstr ""
+msgstr "HotkeysPanel__unbound"
 
 #: src/lib/components/hotkeys_panel.svelte
 msgid "HotkeysPanel__empty"
-msgstr ""
+msgstr "HotkeysPanel__empty"
 
 #. 0: search_query
 #: src/lib/components/hotkeys_panel.svelte
 msgid "No hotkeys matching \"{0}\""
-msgstr ""
+msgstr "Aucun raccourci correspondant à \"{0}\""
 
 #: src/lib/components/image_paste_dialog.svelte
 #: src/lib/components/save_note_dialog.svelte
 msgid "Save Failed"
-msgstr ""
+msgstr "L'enregistrement a échoué"
 
 #: src/lib/components/image_paste_dialog.svelte
 msgid "Save Image"
-msgstr ""
+msgstr "Enregistrer l'image"
 
 #. 0: error
 #: src/lib/components/image_paste_dialog.svelte
 msgid "Failed to save image: {0}"
-msgstr ""
+msgstr "Echec de l'enregistrement de l'image: {0}"
 
 #: src/lib/components/image_paste_dialog.svelte
 msgid "Enter a filename for the image."
-msgstr ""
+msgstr "Entrez un nom de fichier pour l'image."
 
 #: src/lib/components/image_paste_dialog.svelte
 msgid "Pasted content preview"
-msgstr ""
+msgstr "Aperçu du contenu collé"
 
 #: src/lib/components/image_paste_dialog.svelte
 msgid "Size:"
-msgstr ""
+msgstr "Taille:"
 
 #: src/lib/components/image_paste_dialog.svelte
 #: src/lib/components/rename_folder_dialog.svelte
 #: src/lib/components/rename_note_dialog.svelte
 msgid "Location:"
-msgstr ""
+msgstr "Emplacement:"
 
 #: src/lib/components/link_item.svelte
 msgid "LinkItem"
-msgstr ""
+msgstr "LinkItem"
 
 #: src/lib/components/link_item.svelte
 msgid "LinkItem__icon"
-msgstr ""
+msgstr "LinkItem__icon"
 
 #: src/lib/components/link_item.svelte
 msgid "LinkItem__text"
-msgstr ""
+msgstr "LinkItem__text"
 
 #: src/lib/components/link_item.svelte
 msgid "LinkItem__titleRow"
-msgstr ""
+msgstr "LinkItem__titleRow"
 
 #: src/lib/components/link_item.svelte
 msgid "LinkItem__title"
-msgstr ""
+msgstr "LinkItem__title"
 
 #: src/lib/components/link_item.svelte
 msgid "LinkItem__meta"
-msgstr ""
+msgstr "LinkItem__meta"
 
 #: src/lib/components/link_item.svelte
 msgid "LinkItem__path"
-msgstr ""
+msgstr "LinkItem__path"
 
 #: src/lib/components/link_section.svelte
 msgid "LinkSection"
-msgstr ""
+msgstr "LinkSection"
 
 #: src/lib/components/link_section.svelte
 msgid "LinkSection__header"
-msgstr ""
+msgstr "LinkSection__header"
 
 #: src/lib/components/link_section.svelte
 msgid "LinkSection__chevron"
-msgstr ""
+msgstr "LinkSection__chevron"
 
 #: src/lib/components/link_section.svelte
 msgid "LinkSection__label"
-msgstr ""
+msgstr "LinkSection__label"
 
 #: src/lib/components/link_section.svelte
 msgid "LinkSection__count"
-msgstr ""
+msgstr "LinkSection__count"
 
 #: src/lib/components/link_section.svelte
 msgid "LinkSection__content"
-msgstr ""
+msgstr "LinkSection__content"
 
 #: src/lib/components/links_panel.svelte
 msgid "LinksPanel"
-msgstr ""
+msgstr "LinksPanel"
 
 #: src/lib/components/links_panel.svelte
 msgid "Backlinks"
-msgstr ""
+msgstr "Rétroliens"
 
 #: src/lib/components/links_panel.svelte
 #: src/lib/components/links_panel.svelte
 msgid "LinksPanel__loading"
-msgstr ""
+msgstr "LinksPanel__loading"
 
 #: src/lib/components/links_panel.svelte
 msgid "Loading backlinks..."
-msgstr ""
+msgstr "Chargement des rétroliens..."
 
 #: src/lib/components/links_panel.svelte
 #: src/lib/components/links_panel.svelte
 msgid "LinksPanel__error"
-msgstr ""
+msgstr "LinksPanel__error"
 
 #: src/lib/components/links_panel.svelte
 msgid "Backlinks unavailable"
-msgstr ""
+msgstr "Rétroliens indisponibles"
 
 #: src/lib/components/links_panel.svelte
 #: src/lib/components/links_panel.svelte
 #: src/lib/components/links_panel.svelte
 #: src/lib/components/links_panel.svelte
 msgid "LinksPanel__empty"
-msgstr ""
+msgstr "LinksPanel__empty"
 
 #: src/lib/components/links_panel.svelte
 msgid "No backlinks"
-msgstr ""
+msgstr "Pas de rétroliens"
 
 #: src/lib/components/links_panel.svelte
 msgid "Outlinks"
-msgstr ""
+msgstr "Liens sortants"
 
 #: src/lib/components/links_panel.svelte
 msgid "No outlinks"
-msgstr ""
+msgstr "Pas de liens sortants"
 
 #: src/lib/components/links_panel.svelte
 #: src/lib/components/omnibar.svelte
 msgid "Planned"
-msgstr ""
+msgstr "Planifiés"
 
 #: src/lib/components/links_panel.svelte
 msgid "Loading planned notes..."
-msgstr ""
+msgstr "Chargement des notes planifiées..."
 
 #: src/lib/components/links_panel.svelte
 msgid "Planned notes unavailable"
-msgstr ""
+msgstr "Notes planifiées indisponibles"
 
 #: src/lib/components/links_panel.svelte
 msgid "No planned notes"
@@ -1174,23 +1180,23 @@ msgstr ""
 
 #: src/lib/components/links_panel.svelte
 msgid "External"
-msgstr ""
+msgstr "Externe"
 
 #: src/lib/components/links_panel.svelte
 msgid "No external links"
-msgstr ""
+msgstr "Aucun lien externe"
 
 #: src/lib/components/note_details_dialog.svelte
 msgid "Note Details"
-msgstr ""
+msgstr "Détails de la note"
 
 #: src/lib/components/note_details_dialog.svelte
 msgid "Information about the current note"
-msgstr ""
+msgstr "Informations sur la note actuelle"
 
 #: src/lib/components/note_details_dialog.svelte
 msgid "NoteDetailsDialog__grid"
-msgstr ""
+msgstr "NoteDetailsDialog__grid"
 
 #: src/lib/components/note_details_dialog.svelte
 #: src/lib/components/note_details_dialog.svelte
@@ -1199,7 +1205,7 @@ msgstr ""
 #: src/lib/components/note_details_dialog.svelte
 #: src/lib/components/note_details_dialog.svelte
 msgid "NoteDetailsDialog__row"
-msgstr ""
+msgstr "NoteDetailsDialog__row"
 
 #: src/lib/components/note_details_dialog.svelte
 #: src/lib/components/note_details_dialog.svelte
@@ -1208,11 +1214,11 @@ msgstr ""
 #: src/lib/components/note_details_dialog.svelte
 #: src/lib/components/note_details_dialog.svelte
 msgid "NoteDetailsDialog__label"
-msgstr ""
+msgstr "NoteDetailsDialog__label"
 
 #: src/lib/components/note_details_dialog.svelte
 msgid "Title"
-msgstr ""
+msgstr "Titre"
 
 #: src/lib/components/note_details_dialog.svelte
 #: src/lib/components/note_details_dialog.svelte
@@ -1220,33 +1226,33 @@ msgstr ""
 #: src/lib/components/note_details_dialog.svelte
 #: src/lib/components/note_details_dialog.svelte
 msgid "NoteDetailsDialog__value"
-msgstr ""
+msgstr "NoteDetailsDialog__value"
 
 #: src/lib/components/note_details_dialog.svelte
 #: src/lib/components/vault_dashboard_dialog.svelte
 #: src/lib/components/vault_dashboard_panel.svelte
 msgid "Path"
-msgstr ""
+msgstr "Chemin"
 
 #: src/lib/components/note_details_dialog.svelte
 msgid "NoteDetailsDialog__value NoteDetailsDialog__value--mono"
-msgstr ""
+msgstr "NoteDetailsDialog__value NoteDetailsDialog__value--mono"
 
 #: src/lib/components/note_details_dialog.svelte
 msgid "Size"
-msgstr ""
+msgstr "Taille"
 
 #: src/lib/components/note_details_dialog.svelte
 msgid "Modified"
-msgstr ""
+msgstr "Modifié"
 
 #: src/lib/components/note_details_dialog.svelte
 msgid "Words"
-msgstr ""
+msgstr "Mots"
 
 #: src/lib/components/note_details_dialog.svelte
 msgid "Lines"
-msgstr ""
+msgstr "Lignes"
 
 #: src/lib/components/note_details_dialog.svelte
 #: src/lib/components/ui/dialog/dialog-content.svelte
@@ -1255,190 +1261,190 @@ msgstr ""
 #: src/lib/components/vault_selection_panel.svelte
 #: src/lib/components/version_history_dialog.svelte
 msgid "Close"
-msgstr ""
+msgstr "Fermer"
 
 #: src/lib/components/note_editor.svelte
 msgid "NoteEditor"
-msgstr ""
+msgstr "NoteEditor"
 
 #: src/lib/components/note_editor.svelte
 msgid "NoteEditor__content"
-msgstr ""
+msgstr "NoteEditor__content"
 
 #: src/lib/components/note_editor.svelte
 msgid "NoteEditor__empty"
-msgstr ""
+msgstr "NoteEditor__empty"
 
 #: src/lib/components/note_editor.svelte
 msgid "NoteEditor__empty-content"
-msgstr ""
+msgstr "NoteEditor__empty-content"
 
 #: src/lib/components/note_editor.svelte
 msgid "NoteEditor__empty-icon"
-msgstr ""
+msgstr "NoteEditor__empty-icon"
 
 #: src/lib/components/note_editor.svelte
 msgid "NoteEditor__empty-title"
-msgstr ""
+msgstr "NoteEditor__empty-title"
 
 #: src/lib/components/note_editor.svelte
 msgid "No note open"
-msgstr ""
+msgstr "Aucune note ouverte"
 
 #: src/lib/components/note_editor.svelte
 msgid "NoteEditor__empty-hint"
-msgstr ""
+msgstr "NoteEditor__empty-hint"
 
 #: src/lib/components/note_editor.svelte
 msgid "Select a note from the sidebar or create a new one"
-msgstr ""
+msgstr "Sélectionnez une note dans la barre latérale ou créez-en une nouvelle"
 
 #: src/lib/components/note_editor.svelte
 msgid "NoteEditor__empty-actions"
-msgstr ""
+msgstr "NoteEditor__empty-actions"
 
 #: src/lib/components/note_editor.svelte
 #: src/lib/components/vault_dashboard_dialog.svelte
 msgid "<0/> New Note"
-msgstr ""
+msgstr "<0/> Nouvelle note"
 
 #: src/lib/components/note_editor.svelte
 msgid "NoteEditor__empty-shortcut-label"
-msgstr ""
+msgstr "NoteEditor__empty-shortcut-label"
 
 #: src/lib/components/note_editor.svelte
 msgid "or press"
-msgstr ""
+msgstr "ou appuyez sur"
 
 #: src/lib/components/rename_folder_dialog.svelte
 #: src/lib/components/rename_note_dialog.svelte
 msgid "Rename Failed"
-msgstr ""
+msgstr "Renommage échoué"
 
 #: src/lib/components/rename_folder_dialog.svelte
 msgid "Rename Folder"
-msgstr ""
+msgstr "Renommer le dossier"
 
 #: src/lib/components/rename_folder_dialog.svelte
 msgid "Enter a new name for the folder."
-msgstr ""
+msgstr "Entrez un nouveau nom pour le dossier."
 
 #: src/lib/components/rename_folder_dialog.svelte
 #: src/lib/components/rename_note_dialog.svelte
 #: src/lib/components/rename_note_dialog.svelte
 msgid "Renaming..."
-msgstr ""
+msgstr "Renommage..."
 
 #: src/lib/components/omnibar.svelte
 msgid "Tab"
-msgstr ""
+msgstr "Onglet"
 
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar"
-msgstr ""
+msgstr "Omnibar"
 
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__search"
-msgstr ""
+msgstr "Omnibar__search"
 
 #: src/lib/components/omnibar.svelte
 msgid "Search across all vaults..."
-msgstr ""
+msgstr "Rechercher dans tous les coffres..."
 
 #: src/lib/components/omnibar.svelte
 msgid "Search notes, commands, settings..."
-msgstr ""
+msgstr "Rechercher les notes, commandes, paramètres..."
 
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__spinner"
-msgstr ""
+msgstr "Omnibar__spinner"
 
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__scope"
-msgstr ""
+msgstr "Omnibar__scope"
 
 #: src/lib/components/omnibar.svelte
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__scope-btn"
-msgstr ""
+msgstr "Omnibar__scope-btn"
 
 #: src/lib/components/omnibar.svelte
 msgid "Current Vault"
-msgstr ""
+msgstr "Coffre actuel"
 
 #: src/lib/components/omnibar.svelte
 msgid "<0/> All Vaults"
-msgstr ""
+msgstr "<0/> Tous les coffres"
 
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__scope-hint"
-msgstr ""
+msgstr "Omnibar__scope-hint"
 
 #: src/lib/components/omnibar.svelte
 msgid "<0>Tab</0> to switch"
-msgstr ""
+msgstr "<0>Onglet</0> pour basculer"
 
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__list"
-msgstr ""
+msgstr "Omnibar__list"
 
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__vault-facet"
-msgstr ""
+msgstr "Omnibar__vault-facet"
 
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__vault-facet-header"
-msgstr ""
+msgstr "Omnibar__vault-facet-header"
 
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__vault-facet-chevron"
-msgstr ""
+msgstr "Omnibar__vault-facet-chevron"
 
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__vault-facet-name"
-msgstr ""
+msgstr "Omnibar__vault-facet-name"
 
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__vault-facet-unavailable"
-msgstr ""
+msgstr "Omnibar__vault-facet-unavailable"
 
 #: src/lib/components/omnibar.svelte
 #: src/lib/components/vault_selection_panel.svelte
 msgid "Unavailable"
-msgstr ""
+msgstr "Indisponible"
 
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__vault-facet-count"
-msgstr ""
+msgstr "Omnibar__vault-facet-count"
 
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__vault-facet-meta"
-msgstr ""
+msgstr "Omnibar__vault-facet-meta"
 
 #: src/lib/components/omnibar.svelte
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__vault-facet-chip"
-msgstr ""
+msgstr "Omnibar__vault-facet-chip"
 
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__vault-facet-sep"
-msgstr ""
+msgstr "Omnibar__vault-facet-sep"
 
 #. 0: format_relative_time(group.vault_last_opened_at)
 #. 0: format_last_opened(vault)
 #: src/lib/components/omnibar.svelte
 #: src/lib/components/vault_selection_panel.svelte
 msgid "Opened {0}"
-msgstr ""
+msgstr "Ouvert {0}"
 
 #: src/lib/components/omnibar.svelte
 msgid "Opened --"
-msgstr ""
+msgstr "Ouvert --"
 
 #: src/lib/components/omnibar.svelte
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__item"
-msgstr ""
+msgstr "Omnibar__item"
 
 #: src/lib/components/omnibar.svelte
 #: src/lib/components/omnibar.svelte
@@ -1447,14 +1453,14 @@ msgstr ""
 #: src/lib/components/omnibar.svelte
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__item-row"
-msgstr ""
+msgstr "Omnibar__item-row"
 
 #: src/lib/components/omnibar.svelte
 #: src/lib/components/omnibar.svelte
 #: src/lib/components/omnibar.svelte
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__item-content"
-msgstr ""
+msgstr "Omnibar__item-content"
 
 #: src/lib/components/omnibar.svelte
 #: src/lib/components/omnibar.svelte
@@ -1463,226 +1469,226 @@ msgstr ""
 #: src/lib/components/omnibar.svelte
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__item-title"
-msgstr ""
+msgstr "Omnibar__item-title"
 
 #: src/lib/components/omnibar.svelte
 #: src/lib/components/omnibar.svelte
 #: src/lib/components/omnibar.svelte
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__item-path"
-msgstr ""
+msgstr "Omnibar__item-path"
 
 #: src/lib/components/omnibar.svelte
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__item-snippet"
-msgstr ""
+msgstr "Omnibar__item-snippet"
 
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__vault-badge"
-msgstr ""
+msgstr "Omnibar__vault-badge"
 
 #: src/lib/components/omnibar.svelte
 #: src/lib/components/omnibar.svelte
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__empty"
-msgstr ""
+msgstr "Omnibar__empty"
 
 #: src/lib/components/omnibar.svelte
 msgid "No results across vaults"
-msgstr ""
+msgstr "Aucun résultat dans tous les coffres"
 
 #: src/lib/components/omnibar.svelte
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__header"
-msgstr ""
+msgstr "Omnibar__header"
 
 #: src/lib/components/omnibar.svelte
 #: src/lib/components/vault_selection_panel.svelte
 msgid "Recent"
-msgstr ""
+msgstr "Récent"
 
 #: src/lib/components/omnibar.svelte
 #: src/lib/components/omnibar.svelte
 msgid "Commands"
-msgstr ""
+msgstr "Commandes"
 
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__header Omnibar__header--bordered"
-msgstr ""
+msgstr "Omnibar__header Omnibar__header--bordered"
 
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__item-icon"
-msgstr ""
+msgstr "Omnibar__item-icon"
 
 #: src/lib/components/omnibar.svelte
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__item-desc"
-msgstr ""
+msgstr "Omnibar__item-desc"
 
 #: src/lib/components/omnibar.svelte
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__badge"
-msgstr ""
+msgstr "Omnibar__badge"
 
 #. 0: item.ref_count
 #: src/lib/components/omnibar.svelte
 msgid "{0} refs"
-msgstr ""
+msgstr "{0} références"
 
 #: src/lib/components/omnibar.svelte
 msgid "No results found"
-msgstr ""
+msgstr "Aucun résultat trouvé"
 
 #: src/lib/components/omnibar.svelte
 msgid "No recent notes"
-msgstr ""
+msgstr "Aucune note récente"
 
 #: src/lib/components/omnibar.svelte
 msgid "Type to search across all vaults"
-msgstr ""
+msgstr "Tapez pour rechercher dans tous les coffres"
 
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__footer"
-msgstr ""
+msgstr "Omnibar__footer"
 
 #: src/lib/components/omnibar.svelte
 #: src/lib/components/omnibar.svelte
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__hint"
-msgstr ""
+msgstr "Omnibar__hint"
 
 #: src/lib/components/omnibar.svelte
 msgid "<0/> to open vault"
-msgstr ""
+msgstr "<0/> pour ouvrir le coffre"
 
 #: src/lib/components/omnibar.svelte
 msgid "<0/> for commands"
-msgstr ""
+msgstr "<0/> pour les commandes"
 
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__hint-sep"
-msgstr ""
+msgstr "Omnibar__hint-sep"
 
 #: src/lib/components/omnibar.svelte
 msgid "title:"
-msgstr ""
+msgstr "titre:"
 
 #: src/lib/components/omnibar.svelte
 msgid "path:"
-msgstr ""
+msgstr "chemin:"
 
 #: src/lib/components/omnibar.svelte
 msgid "content:"
-msgstr ""
+msgstr "contenu:"
 
 #: src/lib/components/rename_note_dialog.svelte
 #: src/lib/components/save_note_dialog.svelte
 msgid "File Already Exists"
-msgstr ""
+msgstr "Le fichier existe déjà"
 
 #: src/lib/components/rename_note_dialog.svelte
 msgid "Rename Note"
-msgstr ""
+msgstr "Renommer la note"
 
 #. 0: note?.title ?? "this note"; 1: error
 #: src/lib/components/rename_note_dialog.svelte
 msgid "Failed to rename {0}: {1}"
-msgstr ""
+msgstr "Échec du renommage {0}: {1}"
 
 #. 0: new_name.trim()
 #: src/lib/components/rename_note_dialog.svelte
 msgid "A note named \"{0}\" already exists in this folder. Do you want to overwrite it?"
-msgstr ""
+msgstr "Une note nommée \"{0}\" existe déjà dans ce dossier. Voulez-vous la remplacer ?"
 
 #. 0: note?.title ?? "this note"
 #: src/lib/components/rename_note_dialog.svelte
 msgid "Enter a new name for {0}."
-msgstr ""
+msgstr "Entrez un nouveau nom pour {0}."
 
 #: src/lib/components/rename_note_dialog.svelte
 #: src/lib/components/save_note_dialog.svelte
 msgid "Overwrite"
-msgstr ""
+msgstr "Remplacer"
 
 #: src/lib/components/save_note_dialog.svelte
 msgid "Save Note"
-msgstr ""
+msgstr "Enregistrer la note"
 
 #. 0: error
 #: src/lib/components/save_note_dialog.svelte
 msgid "Failed to save note: {0}"
-msgstr ""
+msgstr "Échec de l'enregistrement de la note: {0}"
 
 #. 0: new_path ?? ""
 #: src/lib/components/save_note_dialog.svelte
 msgid "A note already exists at \"{0}\". Do you want to overwrite it?"
-msgstr ""
+msgstr "Une note existe déjà à \"{0}\". Voulez-vous la remplacer ?"
 
 #: src/lib/components/save_note_dialog.svelte
 msgid "Enter a filename for your note."
-msgstr ""
+msgstr "Entrez un nom de fichier pour votre note."
 
 #. 0: folder_path
 #: src/lib/components/save_note_dialog.svelte
 msgid "Location: {0}/"
-msgstr ""
+msgstr "Emplacement: {0}/"
 
 #: src/lib/components/save_note_dialog.svelte
 msgid "Checking..."
-msgstr ""
+msgstr "Vérification..."
 
 #: src/lib/components/settings_dialog.svelte
 #: src/lib/components/settings_dialog.svelte
 msgid "Theme"
-msgstr ""
+msgstr "Thème"
 
 #: src/lib/components/settings_dialog.svelte
 #: src/lib/components/settings_dialog.svelte
 msgid "Layout"
-msgstr ""
+msgstr "Disposition"
 
 #: src/lib/components/settings_dialog.svelte
 #: src/lib/components/settings_dialog.svelte
 msgid "Files"
-msgstr ""
+msgstr "Fichiers"
 
 #: src/lib/components/settings_dialog.svelte
 #: src/lib/components/settings_dialog.svelte
 msgid "Misc"
-msgstr ""
+msgstr "Divers"
 
 #: src/lib/components/settings_dialog.svelte
 #: src/lib/components/settings_dialog.svelte
 msgid "Hotkeys"
-msgstr ""
+msgstr "Raccourcis"
 
 #: src/lib/components/settings_dialog.svelte
 msgid "SettingsDialog"
-msgstr ""
+msgstr "SettingsDialog"
 
 #: src/lib/components/settings_dialog.svelte
 msgid "Customize your editor experience"
-msgstr ""
+msgstr "Personnalisez votre expérience d'édition"
 
 #: src/lib/components/settings_dialog.svelte
 msgid "SettingsDialog__panels"
-msgstr ""
+msgstr "SettingsDialog__panels"
 
 #: src/lib/components/settings_dialog.svelte
 msgid "SettingsDialog__nav"
-msgstr ""
+msgstr "SettingsDialog__nav"
 
 #: src/lib/components/settings_dialog.svelte
 msgid "SettingsDialog__nav-header"
-msgstr ""
+msgstr "SettingsDialog__nav-header"
 
 #: src/lib/components/settings_dialog.svelte
 msgid "SettingsDialog__nav-item"
-msgstr ""
+msgstr "SettingsDialog__nav-item"
 
 #: src/lib/components/settings_dialog.svelte
 msgid "SettingsDialog__content"
-msgstr ""
+msgstr "SettingsDialog__content"
 
 #: src/lib/components/settings_dialog.svelte
 #: src/lib/components/settings_dialog.svelte
@@ -1691,14 +1697,14 @@ msgstr ""
 #: src/lib/components/settings_dialog.svelte
 #: src/lib/components/settings_dialog.svelte
 msgid "SettingsDialog__content-header"
-msgstr ""
+msgstr "SettingsDialog__content-header"
 
 #: src/lib/components/settings_dialog.svelte
 #: src/lib/components/settings_dialog.svelte
 #: src/lib/components/settings_dialog.svelte
 #: src/lib/components/settings_dialog.svelte
 msgid "SettingsDialog__section-content"
-msgstr ""
+msgstr "SettingsDialog__section-content"
 
 #: src/lib/components/settings_dialog.svelte
 #: src/lib/components/settings_dialog.svelte
@@ -1707,7 +1713,7 @@ msgstr ""
 #: src/lib/components/settings_dialog.svelte
 #: src/lib/components/settings_dialog.svelte
 msgid "SettingsDialog__row"
-msgstr ""
+msgstr "SettingsDialog__row"
 
 #: src/lib/components/settings_dialog.svelte
 #: src/lib/components/settings_dialog.svelte
@@ -1715,7 +1721,7 @@ msgstr ""
 #: src/lib/components/settings_dialog.svelte
 #: src/lib/components/settings_dialog.svelte
 msgid "SettingsDialog__label-group"
-msgstr ""
+msgstr "SettingsDialog__label-group"
 
 #: src/lib/components/settings_dialog.svelte
 #: src/lib/components/settings_dialog.svelte
@@ -1724,11 +1730,11 @@ msgstr ""
 #: src/lib/components/settings_dialog.svelte
 #: src/lib/components/settings_dialog.svelte
 msgid "SettingsDialog__label"
-msgstr ""
+msgstr "SettingsDialog__label"
 
 #: src/lib/components/settings_dialog.svelte
 msgid "Max Open Tabs"
-msgstr ""
+msgstr "Nombre maximal d'onglets ouverts"
 
 #: src/lib/components/settings_dialog.svelte
 #: src/lib/components/settings_dialog.svelte
@@ -1736,7 +1742,7 @@ msgstr ""
 #: src/lib/components/settings_dialog.svelte
 #: src/lib/components/settings_dialog.svelte
 msgid "SettingsDialog__description"
-msgstr ""
+msgstr "SettingsDialog__description"
 
 #: src/lib/components/settings_dialog.svelte
 msgid "Limit the number of tabs for better performance"
@@ -1744,11 +1750,11 @@ msgstr ""
 
 #: src/lib/components/settings_dialog.svelte
 msgid "Attachment Folder"
-msgstr ""
+msgstr "Dossier des pièces jointes"
 
 #: src/lib/components/settings_dialog.svelte
 msgid "Show Hidden Files"
-msgstr ""
+msgstr "Afficher les fichiers cachés"
 
 #: src/lib/components/settings_dialog.svelte
 msgid "Show dot-prefixed files and folders in the file tree"
@@ -1756,7 +1762,7 @@ msgstr ""
 
 #: src/lib/components/settings_dialog.svelte
 msgid "Autosave"
-msgstr ""
+msgstr "Enregistrement automatique"
 
 #: src/lib/components/settings_dialog.svelte
 msgid "Automatically save Markdown notes after edits"
@@ -1764,7 +1770,7 @@ msgstr ""
 
 #: src/lib/components/settings_dialog.svelte
 msgid "Auto-commit"
-msgstr ""
+msgstr "Validation automatique"
 
 #: src/lib/components/settings_dialog.svelte
 msgid "Automatically commit saved changes to Git"
@@ -1772,7 +1778,7 @@ msgstr ""
 
 #: src/lib/components/settings_dialog.svelte
 msgid "Show Vault Dashboard on Open"
-msgstr ""
+msgstr "Afficher le tableau de bord du coffre à l'ouverture"
 
 #: src/lib/components/settings_dialog.svelte
 msgid "Open the vault dashboard automatically when a vault is opened"
@@ -1796,24 +1802,24 @@ msgstr ""
 
 #: src/lib/components/tab_bar.svelte
 msgid "Open tabs"
-msgstr ""
+msgstr "Onglets ouverts"
 
 #: src/lib/components/tab_bar.svelte
 msgid "TabBar__scroll-btn TabBar__scroll-btn--left"
-msgstr ""
+msgstr "TabBar__scroll-btn TabBar__scroll-btn--left"
 
 #: src/lib/components/tab_bar.svelte
 msgid "Scroll tabs left"
-msgstr ""
+msgstr "Faire défiler les onglets vers la gauche"
 
 #: src/lib/components/tab_bar.svelte
 #: src/lib/components/tab_bar.svelte
 msgid "TabBar__scroll-icon"
-msgstr ""
+msgstr "TabBar__scroll-icon"
 
 #: src/lib/components/tab_bar.svelte
 msgid "TabBar__tabs"
-msgstr ""
+msgstr "TabBar__tabs"
 
 #: src/lib/components/tab_bar.svelte
 msgid "TabBar__tab"
@@ -1821,129 +1827,129 @@ msgstr ""
 
 #: src/lib/components/tab_bar.svelte
 msgid "TabBar__tab-icon"
-msgstr ""
+msgstr "TabBar__tab-icon"
 
 #: src/lib/components/tab_bar.svelte
 msgid "TabBar__icon TabBar__icon--pin"
-msgstr ""
+msgstr "TabBar__icon TabBar__icon--pin"
 
 #: src/lib/components/tab_bar.svelte
 msgid "TabBar__tab-title"
-msgstr ""
+msgstr "TabBar__tab-title"
 
 #: src/lib/components/tab_bar.svelte
 msgid "TabBar__dirty-dot"
-msgstr ""
+msgstr "TabBar__dirty-dot"
 
 #: src/lib/components/tab_bar.svelte
 msgid "Unsaved changes"
-msgstr ""
+msgstr "Modifications non enregistrées"
 
 #: src/lib/components/tab_bar.svelte
 msgid "TabBar__close-btn"
-msgstr ""
+msgstr "TabBar__close-btn"
 
 #: src/lib/components/tab_bar.svelte
 msgid "Close tab"
-msgstr ""
+msgstr "Fermer l'onglet"
 
 #: src/lib/components/tab_bar.svelte
 msgid "TabBar__close-icon"
-msgstr ""
+msgstr "TabBar__close-icon"
 
 #: src/lib/components/tab_bar.svelte
 msgid "Close Tab"
-msgstr ""
+msgstr "Fermer l'onglet"
 
 #: src/lib/components/tab_bar.svelte
 msgid "Close Other Tabs"
-msgstr ""
+msgstr "Fermer les autres onglets"
 
 #: src/lib/components/tab_bar.svelte
 msgid "Close Tabs to the Right"
-msgstr ""
+msgstr "Fermer les onglets à droite"
 
 #: src/lib/components/tab_bar.svelte
 msgid "Close All Tabs"
-msgstr ""
+msgstr "Fermer tous les onglets"
 
 #: src/lib/components/tab_bar.svelte
 msgid "Unpin Tab"
-msgstr ""
+msgstr "Dépingler l'onglet"
 
 #: src/lib/components/tab_bar.svelte
 msgid "Pin Tab"
-msgstr ""
+msgstr "Pingler l'onglet"
 
 #: src/lib/components/tab_bar.svelte
 msgid "Copy File Path"
-msgstr ""
+msgstr "Copier le chemin du fichier"
 
 #: src/lib/components/tab_bar.svelte
 msgid "Reveal in File Tree"
-msgstr ""
+msgstr "Révéler dans l'arborescence des fichiers"
 
 #: src/lib/components/tab_bar.svelte
 msgid "Copy Markdown"
-msgstr ""
+msgstr "Copier le Markdown"
 
 #: src/lib/components/tab_bar.svelte
 msgid "TabBar__scroll-btn TabBar__scroll-btn--right"
-msgstr ""
+msgstr "TabBar__scroll-btn TabBar__scroll-btn--right"
 
 #: src/lib/components/tab_bar.svelte
 msgid "Scroll tabs right"
-msgstr ""
+msgstr "Faire défiler les onglets vers la droite"
 
 #: src/lib/components/tab_bar.svelte
 msgid "TabBar__actions"
-msgstr ""
+msgstr "TabBar__actions"
 
 #: src/lib/components/tab_bar.svelte
 msgid "TabBar__action-btn"
-msgstr ""
+msgstr "TabBar__action-btn"
 
 #: src/lib/components/tab_bar.svelte
 msgid "Toggle links panel"
-msgstr ""
+msgstr "Basculer le panneau des liens"
 
 #: src/lib/components/tab_bar.svelte
 msgid "TabBar__action-icon"
-msgstr ""
+msgstr "TabBar__action-icon"
 
 #. 0: display_name
 #: src/lib/components/tab_close_confirm_dialog.svelte
 msgid "{0} has unsaved changes. Do you want to save before closing?"
-msgstr ""
+msgstr "{0} a des modifications non enregistrées. Voulez-vous les enregistrer avant de fermer ?"
 
 #: src/lib/components/tab_close_confirm_dialog.svelte
 msgid "TabCloseConfirmDialog__apply-all"
-msgstr ""
+msgstr "TabCloseConfirmDialog__apply-all"
 
 #. 0: remaining_count; 1: remaining_count > 1 ? "s" : ""
 #: src/lib/components/tab_close_confirm_dialog.svelte
 msgid "Apply to remaining {0} tab{1}"
-msgstr ""
+msgstr "Appliquer aux {0} onglet{1} restant(s)"
 
 #: src/lib/components/theme_settings.svelte
 msgid "Light"
-msgstr ""
+msgstr "Clair"
 
 #: src/lib/components/theme_settings.svelte
 msgid "Dark"
-msgstr ""
+msgstr "Sombre"
 
 #: src/lib/components/theme_settings.svelte
 msgid "Compact"
-msgstr ""
+msgstr "Compact"
 
 #: src/lib/components/theme_settings.svelte
 msgid "Normal"
-msgstr ""
+msgstr "Normal"
 
 #: src/lib/components/theme_settings.svelte
 msgid "Spacious"
-msgstr ""
+msgstr "Spacieux"
 
 #: src/lib/components/theme_settings.svelte
 msgid "Inherit"
