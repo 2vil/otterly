@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { onDestroy } from "svelte";
+  import { onDestroy, onMount } from "svelte";
   import { create_prod_ports } from "$lib/adapters/create_prod_ports";
   import { create_app_context } from "$lib/di/create_app_context";
   import { provide_app_context } from "$lib/context/app_context.svelte";

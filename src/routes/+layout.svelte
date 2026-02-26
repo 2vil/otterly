@@ -9,6 +9,13 @@
   import { create_logger } from "$lib/utils/logger";
   import { error_message } from "$lib/utils/error_message";
   import { onMount } from "svelte";
+  import { loadLocale } from "wuchale/load-utils";
+  import "../locales/main.loader.svelte.js";
+
+  let locale = $state("en");
+  $effect(() => {
+    loadLocale(locale);
+  });
 
   const log = create_logger("app");
 

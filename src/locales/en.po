@@ -1,0 +1,3010 @@
+msgid ""
+msgstr ""
+"Plural-Forms: nplurals=2; plural=n == 1 ? 0 : 1;\n"
+"Source-Language: en\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-02-26T08:57:46.598Z\n"
+"PO-Revision-Date: 2026-02-26T08:57:46.598Z\n"
+
+#: src/routes/+layout.svelte
+msgid "Unhandled error"
+msgstr "Unhandled error"
+
+#: src/routes/+layout.svelte
+#: src/routes/+layout.svelte
+msgid "Something went wrong"
+msgstr "Something went wrong"
+
+#: src/routes/+layout.svelte
+msgid "Unhandled rejection"
+msgstr "Unhandled rejection"
+
+#: src/lib/components/activity_bar.svelte
+msgid "ActivityBar"
+msgstr "ActivityBar"
+
+#: src/lib/components/activity_bar.svelte
+#: src/lib/components/activity_bar.svelte
+msgid "ActivityBar__section"
+msgstr "ActivityBar__section"
+
+#: src/lib/components/activity_bar.svelte
+#: src/lib/components/activity_bar.svelte
+#: src/lib/components/activity_bar.svelte
+#: src/lib/components/activity_bar.svelte
+#: src/lib/components/activity_bar.svelte
+msgid "ActivityBar__button"
+msgstr "ActivityBar__button"
+
+#: src/lib/components/activity_bar.svelte
+msgid "Explorer"
+msgstr "Explorer"
+
+#: src/lib/components/activity_bar.svelte
+#: src/lib/components/activity_bar.svelte
+#: src/lib/components/activity_bar.svelte
+#: src/lib/components/activity_bar.svelte
+#: src/lib/components/activity_bar.svelte
+msgid "ActivityBar__icon"
+msgstr "ActivityBar__icon"
+
+#: src/lib/components/activity_bar.svelte
+#: src/lib/components/workspace_layout.svelte
+msgid "Dashboard"
+msgstr "Dashboard"
+
+#: src/lib/components/activity_bar.svelte
+#: src/lib/components/workspace_layout.svelte
+msgid "Starred"
+msgstr "Starred"
+
+#: src/lib/components/activity_bar.svelte
+#: src/lib/components/help_dialog.svelte
+#: src/lib/components/help_dialog.svelte
+msgid "Help"
+msgstr "Help"
+
+#: src/lib/components/activity_bar.svelte
+#: src/lib/components/settings_dialog.svelte
+#: src/lib/components/settings_dialog.svelte
+msgid "Settings"
+msgstr "Settings"
+
+#: src/lib/components/checkpoint_dialog.svelte
+#: src/lib/components/create_folder_dialog.svelte
+#: src/lib/components/file_tree_row.svelte
+#: src/lib/components/file_tree_row.svelte
+#: src/lib/components/find_in_file_bar.svelte
+#: src/lib/components/rename_folder_dialog.svelte
+#: src/lib/components/rename_note_dialog.svelte
+#: src/lib/components/save_note_dialog.svelte
+#: src/lib/components/tab_bar.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/vault_selection_panel.svelte
+#: src/lib/components/virtual_file_tree.svelte
+msgid "Enter"
+msgstr "Enter"
+
+#: src/lib/components/checkpoint_dialog.svelte
+#: src/lib/components/checkpoint_dialog.svelte
+msgid "Create Checkpoint"
+msgstr "Create Checkpoint"
+
+#: src/lib/components/checkpoint_dialog.svelte
+msgid "Save a snapshot of the current state with a description."
+msgstr "Save a snapshot of the current state with a description."
+
+#: src/lib/components/checkpoint_dialog.svelte
+msgid "CheckpointDialog__field"
+msgstr "CheckpointDialog__field"
+
+#: src/lib/components/checkpoint_dialog.svelte
+msgid "What changed?"
+msgstr "What changed?"
+
+#: src/lib/components/checkpoint_dialog.svelte
+#: src/lib/components/confirm_cross_vault_open_dialog.svelte
+#: src/lib/components/confirm_vault_switch_dialog.svelte
+#: src/lib/components/create_folder_dialog.svelte
+#: src/lib/components/delete_folder_dialog.svelte
+#: src/lib/components/delete_note_dialog.svelte
+#: src/lib/components/filetree_move_conflict_dialog.svelte
+#: src/lib/components/hotkey_recorder_dialog.svelte
+#: src/lib/components/image_paste_dialog.svelte
+#: src/lib/components/image_paste_dialog.svelte
+#: src/lib/components/rename_folder_dialog.svelte
+#: src/lib/components/rename_note_dialog.svelte
+#: src/lib/components/rename_note_dialog.svelte
+#: src/lib/components/rename_note_dialog.svelte
+#: src/lib/components/save_note_dialog.svelte
+#: src/lib/components/save_note_dialog.svelte
+#: src/lib/components/save_note_dialog.svelte
+#: src/lib/components/settings_dialog.svelte
+#: src/lib/components/tab_close_confirm_dialog.svelte
+msgid "Cancel"
+msgstr "Cancel"
+
+#: src/lib/components/checkpoint_dialog.svelte
+#: src/lib/components/create_folder_dialog.svelte
+msgid "Creating..."
+msgstr "Creating..."
+
+#: src/lib/components/confirm_cross_vault_open_dialog.svelte
+#: src/lib/components/confirm_cross_vault_open_dialog.svelte
+msgid "Switch Vault"
+msgstr "Switch Vault"
+
+#: src/lib/components/confirm_cross_vault_open_dialog.svelte
+msgid ""
+"Switch to <0/> to open this\n"
+"note?"
+msgstr ""
+"Switch to <0/> to open this\n"
+"note?"
+
+#: src/lib/components/confirm_cross_vault_open_dialog.svelte
+msgid "Switching..."
+msgstr "Switching..."
+
+#: src/lib/components/confirm_vault_switch_dialog.svelte
+#: src/lib/components/tab_close_confirm_dialog.svelte
+msgid "Unsaved Changes"
+msgstr "Unsaved Changes"
+
+#. 0: note_display
+#: src/lib/components/confirm_vault_switch_dialog.svelte
+msgid "{0} has unsaved changes. Do you want to save before switching vaults?"
+msgstr "{0} has unsaved changes. Do you want to save before switching vaults?"
+
+#: src/lib/components/confirm_vault_switch_dialog.svelte
+#: src/lib/components/tab_close_confirm_dialog.svelte
+msgid "Don't Save"
+msgstr "Don't Save"
+
+#: src/lib/components/confirm_vault_switch_dialog.svelte
+#: src/lib/components/image_paste_dialog.svelte
+#: src/lib/components/save_note_dialog.svelte
+#: src/lib/components/save_note_dialog.svelte
+#: src/lib/components/settings_dialog.svelte
+msgid "Saving..."
+msgstr "Saving..."
+
+#: src/lib/components/confirm_vault_switch_dialog.svelte
+msgid "Save & Switch"
+msgstr "Save & Switch"
+
+#: src/lib/components/context_rail.svelte
+#: src/lib/components/theme_settings.svelte
+msgid "Links"
+msgstr "Links"
+
+#: src/lib/components/context_rail.svelte
+msgid "ContextRail"
+msgstr "ContextRail"
+
+#: src/lib/components/context_rail.svelte
+msgid "ContextRail__tabs"
+msgstr "ContextRail__tabs"
+
+#: src/lib/components/context_rail.svelte
+msgid "ContextRail__tab"
+msgstr "ContextRail__tab"
+
+#: src/lib/components/context_rail.svelte
+msgid "ContextRail__panel"
+msgstr "ContextRail__panel"
+
+#: src/lib/components/create_folder_dialog.svelte
+msgid "New folder"
+msgstr "New folder"
+
+#. 0: parent_label
+#: src/lib/components/create_folder_dialog.svelte
+msgid "Create in {0}"
+msgstr "Create in {0}"
+
+#: src/lib/components/create_folder_dialog.svelte
+msgid "Folder name"
+msgstr "Folder name"
+
+#: src/lib/components/create_folder_dialog.svelte
+#: src/lib/components/hotkey_recorder_dialog.svelte
+#: src/lib/components/image_paste_dialog.svelte
+#: src/lib/components/save_note_dialog.svelte
+#: src/lib/components/tab_close_confirm_dialog.svelte
+msgid "Save"
+msgstr "Save"
+
+#: src/lib/components/delete_folder_dialog.svelte
+#: src/lib/components/delete_note_dialog.svelte
+msgid "Delete Failed"
+msgstr "Delete Failed"
+
+#: src/lib/components/delete_folder_dialog.svelte
+msgid "Delete Folder"
+msgstr "Delete Folder"
+
+#: src/lib/components/delete_folder_dialog.svelte
+#: src/lib/components/rename_folder_dialog.svelte
+msgid "An unknown error occurred"
+msgstr "An unknown error occurred"
+
+#: src/lib/components/delete_folder_dialog.svelte
+msgid "Checking contents of <0/>..."
+msgstr "Checking contents of <0/>..."
+
+#: src/lib/components/delete_folder_dialog.svelte
+msgid "<0/><1/> This will permanently delete: <2>{0} note{1}{0} subfolder{1}</2>"
+msgstr "<0/><1/> This will permanently delete: <2>{0} note{1}{0} subfolder{1}</2>"
+
+#: src/lib/components/delete_folder_dialog.svelte
+msgid "Are you sure you want to delete the folder <0/>? <1/> <2/> This action cannot be undone."
+msgstr "Are you sure you want to delete the folder <0/>? <1/> <2/> This action cannot be undone."
+
+#: src/lib/components/delete_folder_dialog.svelte
+#: src/lib/components/delete_note_dialog.svelte
+#: src/lib/components/image_paste_dialog.svelte
+#: src/lib/components/rename_folder_dialog.svelte
+#: src/lib/components/rename_note_dialog.svelte
+#: src/lib/components/save_note_dialog.svelte
+msgid "Retry"
+msgstr "Retry"
+
+#: src/lib/components/delete_folder_dialog.svelte
+msgid "Loading..."
+msgstr "Loading..."
+
+#: src/lib/components/delete_folder_dialog.svelte
+#: src/lib/components/delete_note_dialog.svelte
+msgid "Deleting..."
+msgstr "Deleting..."
+
+#: src/lib/components/delete_folder_dialog.svelte
+#: src/lib/components/delete_note_dialog.svelte
+#: src/lib/components/file_tree_row.svelte
+#: src/lib/components/file_tree_row.svelte
+#: src/lib/components/tab_bar.svelte
+msgid "Delete"
+msgstr "Delete"
+
+#: src/lib/components/delete_note_dialog.svelte
+msgid "Delete Note"
+msgstr "Delete Note"
+
+#. 0: error
+#: src/lib/components/delete_note_dialog.svelte
+msgid "Failed to delete <0/>: {0}"
+msgstr "Failed to delete <0/>: {0}"
+
+#: src/lib/components/delete_note_dialog.svelte
+msgid "Are you sure you want to delete <0/>? This action cannot be undone."
+msgstr "Are you sure you want to delete <0/>? This action cannot be undone."
+
+#. 0: format_relative_time(last_saved_at, tick)
+#: src/lib/components/editor_status_bar.svelte
+msgid "Saved {0}"
+msgstr "Saved {0}"
+
+#: src/lib/components/editor_status_bar.svelte
+msgid "StatusBar"
+msgstr "StatusBar"
+
+#: src/lib/components/editor_status_bar.svelte
+#: src/lib/components/editor_status_bar.svelte
+msgid "StatusBar__section"
+msgstr "StatusBar__section"
+
+#: src/lib/components/editor_status_bar.svelte
+#: src/lib/components/editor_status_bar.svelte
+#: src/lib/components/editor_status_bar.svelte
+msgid "StatusBar__item"
+msgstr "StatusBar__item"
+
+#. 0: line ?? "--"; 1: column ?? "--"
+#: src/lib/components/editor_status_bar.svelte
+msgid "Ln {0}, Col {1}"
+msgstr "Ln {0}, Col {1}"
+
+#: src/lib/components/editor_status_bar.svelte
+#: src/lib/components/editor_status_bar.svelte
+#: src/lib/components/editor_status_bar.svelte
+#: src/lib/components/editor_status_bar.svelte
+#: src/lib/components/editor_status_bar.svelte
+#: src/lib/components/editor_status_bar.svelte
+#: src/lib/components/editor_status_bar.svelte
+msgid "StatusBar__separator"
+msgstr "StatusBar__separator"
+
+#. 0: has_note ? word_count : "--"
+#: src/lib/components/editor_status_bar.svelte
+msgid "{0} words"
+msgstr "{0} words"
+
+#. 0: has_note ? line_count : "--"
+#: src/lib/components/editor_status_bar.svelte
+msgid "{0} lines"
+msgstr "{0} lines"
+
+#: src/lib/components/editor_status_bar.svelte
+msgid "StatusBar__item StatusBar__item--saved"
+msgstr "StatusBar__item StatusBar__item--saved"
+
+#: src/lib/components/editor_status_bar.svelte
+msgid "StatusBar__item StatusBar__item--indexing"
+msgstr "StatusBar__item StatusBar__item--indexing"
+
+#: src/lib/components/editor_status_bar.svelte
+msgid "StatusBar__spinner"
+msgstr "StatusBar__spinner"
+
+#. 0: index_progress.indexed; 1: index_progress.total
+#: src/lib/components/editor_status_bar.svelte
+msgid "Indexing {0}/{1}"
+msgstr "Indexing {0}/{1}"
+
+#: src/lib/components/editor_status_bar.svelte
+msgid "Indexing..."
+msgstr "Indexing..."
+
+#: src/lib/components/editor_status_bar.svelte
+msgid "StatusBar__item StatusBar__item--failed"
+msgstr "StatusBar__item StatusBar__item--failed"
+
+#: src/lib/components/editor_status_bar.svelte
+msgid "Index failed"
+msgstr "Index failed"
+
+#: src/lib/components/editor_status_bar.svelte
+msgid "StatusBar__item StatusBar__item--completed"
+msgstr "StatusBar__item StatusBar__item--completed"
+
+#: src/lib/components/editor_status_bar.svelte
+msgid "Indexed"
+msgstr "Indexed"
+
+#: src/lib/components/editor_status_bar.svelte
+msgid "StatusBar__vault-action"
+msgstr "StatusBar__vault-action"
+
+#: src/lib/components/editor_status_bar.svelte
+msgid "Switch vault"
+msgstr "Switch vault"
+
+#: src/lib/components/editor_status_bar.svelte
+msgid "StatusBar__action"
+msgstr "StatusBar__action"
+
+#: src/lib/components/editor_status_bar.svelte
+msgid "Note details"
+msgstr "Note details"
+
+#: src/lib/components/file_tree_row.svelte
+msgid "TreeRow"
+msgstr "TreeRow"
+
+#: src/lib/components/file_tree_row.svelte
+#: src/lib/components/file_tree_row.svelte
+#: src/lib/components/file_tree_row.svelte
+msgid "TreeRow__toggle"
+msgstr "TreeRow__toggle"
+
+#: src/lib/components/file_tree_row.svelte
+msgid "Failed to load folder"
+msgstr "Failed to load folder"
+
+#: src/lib/components/file_tree_row.svelte
+#: src/lib/components/file_tree_row.svelte
+msgid "Retry loading"
+msgstr "Retry loading"
+
+#: src/lib/components/file_tree_row.svelte
+#: src/lib/components/file_tree_row.svelte
+msgid "TreeRow__icon TreeRow__icon--error"
+msgstr "TreeRow__icon TreeRow__icon--error"
+
+#: src/lib/components/file_tree_row.svelte
+msgid "Collapse"
+msgstr "Collapse"
+
+#: src/lib/components/file_tree_row.svelte
+msgid "Expand"
+msgstr "Expand"
+
+#: src/lib/components/file_tree_row.svelte
+#: src/lib/components/file_tree_row.svelte
+msgid "TreeRow__icon TreeRow__icon--spin"
+msgstr "TreeRow__icon TreeRow__icon--spin"
+
+#: src/lib/components/file_tree_row.svelte
+#: src/lib/components/file_tree_row.svelte
+msgid "TreeRow__icon"
+msgstr "TreeRow__icon"
+
+#: src/lib/components/file_tree_row.svelte
+#: src/lib/components/file_tree_row.svelte
+msgid "TreeRow__label"
+msgstr "TreeRow__label"
+
+#: src/lib/components/file_tree_row.svelte
+#: src/lib/components/file_tree_row.svelte
+msgid "TreeRow__star-icon"
+msgstr "TreeRow__star-icon"
+
+#: src/lib/components/file_tree_row.svelte
+msgid "TreeRow__action"
+msgstr "TreeRow__action"
+
+#: src/lib/components/file_tree_row.svelte
+msgid "TreeRow__type-icon"
+msgstr "TreeRow__type-icon"
+
+#: src/lib/components/file_tree_row.svelte
+msgid "TreeRow TreeRow--load-more"
+msgstr "TreeRow TreeRow--load-more"
+
+#: src/lib/components/file_tree_row.svelte
+msgid "Retry loading more"
+msgstr "Retry loading more"
+
+#: src/lib/components/file_tree_row.svelte
+#: src/lib/components/file_tree_row.svelte
+msgid "TreeRow__label TreeRow__label--muted"
+msgstr "TreeRow__label TreeRow__label--muted"
+
+#: src/lib/components/file_tree_row.svelte
+msgid "Failed to load more. Retry."
+msgstr "Failed to load more. Retry."
+
+#: src/lib/components/file_tree_row.svelte
+msgid "TreeRow__spacer"
+msgstr "TreeRow__spacer"
+
+#: src/lib/components/file_tree_row.svelte
+msgid "Loading more..."
+msgstr "Loading more..."
+
+#. 0: selection_count
+#. 0: selection_count
+#: src/lib/components/file_tree_row.svelte
+#: src/lib/components/file_tree_row.svelte
+msgid "Unstar {0} items"
+msgstr "Unstar {0} items"
+
+#. 0: selection_count
+#. 0: selection_count
+#: src/lib/components/file_tree_row.svelte
+#: src/lib/components/file_tree_row.svelte
+msgid "Star {0} items"
+msgstr "Star {0} items"
+
+#: src/lib/components/file_tree_row.svelte
+#: src/lib/components/vault_dashboard_panel.svelte
+#: src/lib/components/workspace_layout.svelte
+msgid "New Note"
+msgstr "New Note"
+
+#: src/lib/components/file_tree_row.svelte
+#: src/lib/components/workspace_layout.svelte
+msgid "New Folder"
+msgstr "New Folder"
+
+#: src/lib/components/file_tree_row.svelte
+#: src/lib/components/file_tree_row.svelte
+#: src/lib/components/tab_bar.svelte
+msgid "Unstar"
+msgstr "Unstar"
+
+#: src/lib/components/file_tree_row.svelte
+#: src/lib/components/file_tree_row.svelte
+#: src/lib/components/tab_bar.svelte
+msgid "Star"
+msgstr "Star"
+
+#: src/lib/components/file_tree_row.svelte
+#: src/lib/components/file_tree_row.svelte
+#: src/lib/components/rename_folder_dialog.svelte
+#: src/lib/components/rename_note_dialog.svelte
+#: src/lib/components/tab_bar.svelte
+msgid "Rename"
+msgstr "Rename"
+
+#: src/lib/components/filetree_move_conflict_dialog.svelte
+msgid "Move Conflicts Detected"
+msgstr "Move Conflicts Detected"
+
+#. 0: conflicts.length; 1: destination_label
+#: src/lib/components/filetree_move_conflict_dialog.svelte
+msgid "{0} item(s) already exist in {1}."
+msgstr "{0} item(s) already exist in {1}."
+
+#: src/lib/components/filetree_move_conflict_dialog.svelte
+msgid "Skip Conflicts"
+msgstr "Skip Conflicts"
+
+#: src/lib/components/filetree_move_conflict_dialog.svelte
+msgid "Overwrite All"
+msgstr "Overwrite All"
+
+#: src/lib/components/find_in_file_bar.svelte
+msgid "No results"
+msgstr "No results"
+
+#: src/lib/components/find_in_file_bar.svelte
+#: src/lib/components/hotkey_recorder_dialog.svelte
+#: src/lib/components/vault_selection_panel.svelte
+msgid "Escape"
+msgstr "Escape"
+
+#: src/lib/components/find_in_file_bar.svelte
+msgid "FindInFileBar"
+msgstr "FindInFileBar"
+
+#: src/lib/components/find_in_file_bar.svelte
+msgid "FindInFileBar__input"
+msgstr "FindInFileBar__input"
+
+#: src/lib/components/find_in_file_bar.svelte
+msgid "Find in file..."
+msgstr "Find in file..."
+
+#: src/lib/components/find_in_file_bar.svelte
+msgid "FindInFileBar__count"
+msgstr "FindInFileBar__count"
+
+#: src/lib/components/find_in_file_bar.svelte
+#: src/lib/components/find_in_file_bar.svelte
+msgid "FindInFileBar__nav"
+msgstr "FindInFileBar__nav"
+
+#: src/lib/components/find_in_file_bar.svelte
+msgid "FindInFileBar__close"
+msgstr "FindInFileBar__close"
+
+#: src/lib/components/git_diff_view.svelte
+msgid "DiffView"
+msgstr "DiffView"
+
+#: src/lib/components/git_diff_view.svelte
+msgid "DiffView__hunk"
+msgstr "DiffView__hunk"
+
+#: src/lib/components/git_diff_view.svelte
+msgid "DiffView__header"
+msgstr "DiffView__header"
+
+#: src/lib/components/git_diff_view.svelte
+msgid "DiffView__line"
+msgstr "DiffView__line"
+
+#: src/lib/components/git_diff_view.svelte
+msgid "DiffView__gutter DiffView__gutter--old"
+msgstr "DiffView__gutter DiffView__gutter--old"
+
+#: src/lib/components/git_diff_view.svelte
+msgid "DiffView__gutter DiffView__gutter--new"
+msgstr "DiffView__gutter DiffView__gutter--new"
+
+#: src/lib/components/git_diff_view.svelte
+msgid "DiffView__content"
+msgstr "DiffView__content"
+
+#: src/lib/components/git_diff_view.svelte
+msgid "DiffView DiffView--empty"
+msgstr "DiffView DiffView--empty"
+
+#: src/lib/components/git_diff_view.svelte
+msgid "DiffView__placeholder"
+msgstr "DiffView__placeholder"
+
+#: src/lib/components/git_diff_view.svelte
+msgid "No changes to display"
+msgstr "No changes to display"
+
+#: src/lib/components/git_status_widget.svelte
+msgid "Committing..."
+msgstr "Committing..."
+
+#: src/lib/components/git_status_widget.svelte
+msgid "Pushing..."
+msgstr "Pushing..."
+
+#: src/lib/components/git_status_widget.svelte
+msgid "Pulling..."
+msgstr "Pulling..."
+
+#: src/lib/components/git_status_widget.svelte
+msgid "Error"
+msgstr "Error"
+
+#: src/lib/components/git_status_widget.svelte
+msgid "GitStatusWidget"
+msgstr "GitStatusWidget"
+
+#. 0: branch; 1: is_dirty ? ' (modified)' : ''
+#: src/lib/components/git_status_widget.svelte
+msgid "Git status: {0}{1}"
+msgstr "Git status: {0}{1}"
+
+#: src/lib/components/git_status_widget.svelte
+msgid "GitStatusWidget__icon"
+msgstr "GitStatusWidget__icon"
+
+#: src/lib/components/git_status_widget.svelte
+msgid "GitStatusWidget__branch"
+msgstr "GitStatusWidget__branch"
+
+#: src/lib/components/git_status_widget.svelte
+msgid "GitStatusWidget__indicator"
+msgstr "GitStatusWidget__indicator"
+
+#: src/lib/components/git_status_widget.svelte
+msgid "GitStatusWidget__state"
+msgstr "GitStatusWidget__state"
+
+#: src/lib/components/git_status_widget.svelte
+msgid "GitStatusWidget__badge"
+msgstr "GitStatusWidget__badge"
+
+#: src/lib/components/help_dialog.svelte
+msgid "Shortcuts"
+msgstr "Shortcuts"
+
+#: src/lib/components/help_dialog.svelte
+msgid "Markdown"
+msgstr "Markdown"
+
+#: src/lib/components/help_dialog.svelte
+#: src/lib/components/hotkeys_panel.svelte
+msgid "General"
+msgstr "General"
+
+#: src/lib/components/help_dialog.svelte
+#: src/lib/components/hotkeys_panel.svelte
+msgid "Navigation"
+msgstr "Navigation"
+
+#: src/lib/components/help_dialog.svelte
+#: src/lib/components/hotkeys_panel.svelte
+msgid "Tabs"
+msgstr "Tabs"
+
+#: src/lib/components/help_dialog.svelte
+#: src/lib/components/hotkeys_panel.svelte
+msgid "Editing"
+msgstr "Editing"
+
+#: src/lib/components/help_dialog.svelte
+#: src/lib/components/hotkeys_panel.svelte
+#: src/lib/components/settings_dialog.svelte
+#: src/lib/components/settings_dialog.svelte
+msgid "Git"
+msgstr "Git"
+
+#: src/lib/components/help_dialog.svelte
+msgid "HelpDialog"
+msgstr "HelpDialog"
+
+#: src/lib/components/help_dialog.svelte
+msgid "Keyboard shortcuts and markdown syntax"
+msgstr "Keyboard shortcuts and markdown syntax"
+
+#: src/lib/components/help_dialog.svelte
+msgid "HelpDialog__panels"
+msgstr "HelpDialog__panels"
+
+#: src/lib/components/help_dialog.svelte
+msgid "HelpDialog__nav"
+msgstr "HelpDialog__nav"
+
+#: src/lib/components/help_dialog.svelte
+msgid "HelpDialog__nav-header"
+msgstr "HelpDialog__nav-header"
+
+#: src/lib/components/help_dialog.svelte
+msgid "HelpDialog__nav-item"
+msgstr "HelpDialog__nav-item"
+
+#: src/lib/components/help_dialog.svelte
+msgid "HelpDialog__content"
+msgstr "HelpDialog__content"
+
+#: src/lib/components/help_dialog.svelte
+#: src/lib/components/help_dialog.svelte
+msgid "HelpDialog__content-header"
+msgstr "HelpDialog__content-header"
+
+#: src/lib/components/help_dialog.svelte
+msgid "Keyboard Shortcuts"
+msgstr "Keyboard Shortcuts"
+
+#: src/lib/components/help_dialog.svelte
+#: src/lib/components/help_dialog.svelte
+msgid "HelpDialog__search-wrapper"
+msgstr "HelpDialog__search-wrapper"
+
+#: src/lib/components/help_dialog.svelte
+#: src/lib/components/help_dialog.svelte
+msgid "HelpDialog__search-icon"
+msgstr "HelpDialog__search-icon"
+
+#: src/lib/components/help_dialog.svelte
+msgid "Filter shortcuts..."
+msgstr "Filter shortcuts..."
+
+#: src/lib/components/help_dialog.svelte
+#: src/lib/components/help_dialog.svelte
+msgid "HelpDialog__search"
+msgstr "HelpDialog__search"
+
+#: src/lib/components/help_dialog.svelte
+msgid "HelpDialog__shortcut-list"
+msgstr "HelpDialog__shortcut-list"
+
+#: src/lib/components/help_dialog.svelte
+#: src/lib/components/help_dialog.svelte
+msgid "HelpDialog__section"
+msgstr "HelpDialog__section"
+
+#: src/lib/components/help_dialog.svelte
+#: src/lib/components/help_dialog.svelte
+msgid "HelpDialog__section-header"
+msgstr "HelpDialog__section-header"
+
+#: src/lib/components/help_dialog.svelte
+#: src/lib/components/help_dialog.svelte
+msgid "HelpDialog__section-content"
+msgstr "HelpDialog__section-content"
+
+#: src/lib/components/help_dialog.svelte
+#: src/lib/components/help_dialog.svelte
+msgid "HelpDialog__shortcut-row"
+msgstr "HelpDialog__shortcut-row"
+
+#: src/lib/components/help_dialog.svelte
+#: src/lib/components/help_dialog.svelte
+msgid "HelpDialog__shortcut-label"
+msgstr "HelpDialog__shortcut-label"
+
+#: src/lib/components/help_dialog.svelte
+msgid "HelpDialog__unbound"
+msgstr "HelpDialog__unbound"
+
+#: src/lib/components/help_dialog.svelte
+#: src/lib/components/hotkey_recorder_dialog.svelte
+#: src/lib/components/hotkeys_panel.svelte
+msgid "Not bound"
+msgstr "Not bound"
+
+#: src/lib/components/help_dialog.svelte
+msgid "Editor"
+msgstr "Editor"
+
+#: src/lib/components/help_dialog.svelte
+#: src/lib/components/help_dialog.svelte
+msgid "HelpDialog__empty"
+msgstr "HelpDialog__empty"
+
+#. 0: search_query
+#: src/lib/components/help_dialog.svelte
+msgid "No shortcuts matching \"{0}\""
+msgstr "No shortcuts matching \"{0}\""
+
+#: src/lib/components/help_dialog.svelte
+msgid "Markdown Syntax"
+msgstr "Markdown Syntax"
+
+#: src/lib/components/help_dialog.svelte
+msgid "Filter syntax..."
+msgstr "Filter syntax..."
+
+#: src/lib/components/help_dialog.svelte
+msgid "HelpDialog__markdown-list"
+msgstr "HelpDialog__markdown-list"
+
+#: src/lib/components/help_dialog.svelte
+msgid "HelpDialog__markdown-row"
+msgstr "HelpDialog__markdown-row"
+
+#: src/lib/components/help_dialog.svelte
+msgid "HelpDialog__markdown-label"
+msgstr "HelpDialog__markdown-label"
+
+#. 0: search_query
+#: src/lib/components/help_dialog.svelte
+msgid "No syntax matching \"{0}\""
+msgstr "No syntax matching \"{0}\""
+
+#: src/lib/components/hotkey_key.svelte
+msgid "HotkeyKey"
+msgstr "HotkeyKey"
+
+#: src/lib/components/hotkey_key.svelte
+msgid "HotkeyKey__kbd"
+msgstr "HotkeyKey__kbd"
+
+#: src/lib/components/hotkey_key.svelte
+msgid "HotkeyKey__separator"
+msgstr "HotkeyKey__separator"
+
+#: src/lib/components/hotkey_recorder_dialog.svelte
+msgid "Control"
+msgstr "Control"
+
+#: src/lib/components/hotkey_recorder_dialog.svelte
+msgid "Meta"
+msgstr "Meta"
+
+#: src/lib/components/hotkey_recorder_dialog.svelte
+msgid "Alt"
+msgstr "Alt"
+
+#: src/lib/components/hotkey_recorder_dialog.svelte
+msgid "Shift"
+msgstr "Shift"
+
+#: src/lib/components/hotkey_recorder_dialog.svelte
+msgid "CapsLock"
+msgstr "CapsLock"
+
+#: src/lib/components/hotkey_recorder_dialog.svelte
+msgid "Invalid hotkey"
+msgstr "Invalid hotkey"
+
+#: src/lib/components/hotkey_recorder_dialog.svelte
+msgid "This key is reserved by the system"
+msgstr "This key is reserved by the system"
+
+#: src/lib/components/hotkey_recorder_dialog.svelte
+msgid "HotkeyRecorder"
+msgstr "HotkeyRecorder"
+
+#: src/lib/components/hotkey_recorder_dialog.svelte
+msgid "Edit Hotkey"
+msgstr "Edit Hotkey"
+
+#: src/lib/components/hotkey_recorder_dialog.svelte
+msgid ""
+"Press a key combination to set the hotkey, or click \"Record\" to start\n"
+"listening."
+msgstr ""
+"Press a key combination to set the hotkey, or click \"Record\" to start\n"
+"listening."
+
+#: src/lib/components/hotkey_recorder_dialog.svelte
+msgid "HotkeyRecorder__body"
+msgstr "HotkeyRecorder__body"
+
+#: src/lib/components/hotkey_recorder_dialog.svelte
+msgid "HotkeyRecorder__capture"
+msgstr "HotkeyRecorder__capture"
+
+#: src/lib/components/hotkey_recorder_dialog.svelte
+msgid "Hotkey capture area"
+msgstr "Hotkey capture area"
+
+#: src/lib/components/hotkey_recorder_dialog.svelte
+msgid "HotkeyRecorder__recording-label"
+msgstr "HotkeyRecorder__recording-label"
+
+#: src/lib/components/hotkey_recorder_dialog.svelte
+msgid "Press a key combination..."
+msgstr "Press a key combination..."
+
+#: src/lib/components/hotkey_recorder_dialog.svelte
+msgid "HotkeyRecorder__empty"
+msgstr "HotkeyRecorder__empty"
+
+#: src/lib/components/hotkey_recorder_dialog.svelte
+msgid "HotkeyRecorder__error"
+msgstr "HotkeyRecorder__error"
+
+#: src/lib/components/hotkey_recorder_dialog.svelte
+msgid "HotkeyRecorder__conflict"
+msgstr "HotkeyRecorder__conflict"
+
+#: src/lib/components/hotkey_recorder_dialog.svelte
+msgid "HotkeyRecorder__conflict-text"
+msgstr "HotkeyRecorder__conflict-text"
+
+#: src/lib/components/hotkey_recorder_dialog.svelte
+msgid ""
+"This key is already assigned to <0/>. Saving will unbind it\n"
+"from that action."
+msgstr ""
+"This key is already assigned to <0/>. Saving will unbind it\n"
+"from that action."
+
+#: src/lib/components/hotkey_recorder_dialog.svelte
+msgid "Record New Key"
+msgstr "Record New Key"
+
+#: src/lib/components/hotkey_recorder_dialog.svelte
+msgid "HotkeyRecorder__footer"
+msgstr "HotkeyRecorder__footer"
+
+#: src/lib/components/hotkeys_panel.svelte
+msgid "HotkeysPanel"
+msgstr "HotkeysPanel"
+
+#: src/lib/components/hotkeys_panel.svelte
+msgid "HotkeysPanel__toolbar"
+msgstr "HotkeysPanel__toolbar"
+
+#: src/lib/components/hotkeys_panel.svelte
+msgid "HotkeysPanel__search-wrapper"
+msgstr "HotkeysPanel__search-wrapper"
+
+#: src/lib/components/hotkeys_panel.svelte
+msgid "HotkeysPanel__search-icon"
+msgstr "HotkeysPanel__search-icon"
+
+#: src/lib/components/hotkeys_panel.svelte
+msgid "Filter hotkeys..."
+msgstr "Filter hotkeys..."
+
+#: src/lib/components/hotkeys_panel.svelte
+msgid "HotkeysPanel__search"
+msgstr "HotkeysPanel__search"
+
+#: src/lib/components/hotkeys_panel.svelte
+msgid "HotkeysPanel__reset-all transition-colors"
+msgstr "HotkeysPanel__reset-all transition-colors"
+
+#: src/lib/components/hotkeys_panel.svelte
+msgid "<0/> Reset All"
+msgstr "<0/> Reset All"
+
+#: src/lib/components/hotkeys_panel.svelte
+msgid "HotkeysPanel__list"
+msgstr "HotkeysPanel__list"
+
+#: src/lib/components/hotkeys_panel.svelte
+msgid "HotkeysPanel__section"
+msgstr "HotkeysPanel__section"
+
+#: src/lib/components/hotkeys_panel.svelte
+msgid "HotkeysPanel__section-header"
+msgstr "HotkeysPanel__section-header"
+
+#: src/lib/components/hotkeys_panel.svelte
+msgid "HotkeysPanel__section-content"
+msgstr "HotkeysPanel__section-content"
+
+#: src/lib/components/hotkeys_panel.svelte
+msgid "HotkeysPanel__row"
+msgstr "HotkeysPanel__row"
+
+#: src/lib/components/hotkeys_panel.svelte
+msgid "HotkeysPanel__label-group"
+msgstr "HotkeysPanel__label-group"
+
+#: src/lib/components/hotkeys_panel.svelte
+msgid "HotkeysPanel__label"
+msgstr "HotkeysPanel__label"
+
+#: src/lib/components/hotkeys_panel.svelte
+msgid "HotkeysPanel__conflict-icon"
+msgstr "HotkeysPanel__conflict-icon"
+
+#: src/lib/components/hotkeys_panel.svelte
+msgid "HotkeysPanel__description"
+msgstr "HotkeysPanel__description"
+
+#: src/lib/components/hotkeys_panel.svelte
+msgid "HotkeysPanel__controls"
+msgstr "HotkeysPanel__controls"
+
+#: src/lib/components/hotkeys_panel.svelte
+#: src/lib/components/hotkeys_panel.svelte
+msgid "HotkeysPanel__icon-btn"
+msgstr "HotkeysPanel__icon-btn"
+
+#: src/lib/components/hotkeys_panel.svelte
+#: src/lib/components/theme_settings.svelte
+msgid "Reset to default"
+msgstr "Reset to default"
+
+#: src/lib/components/hotkeys_panel.svelte
+msgid "Clear hotkey"
+msgstr "Clear hotkey"
+
+#: src/lib/components/hotkeys_panel.svelte
+msgid "HotkeysPanel__key-btn"
+msgstr "HotkeysPanel__key-btn"
+
+#: src/lib/components/hotkeys_panel.svelte
+msgid "Click to change hotkey"
+msgstr "Click to change hotkey"
+
+#: src/lib/components/hotkeys_panel.svelte
+msgid "HotkeysPanel__unbound"
+msgstr "HotkeysPanel__unbound"
+
+#: src/lib/components/hotkeys_panel.svelte
+msgid "HotkeysPanel__empty"
+msgstr "HotkeysPanel__empty"
+
+#. 0: search_query
+#: src/lib/components/hotkeys_panel.svelte
+msgid "No hotkeys matching \"{0}\""
+msgstr "No hotkeys matching \"{0}\""
+
+#: src/lib/components/image_paste_dialog.svelte
+#: src/lib/components/save_note_dialog.svelte
+msgid "Save Failed"
+msgstr "Save Failed"
+
+#: src/lib/components/image_paste_dialog.svelte
+msgid "Save Image"
+msgstr "Save Image"
+
+#. 0: error
+#: src/lib/components/image_paste_dialog.svelte
+msgid "Failed to save image: {0}"
+msgstr "Failed to save image: {0}"
+
+#: src/lib/components/image_paste_dialog.svelte
+msgid "Enter a filename for the image."
+msgstr "Enter a filename for the image."
+
+#: src/lib/components/image_paste_dialog.svelte
+msgid "Pasted content preview"
+msgstr "Pasted content preview"
+
+#: src/lib/components/image_paste_dialog.svelte
+msgid "Size:"
+msgstr "Size:"
+
+#: src/lib/components/image_paste_dialog.svelte
+#: src/lib/components/rename_folder_dialog.svelte
+#: src/lib/components/rename_note_dialog.svelte
+msgid "Location:"
+msgstr "Location:"
+
+#: src/lib/components/link_item.svelte
+msgid "LinkItem"
+msgstr "LinkItem"
+
+#: src/lib/components/link_item.svelte
+msgid "LinkItem__icon"
+msgstr "LinkItem__icon"
+
+#: src/lib/components/link_item.svelte
+msgid "LinkItem__text"
+msgstr "LinkItem__text"
+
+#: src/lib/components/link_item.svelte
+msgid "LinkItem__titleRow"
+msgstr "LinkItem__titleRow"
+
+#: src/lib/components/link_item.svelte
+msgid "LinkItem__title"
+msgstr "LinkItem__title"
+
+#: src/lib/components/link_item.svelte
+msgid "LinkItem__meta"
+msgstr "LinkItem__meta"
+
+#: src/lib/components/link_item.svelte
+msgid "LinkItem__path"
+msgstr "LinkItem__path"
+
+#: src/lib/components/link_section.svelte
+msgid "LinkSection"
+msgstr "LinkSection"
+
+#: src/lib/components/link_section.svelte
+msgid "LinkSection__header"
+msgstr "LinkSection__header"
+
+#: src/lib/components/link_section.svelte
+msgid "LinkSection__chevron"
+msgstr "LinkSection__chevron"
+
+#: src/lib/components/link_section.svelte
+msgid "LinkSection__label"
+msgstr "LinkSection__label"
+
+#: src/lib/components/link_section.svelte
+msgid "LinkSection__count"
+msgstr "LinkSection__count"
+
+#: src/lib/components/link_section.svelte
+msgid "LinkSection__content"
+msgstr "LinkSection__content"
+
+#: src/lib/components/links_panel.svelte
+msgid "LinksPanel"
+msgstr "LinksPanel"
+
+#: src/lib/components/links_panel.svelte
+msgid "Backlinks"
+msgstr "Backlinks"
+
+#: src/lib/components/links_panel.svelte
+#: src/lib/components/links_panel.svelte
+msgid "LinksPanel__loading"
+msgstr "LinksPanel__loading"
+
+#: src/lib/components/links_panel.svelte
+msgid "Loading backlinks..."
+msgstr "Loading backlinks..."
+
+#: src/lib/components/links_panel.svelte
+#: src/lib/components/links_panel.svelte
+msgid "LinksPanel__error"
+msgstr "LinksPanel__error"
+
+#: src/lib/components/links_panel.svelte
+msgid "Backlinks unavailable"
+msgstr "Backlinks unavailable"
+
+#: src/lib/components/links_panel.svelte
+#: src/lib/components/links_panel.svelte
+#: src/lib/components/links_panel.svelte
+#: src/lib/components/links_panel.svelte
+msgid "LinksPanel__empty"
+msgstr "LinksPanel__empty"
+
+#: src/lib/components/links_panel.svelte
+msgid "No backlinks"
+msgstr "No backlinks"
+
+#: src/lib/components/links_panel.svelte
+msgid "Outlinks"
+msgstr "Outlinks"
+
+#: src/lib/components/links_panel.svelte
+msgid "No outlinks"
+msgstr "No outlinks"
+
+#: src/lib/components/links_panel.svelte
+#: src/lib/components/omnibar.svelte
+msgid "Planned"
+msgstr "Planned"
+
+#: src/lib/components/links_panel.svelte
+msgid "Loading planned notes..."
+msgstr "Loading planned notes..."
+
+#: src/lib/components/links_panel.svelte
+msgid "Planned notes unavailable"
+msgstr "Planned notes unavailable"
+
+#: src/lib/components/links_panel.svelte
+msgid "No planned notes"
+msgstr "No planned notes"
+
+#: src/lib/components/links_panel.svelte
+msgid "External"
+msgstr "External"
+
+#: src/lib/components/links_panel.svelte
+msgid "No external links"
+msgstr "No external links"
+
+#: src/lib/components/note_details_dialog.svelte
+msgid "Note Details"
+msgstr "Note Details"
+
+#: src/lib/components/note_details_dialog.svelte
+msgid "Information about the current note"
+msgstr "Information about the current note"
+
+#: src/lib/components/note_details_dialog.svelte
+msgid "NoteDetailsDialog__grid"
+msgstr "NoteDetailsDialog__grid"
+
+#: src/lib/components/note_details_dialog.svelte
+#: src/lib/components/note_details_dialog.svelte
+#: src/lib/components/note_details_dialog.svelte
+#: src/lib/components/note_details_dialog.svelte
+#: src/lib/components/note_details_dialog.svelte
+#: src/lib/components/note_details_dialog.svelte
+msgid "NoteDetailsDialog__row"
+msgstr "NoteDetailsDialog__row"
+
+#: src/lib/components/note_details_dialog.svelte
+#: src/lib/components/note_details_dialog.svelte
+#: src/lib/components/note_details_dialog.svelte
+#: src/lib/components/note_details_dialog.svelte
+#: src/lib/components/note_details_dialog.svelte
+#: src/lib/components/note_details_dialog.svelte
+msgid "NoteDetailsDialog__label"
+msgstr "NoteDetailsDialog__label"
+
+#: src/lib/components/note_details_dialog.svelte
+msgid "Title"
+msgstr "Title"
+
+#: src/lib/components/note_details_dialog.svelte
+#: src/lib/components/note_details_dialog.svelte
+#: src/lib/components/note_details_dialog.svelte
+#: src/lib/components/note_details_dialog.svelte
+#: src/lib/components/note_details_dialog.svelte
+msgid "NoteDetailsDialog__value"
+msgstr "NoteDetailsDialog__value"
+
+#: src/lib/components/note_details_dialog.svelte
+#: src/lib/components/vault_dashboard_dialog.svelte
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "Path"
+msgstr "Path"
+
+#: src/lib/components/note_details_dialog.svelte
+msgid "NoteDetailsDialog__value NoteDetailsDialog__value--mono"
+msgstr "NoteDetailsDialog__value NoteDetailsDialog__value--mono"
+
+#: src/lib/components/note_details_dialog.svelte
+msgid "Size"
+msgstr "Size"
+
+#: src/lib/components/note_details_dialog.svelte
+msgid "Modified"
+msgstr "Modified"
+
+#: src/lib/components/note_details_dialog.svelte
+msgid "Words"
+msgstr "Words"
+
+#: src/lib/components/note_details_dialog.svelte
+msgid "Lines"
+msgstr "Lines"
+
+#: src/lib/components/note_details_dialog.svelte
+#: src/lib/components/ui/dialog/dialog-content.svelte
+#: src/lib/components/ui/sheet/sheet-content.svelte
+#: src/lib/components/vault_dashboard_dialog.svelte
+#: src/lib/components/vault_selection_panel.svelte
+#: src/lib/components/version_history_dialog.svelte
+msgid "Close"
+msgstr "Close"
+
+#: src/lib/components/note_editor.svelte
+msgid "NoteEditor"
+msgstr "NoteEditor"
+
+#: src/lib/components/note_editor.svelte
+msgid "NoteEditor__content"
+msgstr "NoteEditor__content"
+
+#: src/lib/components/note_editor.svelte
+msgid "NoteEditor__empty"
+msgstr "NoteEditor__empty"
+
+#: src/lib/components/note_editor.svelte
+msgid "NoteEditor__empty-content"
+msgstr "NoteEditor__empty-content"
+
+#: src/lib/components/note_editor.svelte
+msgid "NoteEditor__empty-icon"
+msgstr "NoteEditor__empty-icon"
+
+#: src/lib/components/note_editor.svelte
+msgid "NoteEditor__empty-title"
+msgstr "NoteEditor__empty-title"
+
+#: src/lib/components/note_editor.svelte
+msgid "No note open"
+msgstr "No note open"
+
+#: src/lib/components/note_editor.svelte
+msgid "NoteEditor__empty-hint"
+msgstr "NoteEditor__empty-hint"
+
+#: src/lib/components/note_editor.svelte
+msgid "Select a note from the sidebar or create a new one"
+msgstr "Select a note from the sidebar or create a new one"
+
+#: src/lib/components/note_editor.svelte
+msgid "NoteEditor__empty-actions"
+msgstr "NoteEditor__empty-actions"
+
+#: src/lib/components/note_editor.svelte
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "<0/> New Note"
+msgstr "<0/> New Note"
+
+#: src/lib/components/note_editor.svelte
+msgid "NoteEditor__empty-shortcut-label"
+msgstr "NoteEditor__empty-shortcut-label"
+
+#: src/lib/components/note_editor.svelte
+msgid "or press"
+msgstr "or press"
+
+#: src/lib/components/rename_folder_dialog.svelte
+#: src/lib/components/rename_note_dialog.svelte
+msgid "Rename Failed"
+msgstr "Rename Failed"
+
+#: src/lib/components/rename_folder_dialog.svelte
+msgid "Rename Folder"
+msgstr "Rename Folder"
+
+#: src/lib/components/rename_folder_dialog.svelte
+msgid "Enter a new name for the folder."
+msgstr "Enter a new name for the folder."
+
+#: src/lib/components/rename_folder_dialog.svelte
+#: src/lib/components/rename_note_dialog.svelte
+#: src/lib/components/rename_note_dialog.svelte
+msgid "Renaming..."
+msgstr "Renaming..."
+
+#: src/lib/components/omnibar.svelte
+msgid "Tab"
+msgstr "Tab"
+
+#: src/lib/components/omnibar.svelte
+msgid "Omnibar"
+msgstr "Omnibar"
+
+#: src/lib/components/omnibar.svelte
+msgid "Omnibar__search"
+msgstr "Omnibar__search"
+
+#: src/lib/components/omnibar.svelte
+msgid "Search across all vaults..."
+msgstr "Search across all vaults..."
+
+#: src/lib/components/omnibar.svelte
+msgid "Search notes, commands, settings..."
+msgstr "Search notes, commands, settings..."
+
+#: src/lib/components/omnibar.svelte
+msgid "Omnibar__spinner"
+msgstr "Omnibar__spinner"
+
+#: src/lib/components/omnibar.svelte
+msgid "Omnibar__scope"
+msgstr "Omnibar__scope"
+
+#: src/lib/components/omnibar.svelte
+#: src/lib/components/omnibar.svelte
+msgid "Omnibar__scope-btn"
+msgstr "Omnibar__scope-btn"
+
+#: src/lib/components/omnibar.svelte
+msgid "Current Vault"
+msgstr "Current Vault"
+
+#: src/lib/components/omnibar.svelte
+msgid "<0/> All Vaults"
+msgstr "<0/> All Vaults"
+
+#: src/lib/components/omnibar.svelte
+msgid "Omnibar__scope-hint"
+msgstr "Omnibar__scope-hint"
+
+#: src/lib/components/omnibar.svelte
+msgid "<0>Tab</0> to switch"
+msgstr "<0>Tab</0> to switch"
+
+#: src/lib/components/omnibar.svelte
+msgid "Omnibar__list"
+msgstr "Omnibar__list"
+
+#: src/lib/components/omnibar.svelte
+msgid "Omnibar__vault-facet"
+msgstr "Omnibar__vault-facet"
+
+#: src/lib/components/omnibar.svelte
+msgid "Omnibar__vault-facet-header"
+msgstr "Omnibar__vault-facet-header"
+
+#: src/lib/components/omnibar.svelte
+msgid "Omnibar__vault-facet-chevron"
+msgstr "Omnibar__vault-facet-chevron"
+
+#: src/lib/components/omnibar.svelte
+msgid "Omnibar__vault-facet-name"
+msgstr "Omnibar__vault-facet-name"
+
+#: src/lib/components/omnibar.svelte
+msgid "Omnibar__vault-facet-unavailable"
+msgstr "Omnibar__vault-facet-unavailable"
+
+#: src/lib/components/omnibar.svelte
+#: src/lib/components/vault_selection_panel.svelte
+msgid "Unavailable"
+msgstr "Unavailable"
+
+#: src/lib/components/omnibar.svelte
+msgid "Omnibar__vault-facet-count"
+msgstr "Omnibar__vault-facet-count"
+
+#: src/lib/components/omnibar.svelte
+msgid "Omnibar__vault-facet-meta"
+msgstr "Omnibar__vault-facet-meta"
+
+#: src/lib/components/omnibar.svelte
+#: src/lib/components/omnibar.svelte
+msgid "Omnibar__vault-facet-chip"
+msgstr "Omnibar__vault-facet-chip"
+
+#: src/lib/components/omnibar.svelte
+msgid "Omnibar__vault-facet-sep"
+msgstr "Omnibar__vault-facet-sep"
+
+#. 0: format_relative_time(group.vault_last_opened_at)
+#. 0: format_last_opened(vault)
+#: src/lib/components/omnibar.svelte
+#: src/lib/components/vault_selection_panel.svelte
+msgid "Opened {0}"
+msgstr "Opened {0}"
+
+#: src/lib/components/omnibar.svelte
+msgid "Opened --"
+msgstr "Opened --"
+
+#: src/lib/components/omnibar.svelte
+#: src/lib/components/omnibar.svelte
+msgid "Omnibar__item"
+msgstr "Omnibar__item"
+
+#: src/lib/components/omnibar.svelte
+#: src/lib/components/omnibar.svelte
+#: src/lib/components/omnibar.svelte
+#: src/lib/components/omnibar.svelte
+#: src/lib/components/omnibar.svelte
+#: src/lib/components/omnibar.svelte
+msgid "Omnibar__item-row"
+msgstr "Omnibar__item-row"
+
+#: src/lib/components/omnibar.svelte
+#: src/lib/components/omnibar.svelte
+#: src/lib/components/omnibar.svelte
+#: src/lib/components/omnibar.svelte
+msgid "Omnibar__item-content"
+msgstr "Omnibar__item-content"
+
+#: src/lib/components/omnibar.svelte
+#: src/lib/components/omnibar.svelte
+#: src/lib/components/omnibar.svelte
+#: src/lib/components/omnibar.svelte
+#: src/lib/components/omnibar.svelte
+#: src/lib/components/omnibar.svelte
+msgid "Omnibar__item-title"
+msgstr "Omnibar__item-title"
+
+#: src/lib/components/omnibar.svelte
+#: src/lib/components/omnibar.svelte
+#: src/lib/components/omnibar.svelte
+#: src/lib/components/omnibar.svelte
+msgid "Omnibar__item-path"
+msgstr "Omnibar__item-path"
+
+#: src/lib/components/omnibar.svelte
+#: src/lib/components/omnibar.svelte
+msgid "Omnibar__item-snippet"
+msgstr "Omnibar__item-snippet"
+
+#: src/lib/components/omnibar.svelte
+msgid "Omnibar__vault-badge"
+msgstr "Omnibar__vault-badge"
+
+#: src/lib/components/omnibar.svelte
+#: src/lib/components/omnibar.svelte
+#: src/lib/components/omnibar.svelte
+msgid "Omnibar__empty"
+msgstr "Omnibar__empty"
+
+#: src/lib/components/omnibar.svelte
+msgid "No results across vaults"
+msgstr "No results across vaults"
+
+#: src/lib/components/omnibar.svelte
+#: src/lib/components/omnibar.svelte
+msgid "Omnibar__header"
+msgstr "Omnibar__header"
+
+#: src/lib/components/omnibar.svelte
+#: src/lib/components/vault_selection_panel.svelte
+msgid "Recent"
+msgstr "Recent"
+
+#: src/lib/components/omnibar.svelte
+#: src/lib/components/omnibar.svelte
+msgid "Commands"
+msgstr "Commands"
+
+#: src/lib/components/omnibar.svelte
+msgid "Omnibar__header Omnibar__header--bordered"
+msgstr "Omnibar__header Omnibar__header--bordered"
+
+#: src/lib/components/omnibar.svelte
+msgid "Omnibar__item-icon"
+msgstr "Omnibar__item-icon"
+
+#: src/lib/components/omnibar.svelte
+#: src/lib/components/omnibar.svelte
+msgid "Omnibar__item-desc"
+msgstr "Omnibar__item-desc"
+
+#: src/lib/components/omnibar.svelte
+#: src/lib/components/omnibar.svelte
+msgid "Omnibar__badge"
+msgstr "Omnibar__badge"
+
+#. 0: item.ref_count
+#: src/lib/components/omnibar.svelte
+msgid "{0} refs"
+msgstr "{0} refs"
+
+#: src/lib/components/omnibar.svelte
+msgid "No results found"
+msgstr "No results found"
+
+#: src/lib/components/omnibar.svelte
+msgid "No recent notes"
+msgstr "No recent notes"
+
+#: src/lib/components/omnibar.svelte
+msgid "Type to search across all vaults"
+msgstr "Type to search across all vaults"
+
+#: src/lib/components/omnibar.svelte
+msgid "Omnibar__footer"
+msgstr "Omnibar__footer"
+
+#: src/lib/components/omnibar.svelte
+#: src/lib/components/omnibar.svelte
+#: src/lib/components/omnibar.svelte
+msgid "Omnibar__hint"
+msgstr "Omnibar__hint"
+
+#: src/lib/components/omnibar.svelte
+msgid "<0/> to open vault"
+msgstr "<0/> to open vault"
+
+#: src/lib/components/omnibar.svelte
+msgid "<0/> for commands"
+msgstr "<0/> for commands"
+
+#: src/lib/components/omnibar.svelte
+msgid "Omnibar__hint-sep"
+msgstr "Omnibar__hint-sep"
+
+#: src/lib/components/omnibar.svelte
+msgid "title:"
+msgstr "title:"
+
+#: src/lib/components/omnibar.svelte
+msgid "path:"
+msgstr "path:"
+
+#: src/lib/components/omnibar.svelte
+msgid "content:"
+msgstr "content:"
+
+#: src/lib/components/rename_note_dialog.svelte
+#: src/lib/components/save_note_dialog.svelte
+msgid "File Already Exists"
+msgstr "File Already Exists"
+
+#: src/lib/components/rename_note_dialog.svelte
+msgid "Rename Note"
+msgstr "Rename Note"
+
+#. 0: note?.title ?? "this note"; 1: error
+#: src/lib/components/rename_note_dialog.svelte
+msgid "Failed to rename {0}: {1}"
+msgstr "Failed to rename {0}: {1}"
+
+#. 0: new_name.trim()
+#: src/lib/components/rename_note_dialog.svelte
+msgid "A note named \"{0}\" already exists in this folder. Do you want to overwrite it?"
+msgstr "A note named \"{0}\" already exists in this folder. Do you want to overwrite it?"
+
+#. 0: note?.title ?? "this note"
+#: src/lib/components/rename_note_dialog.svelte
+msgid "Enter a new name for {0}."
+msgstr "Enter a new name for {0}."
+
+#: src/lib/components/rename_note_dialog.svelte
+#: src/lib/components/save_note_dialog.svelte
+msgid "Overwrite"
+msgstr "Overwrite"
+
+#: src/lib/components/save_note_dialog.svelte
+msgid "Save Note"
+msgstr "Save Note"
+
+#. 0: error
+#: src/lib/components/save_note_dialog.svelte
+msgid "Failed to save note: {0}"
+msgstr "Failed to save note: {0}"
+
+#. 0: new_path ?? ""
+#: src/lib/components/save_note_dialog.svelte
+msgid "A note already exists at \"{0}\". Do you want to overwrite it?"
+msgstr "A note already exists at \"{0}\". Do you want to overwrite it?"
+
+#: src/lib/components/save_note_dialog.svelte
+msgid "Enter a filename for your note."
+msgstr "Enter a filename for your note."
+
+#. 0: folder_path
+#: src/lib/components/save_note_dialog.svelte
+msgid "Location: {0}/"
+msgstr "Location: {0}/"
+
+#: src/lib/components/save_note_dialog.svelte
+msgid "Checking..."
+msgstr "Checking..."
+
+#: src/lib/components/settings_dialog.svelte
+#: src/lib/components/settings_dialog.svelte
+msgid "Theme"
+msgstr "Theme"
+
+#: src/lib/components/settings_dialog.svelte
+#: src/lib/components/settings_dialog.svelte
+msgid "Layout"
+msgstr "Layout"
+
+#: src/lib/components/settings_dialog.svelte
+#: src/lib/components/settings_dialog.svelte
+msgid "Files"
+msgstr "Files"
+
+#: src/lib/components/settings_dialog.svelte
+#: src/lib/components/settings_dialog.svelte
+msgid "Misc"
+msgstr "Misc"
+
+#: src/lib/components/settings_dialog.svelte
+#: src/lib/components/settings_dialog.svelte
+msgid "Hotkeys"
+msgstr "Hotkeys"
+
+#: src/lib/components/settings_dialog.svelte
+msgid "SettingsDialog"
+msgstr "SettingsDialog"
+
+#: src/lib/components/settings_dialog.svelte
+msgid "Customize your editor experience"
+msgstr "Customize your editor experience"
+
+#: src/lib/components/settings_dialog.svelte
+msgid "SettingsDialog__panels"
+msgstr "SettingsDialog__panels"
+
+#: src/lib/components/settings_dialog.svelte
+msgid "SettingsDialog__nav"
+msgstr "SettingsDialog__nav"
+
+#: src/lib/components/settings_dialog.svelte
+msgid "SettingsDialog__nav-header"
+msgstr "SettingsDialog__nav-header"
+
+#: src/lib/components/settings_dialog.svelte
+msgid "SettingsDialog__nav-item"
+msgstr "SettingsDialog__nav-item"
+
+#: src/lib/components/settings_dialog.svelte
+msgid "SettingsDialog__content"
+msgstr "SettingsDialog__content"
+
+#: src/lib/components/settings_dialog.svelte
+#: src/lib/components/settings_dialog.svelte
+#: src/lib/components/settings_dialog.svelte
+#: src/lib/components/settings_dialog.svelte
+#: src/lib/components/settings_dialog.svelte
+#: src/lib/components/settings_dialog.svelte
+msgid "SettingsDialog__content-header"
+msgstr "SettingsDialog__content-header"
+
+#: src/lib/components/settings_dialog.svelte
+#: src/lib/components/settings_dialog.svelte
+#: src/lib/components/settings_dialog.svelte
+#: src/lib/components/settings_dialog.svelte
+msgid "SettingsDialog__section-content"
+msgstr "SettingsDialog__section-content"
+
+#: src/lib/components/settings_dialog.svelte
+#: src/lib/components/settings_dialog.svelte
+#: src/lib/components/settings_dialog.svelte
+#: src/lib/components/settings_dialog.svelte
+#: src/lib/components/settings_dialog.svelte
+#: src/lib/components/settings_dialog.svelte
+msgid "SettingsDialog__row"
+msgstr "SettingsDialog__row"
+
+#: src/lib/components/settings_dialog.svelte
+#: src/lib/components/settings_dialog.svelte
+#: src/lib/components/settings_dialog.svelte
+#: src/lib/components/settings_dialog.svelte
+#: src/lib/components/settings_dialog.svelte
+msgid "SettingsDialog__label-group"
+msgstr "SettingsDialog__label-group"
+
+#: src/lib/components/settings_dialog.svelte
+#: src/lib/components/settings_dialog.svelte
+#: src/lib/components/settings_dialog.svelte
+#: src/lib/components/settings_dialog.svelte
+#: src/lib/components/settings_dialog.svelte
+#: src/lib/components/settings_dialog.svelte
+msgid "SettingsDialog__label"
+msgstr "SettingsDialog__label"
+
+#: src/lib/components/settings_dialog.svelte
+msgid "Max Open Tabs"
+msgstr "Max Open Tabs"
+
+#: src/lib/components/settings_dialog.svelte
+#: src/lib/components/settings_dialog.svelte
+#: src/lib/components/settings_dialog.svelte
+#: src/lib/components/settings_dialog.svelte
+#: src/lib/components/settings_dialog.svelte
+msgid "SettingsDialog__description"
+msgstr "SettingsDialog__description"
+
+#: src/lib/components/settings_dialog.svelte
+msgid "Limit the number of tabs for better performance"
+msgstr "Limit the number of tabs for better performance"
+
+#: src/lib/components/settings_dialog.svelte
+msgid "Attachment Folder"
+msgstr "Attachment Folder"
+
+#: src/lib/components/settings_dialog.svelte
+msgid "Show Hidden Files"
+msgstr "Show Hidden Files"
+
+#: src/lib/components/settings_dialog.svelte
+msgid "Show dot-prefixed files and folders in the file tree"
+msgstr "Show dot-prefixed files and folders in the file tree"
+
+#: src/lib/components/settings_dialog.svelte
+msgid "Autosave"
+msgstr "Autosave"
+
+#: src/lib/components/settings_dialog.svelte
+msgid "Automatically save Markdown notes after edits"
+msgstr "Automatically save Markdown notes after edits"
+
+#: src/lib/components/settings_dialog.svelte
+msgid "Auto-commit"
+msgstr "Auto-commit"
+
+#: src/lib/components/settings_dialog.svelte
+msgid "Automatically commit saved changes to Git"
+msgstr "Automatically commit saved changes to Git"
+
+#: src/lib/components/settings_dialog.svelte
+msgid "Show Vault Dashboard on Open"
+msgstr "Show Vault Dashboard on Open"
+
+#: src/lib/components/settings_dialog.svelte
+msgid "Open the vault dashboard automatically when a vault is opened"
+msgstr "Open the vault dashboard automatically when a vault is opened"
+
+#: src/lib/components/settings_dialog.svelte
+msgid "SettingsDialog__footer"
+msgstr "SettingsDialog__footer"
+
+#: src/lib/components/settings_dialog.svelte
+msgid "Save Changes"
+msgstr "Save Changes"
+
+#: src/lib/components/settings_dialog.svelte
+msgid "Saved"
+msgstr "Saved"
+
+#: src/lib/components/tab_bar.svelte
+msgid "TabBar"
+msgstr "TabBar"
+
+#: src/lib/components/tab_bar.svelte
+msgid "Open tabs"
+msgstr "Open tabs"
+
+#: src/lib/components/tab_bar.svelte
+msgid "TabBar__scroll-btn TabBar__scroll-btn--left"
+msgstr "TabBar__scroll-btn TabBar__scroll-btn--left"
+
+#: src/lib/components/tab_bar.svelte
+msgid "Scroll tabs left"
+msgstr "Scroll tabs left"
+
+#: src/lib/components/tab_bar.svelte
+#: src/lib/components/tab_bar.svelte
+msgid "TabBar__scroll-icon"
+msgstr "TabBar__scroll-icon"
+
+#: src/lib/components/tab_bar.svelte
+msgid "TabBar__tabs"
+msgstr "TabBar__tabs"
+
+#: src/lib/components/tab_bar.svelte
+msgid "TabBar__tab"
+msgstr "TabBar__tab"
+
+#: src/lib/components/tab_bar.svelte
+msgid "TabBar__tab-icon"
+msgstr "TabBar__tab-icon"
+
+#: src/lib/components/tab_bar.svelte
+msgid "TabBar__icon TabBar__icon--pin"
+msgstr "TabBar__icon TabBar__icon--pin"
+
+#: src/lib/components/tab_bar.svelte
+msgid "TabBar__tab-title"
+msgstr "TabBar__tab-title"
+
+#: src/lib/components/tab_bar.svelte
+msgid "TabBar__dirty-dot"
+msgstr "TabBar__dirty-dot"
+
+#: src/lib/components/tab_bar.svelte
+msgid "Unsaved changes"
+msgstr "Unsaved changes"
+
+#: src/lib/components/tab_bar.svelte
+msgid "TabBar__close-btn"
+msgstr "TabBar__close-btn"
+
+#: src/lib/components/tab_bar.svelte
+msgid "Close tab"
+msgstr "Close tab"
+
+#: src/lib/components/tab_bar.svelte
+msgid "TabBar__close-icon"
+msgstr "TabBar__close-icon"
+
+#: src/lib/components/tab_bar.svelte
+msgid "Close Tab"
+msgstr "Close Tab"
+
+#: src/lib/components/tab_bar.svelte
+msgid "Close Other Tabs"
+msgstr "Close Other Tabs"
+
+#: src/lib/components/tab_bar.svelte
+msgid "Close Tabs to the Right"
+msgstr "Close Tabs to the Right"
+
+#: src/lib/components/tab_bar.svelte
+msgid "Close All Tabs"
+msgstr "Close All Tabs"
+
+#: src/lib/components/tab_bar.svelte
+msgid "Unpin Tab"
+msgstr "Unpin Tab"
+
+#: src/lib/components/tab_bar.svelte
+msgid "Pin Tab"
+msgstr "Pin Tab"
+
+#: src/lib/components/tab_bar.svelte
+msgid "Copy File Path"
+msgstr "Copy File Path"
+
+#: src/lib/components/tab_bar.svelte
+msgid "Reveal in File Tree"
+msgstr "Reveal in File Tree"
+
+#: src/lib/components/tab_bar.svelte
+msgid "Copy Markdown"
+msgstr "Copy Markdown"
+
+#: src/lib/components/tab_bar.svelte
+msgid "TabBar__scroll-btn TabBar__scroll-btn--right"
+msgstr "TabBar__scroll-btn TabBar__scroll-btn--right"
+
+#: src/lib/components/tab_bar.svelte
+msgid "Scroll tabs right"
+msgstr "Scroll tabs right"
+
+#: src/lib/components/tab_bar.svelte
+msgid "TabBar__actions"
+msgstr "TabBar__actions"
+
+#: src/lib/components/tab_bar.svelte
+msgid "TabBar__action-btn"
+msgstr "TabBar__action-btn"
+
+#: src/lib/components/tab_bar.svelte
+msgid "Toggle links panel"
+msgstr "Toggle links panel"
+
+#: src/lib/components/tab_bar.svelte
+msgid "TabBar__action-icon"
+msgstr "TabBar__action-icon"
+
+#. 0: display_name
+#: src/lib/components/tab_close_confirm_dialog.svelte
+msgid "{0} has unsaved changes. Do you want to save before closing?"
+msgstr "{0} has unsaved changes. Do you want to save before closing?"
+
+#: src/lib/components/tab_close_confirm_dialog.svelte
+msgid "TabCloseConfirmDialog__apply-all"
+msgstr "TabCloseConfirmDialog__apply-all"
+
+#. 0: remaining_count; 1: remaining_count > 1 ? "s" : ""
+#: src/lib/components/tab_close_confirm_dialog.svelte
+msgid "Apply to remaining {0} tab{1}"
+msgstr "Apply to remaining {0} tab{1}"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Light"
+msgstr "Light"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Dark"
+msgstr "Dark"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Compact"
+msgstr "Compact"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Normal"
+msgstr "Normal"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Spacious"
+msgstr "Spacious"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Inherit"
+msgstr "Inherit"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Primary"
+msgstr "Primary"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Accent"
+msgstr "Accent"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Default (600)"
+msgstr "Default (600)"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Heavy (700)"
+msgstr "Heavy (700)"
+
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+msgid "Accent Color"
+msgstr "Accent Color"
+
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+msgid "Default"
+msgstr "Default"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Minimal (no bg)"
+msgstr "Minimal (no bg)"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Accent Bar"
+msgstr "Accent Bar"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Borderless"
+msgstr "Borderless"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Filled"
+msgstr "Filled"
+
+#: src/lib/components/theme_settings.svelte
+msgid "ColorField"
+msgstr "ColorField"
+
+#: src/lib/components/theme_settings.svelte
+msgid "ColorField__header"
+msgstr "ColorField__header"
+
+#: src/lib/components/theme_settings.svelte
+msgid "ColorField__header-left"
+msgstr "ColorField__header-left"
+
+#: src/lib/components/theme_settings.svelte
+msgid "ColorField__label"
+msgstr "ColorField__label"
+
+#: src/lib/components/theme_settings.svelte
+msgid "ColorField__reset"
+msgstr "ColorField__reset"
+
+#: src/lib/components/theme_settings.svelte
+msgid "ColorField__header-right"
+msgstr "ColorField__header-right"
+
+#: src/lib/components/theme_settings.svelte
+msgid "ColorField__channel-label ColorField__channel-label--pad"
+msgstr "ColorField__channel-label ColorField__channel-label--pad"
+
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+msgid "ColorField__channel-label"
+msgstr "ColorField__channel-label"
+
+#: src/lib/components/theme_settings.svelte
+msgid "H"
+msgstr "H"
+
+#: src/lib/components/theme_settings.svelte
+msgid "S"
+msgstr "S"
+
+#: src/lib/components/theme_settings.svelte
+msgid "L"
+msgstr "L"
+
+#: src/lib/components/theme_settings.svelte
+msgid "ColorField__body"
+msgstr "ColorField__body"
+
+#: src/lib/components/theme_settings.svelte
+msgid "ColorField__swatches"
+msgstr "ColorField__swatches"
+
+#: src/lib/components/theme_settings.svelte
+msgid "ColorField__swatch"
+msgstr "ColorField__swatch"
+
+#: src/lib/components/theme_settings.svelte
+msgid "ColorField__hsl"
+msgstr "ColorField__hsl"
+
+#: src/lib/components/theme_settings.svelte
+msgid "ColorField__preview"
+msgstr "ColorField__preview"
+
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+msgid "ColorField__channel-input"
+msgstr "ColorField__channel-input"
+
+#: src/lib/components/theme_settings.svelte
+msgid "ThemeSettings"
+msgstr "ThemeSettings"
+
+#: src/lib/components/theme_settings.svelte
+msgid "ThemeSettings__profile-bar"
+msgstr "ThemeSettings__profile-bar"
+
+#: src/lib/components/theme_settings.svelte
+msgid "ThemeSettings__theme-select"
+msgstr "ThemeSettings__theme-select"
+
+#: src/lib/components/theme_settings.svelte
+msgid "ThemeSettings__profile-actions"
+msgstr "ThemeSettings__profile-actions"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Duplicate theme"
+msgstr "Duplicate theme"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Delete theme"
+msgstr "Delete theme"
+
+#: src/lib/components/theme_settings.svelte
+msgid "New theme"
+msgstr "New theme"
+
+#: src/lib/components/theme_settings.svelte
+msgid "ThemeSettings__create-row"
+msgstr "ThemeSettings__create-row"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Theme name..."
+msgstr "Theme name..."
+
+#: src/lib/components/theme_settings.svelte
+msgid "Create"
+msgstr "Create"
+
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+msgid "ThemeSettings__row"
+msgstr "ThemeSettings__row"
+
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+msgid "ThemeSettings__label"
+msgstr "ThemeSettings__label"
+
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/vault_dashboard_dialog.svelte
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "Name"
+msgstr "Name"
+
+#: src/lib/components/theme_settings.svelte
+msgid "ThemeSettings__hint"
+msgstr "ThemeSettings__hint"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Duplicate this theme to customize it."
+msgstr "Duplicate this theme to customize it."
+
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+msgid "ThemeSettings__section-header"
+msgstr "ThemeSettings__section-header"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Interface"
+msgstr "Interface"
+
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+msgid "ThemeSettings__section-content"
+msgstr "ThemeSettings__section-content"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Base"
+msgstr "Base"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Sans Font"
+msgstr "Sans Font"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Mono Font"
+msgstr "Mono Font"
+
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+msgid "ThemeSettings__row--stacked"
+msgstr "ThemeSettings__row--stacked"
+
+#: src/lib/components/theme_settings.svelte
+msgid "ThemeSettings__color-dot"
+msgstr "ThemeSettings__color-dot"
+
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+msgid "ThemeSettings__badge"
+msgstr "ThemeSettings__badge"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Color Intensity"
+msgstr "Color Intensity"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Typography"
+msgstr "Typography"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Font Size"
+msgstr "Font Size"
+
+#. 0: active_theme.font_size.toFixed(2)
+#: src/lib/components/theme_settings.svelte
+msgid "{0}rem"
+msgstr "{0}rem"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Line Height"
+msgstr "Line Height"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Content Spacing"
+msgstr "Content Spacing"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Body Text"
+msgstr "Body Text"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Headings"
+msgstr "Headings"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Color"
+msgstr "Color"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Weight"
+msgstr "Weight"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Bold & Italic"
+msgstr "Bold & Italic"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Bold Style"
+msgstr "Bold Style"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Bold Color"
+msgstr "Bold Color"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Italic Color"
+msgstr "Italic Color"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Blockquotes"
+msgstr "Blockquotes"
+
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+msgid "Style"
+msgstr "Style"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Border"
+msgstr "Border"
+
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+msgid "Text"
+msgstr "Text"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Inline Code"
+msgstr "Inline Code"
+
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+#: src/lib/components/theme_settings.svelte
+msgid "Background"
+msgstr "Background"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Code Blocks"
+msgstr "Code Blocks"
+
+#: src/lib/components/theme_settings.svelte
+msgid "Highlights"
+msgstr "Highlights"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "VaultDashboard"
+msgstr "VaultDashboard"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "VaultDashboard__title"
+msgstr "VaultDashboard__title"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "Vault"
+msgstr "Vault"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "VaultDashboard__subtitle"
+msgstr "VaultDashboard__subtitle"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "Dashboard overview"
+msgstr "Dashboard overview"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "VaultDashboard__body"
+msgstr "VaultDashboard__body"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+#: src/lib/components/vault_dashboard_dialog.svelte
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "VaultDashboard__section"
+msgstr "VaultDashboard__section"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+#: src/lib/components/vault_dashboard_dialog.svelte
+#: src/lib/components/vault_dashboard_dialog.svelte
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "VaultDashboard__section-header"
+msgstr "VaultDashboard__section-header"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "Overview"
+msgstr "Overview"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "VaultDashboard__stats"
+msgstr "VaultDashboard__stats"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "VaultDashboard__stat"
+msgstr "VaultDashboard__stat"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "VaultDashboard__stat-icon"
+msgstr "VaultDashboard__stat-icon"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "VaultDashboard__stat-value"
+msgstr "VaultDashboard__stat-value"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "VaultDashboard__stat-label"
+msgstr "VaultDashboard__stat-label"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "Quick Actions"
+msgstr "Quick Actions"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "VaultDashboard__actions"
+msgstr "VaultDashboard__actions"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "<0/> Search Vault"
+msgstr "<0/> Search Vault"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "<0/> Open Recent"
+msgstr "<0/> Open Recent"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "VaultDashboard__action--placeholder"
+msgstr "VaultDashboard__action--placeholder"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "<0/> View All Tags"
+msgstr "<0/> View All Tags"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "Recent Activity"
+msgstr "Recent Activity"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "VaultDashboard__recent-list"
+msgstr "VaultDashboard__recent-list"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "VaultDashboard__recent-item"
+msgstr "VaultDashboard__recent-item"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "VaultDashboard__recent-icon"
+msgstr "VaultDashboard__recent-icon"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "VaultDashboard__recent-title"
+msgstr "VaultDashboard__recent-title"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "VaultDashboard__recent-path"
+msgstr "VaultDashboard__recent-path"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "VaultDashboard__empty"
+msgstr "VaultDashboard__empty"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "VaultDashboard__empty-icon"
+msgstr "VaultDashboard__empty-icon"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "VaultDashboard__empty-text"
+msgstr "VaultDashboard__empty-text"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "No recent notes yet"
+msgstr "No recent notes yet"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "VaultDashboard__section VaultDashboard__section--info"
+msgstr "VaultDashboard__section VaultDashboard__section--info"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "Vault Info"
+msgstr "Vault Info"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "VaultDashboard__info-grid"
+msgstr "VaultDashboard__info-grid"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+#: src/lib/components/vault_dashboard_dialog.svelte
+#: src/lib/components/vault_dashboard_dialog.svelte
+#: src/lib/components/vault_dashboard_dialog.svelte
+#: src/lib/components/vault_dashboard_dialog.svelte
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "VaultDashboard__info-label"
+msgstr "VaultDashboard__info-label"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+#: src/lib/components/vault_dashboard_dialog.svelte
+#: src/lib/components/vault_dashboard_dialog.svelte
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "VaultDashboard__info-value"
+msgstr "VaultDashboard__info-value"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "VaultDashboard__info-value VaultDashboard__info-value--mono"
+msgstr "VaultDashboard__info-value VaultDashboard__info-value--mono"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "Notes"
+msgstr "Notes"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "Created"
+msgstr "Created"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "Last Opened"
+msgstr "Last Opened"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "Status"
+msgstr "Status"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "VaultDashboard__info-value VaultDashboard__info-status"
+msgstr "VaultDashboard__info-value VaultDashboard__info-status"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "VaultDashboard__info-status-icon VaultDashboard__info-status-icon--ok"
+msgstr "VaultDashboard__info-status-icon VaultDashboard__info-status-icon--ok"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "<0/> Available"
+msgstr "<0/> Available"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "VaultDashboard__info-status-icon VaultDashboard__info-status-icon--unavailable"
+msgstr "VaultDashboard__info-status-icon VaultDashboard__info-status-icon--unavailable"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "<0/> Unavailable"
+msgstr "<0/> Unavailable"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel"
+msgstr "DashboardPanel"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+#: src/lib/components/vault_dashboard_panel.svelte
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__section"
+msgstr "DashboardPanel__section"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+#: src/lib/components/vault_dashboard_panel.svelte
+#: src/lib/components/vault_dashboard_panel.svelte
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__section-title"
+msgstr "DashboardPanel__section-title"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__cards"
+msgstr "DashboardPanel__cards"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__card"
+msgstr "DashboardPanel__card"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__card-icon"
+msgstr "DashboardPanel__card-icon"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__card-body"
+msgstr "DashboardPanel__card-body"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__card-value"
+msgstr "DashboardPanel__card-value"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__card-label"
+msgstr "DashboardPanel__card-label"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "Folders"
+msgstr "Folders"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "Recent Notes"
+msgstr "Recent Notes"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__recent-list"
+msgstr "DashboardPanel__recent-list"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__recent-item"
+msgstr "DashboardPanel__recent-item"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__recent-name"
+msgstr "DashboardPanel__recent-name"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__recent-time"
+msgstr "DashboardPanel__recent-time"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__empty"
+msgstr "DashboardPanel__empty"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__actions"
+msgstr "DashboardPanel__actions"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+#: src/lib/components/vault_dashboard_panel.svelte
+#: src/lib/components/vault_dashboard_panel.svelte
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__action-button"
+msgstr "DashboardPanel__action-button"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+#: src/lib/components/vault_dashboard_panel.svelte
+#: src/lib/components/vault_dashboard_panel.svelte
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__action-icon"
+msgstr "DashboardPanel__action-icon"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "Search Vault"
+msgstr "Search Vault"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "Reindex Vault"
+msgstr "Reindex Vault"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "View Tags"
+msgstr "View Tags"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__section DashboardPanel__section--info"
+msgstr "DashboardPanel__section DashboardPanel__section--info"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__info-list"
+msgstr "DashboardPanel__info-list"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+#: src/lib/components/vault_dashboard_panel.svelte
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__info-row"
+msgstr "DashboardPanel__info-row"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+#: src/lib/components/vault_dashboard_panel.svelte
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__info-label"
+msgstr "DashboardPanel__info-label"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__info-value"
+msgstr "DashboardPanel__info-value"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__info-value DashboardPanel__info-value--mono"
+msgstr "DashboardPanel__info-value DashboardPanel__info-value--mono"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "Recent Size"
+msgstr "Recent Size"
+
+#: src/lib/components/vault_dialog.svelte
+msgid "VaultDialog"
+msgstr "VaultDialog"
+
+#: src/lib/components/vault_selection_panel.svelte
+msgid "ArrowDown"
+msgstr "ArrowDown"
+
+#: src/lib/components/vault_selection_panel.svelte
+msgid "ArrowUp"
+msgstr "ArrowUp"
+
+#: src/lib/components/vault_selection_panel.svelte
+msgid "VaultPanel"
+msgstr "VaultPanel"
+
+#: src/lib/components/vault_selection_panel.svelte
+msgid "VaultPanel__dialog-header"
+msgstr "VaultPanel__dialog-header"
+
+#: src/lib/components/vault_selection_panel.svelte
+#: src/lib/components/vault_selection_panel.svelte
+msgid "Select Vault"
+msgstr "Select Vault"
+
+#: src/lib/components/vault_selection_panel.svelte
+#: src/lib/components/vault_selection_panel.svelte
+msgid "Choose a vault directory or select from recent vaults"
+msgstr "Choose a vault directory or select from recent vaults"
+
+#: src/lib/components/vault_selection_panel.svelte
+#: src/lib/components/vault_selection_panel.svelte
+msgid "VaultPanel__body"
+msgstr "VaultPanel__body"
+
+#: src/lib/components/vault_selection_panel.svelte
+msgid "VaultPanel__vault-item"
+msgstr "VaultPanel__vault-item"
+
+#: src/lib/components/vault_selection_panel.svelte
+msgid "VaultPanel__vault-select-btn"
+msgstr "VaultPanel__vault-select-btn"
+
+#: src/lib/components/vault_selection_panel.svelte
+msgid "VaultPanel__vault-info"
+msgstr "VaultPanel__vault-info"
+
+#: src/lib/components/vault_selection_panel.svelte
+msgid "VaultPanel__vault-name-row"
+msgstr "VaultPanel__vault-name-row"
+
+#: src/lib/components/vault_selection_panel.svelte
+msgid "VaultPanel__vault-name"
+msgstr "VaultPanel__vault-name"
+
+#: src/lib/components/vault_selection_panel.svelte
+msgid "VaultPanel__badge VaultPanel__badge--unavailable"
+msgstr "VaultPanel__badge VaultPanel__badge--unavailable"
+
+#: src/lib/components/vault_selection_panel.svelte
+msgid "VaultPanel__vault-path"
+msgstr "VaultPanel__vault-path"
+
+#: src/lib/components/vault_selection_panel.svelte
+msgid "VaultPanel__vault-meta"
+msgstr "VaultPanel__vault-meta"
+
+#: src/lib/components/vault_selection_panel.svelte
+msgid "VaultPanel__meta-sep"
+msgstr "VaultPanel__meta-sep"
+
+#: src/lib/components/vault_selection_panel.svelte
+msgid "VaultPanel__vault-actions"
+msgstr "VaultPanel__vault-actions"
+
+#: src/lib/components/vault_selection_panel.svelte
+#: src/lib/components/vault_selection_panel.svelte
+msgid "VaultPanel__icon-btn"
+msgstr "VaultPanel__icon-btn"
+
+#: src/lib/components/vault_selection_panel.svelte
+msgid "Unpin vault"
+msgstr "Unpin vault"
+
+#: src/lib/components/vault_selection_panel.svelte
+msgid "Pin vault"
+msgstr "Pin vault"
+
+#: src/lib/components/vault_selection_panel.svelte
+msgid "Remove vault from list"
+msgstr "Remove vault from list"
+
+#: src/lib/components/vault_selection_panel.svelte
+msgid "VaultPanel__check-icon"
+msgstr "VaultPanel__check-icon"
+
+#: src/lib/components/vault_selection_panel.svelte
+msgid "VaultPanel__action-btn"
+msgstr "VaultPanel__action-btn"
+
+#: src/lib/components/vault_selection_panel.svelte
+msgid "<0/> Choose Vault Directory"
+msgstr "<0/> Choose Vault Directory"
+
+#: src/lib/components/vault_selection_panel.svelte
+msgid "VaultPanel__error"
+msgstr "VaultPanel__error"
+
+#: src/lib/components/vault_selection_panel.svelte
+msgid "VaultPanel__recent"
+msgstr "VaultPanel__recent"
+
+#: src/lib/components/vault_selection_panel.svelte
+msgid "VaultPanel__search"
+msgstr "VaultPanel__search"
+
+#: src/lib/components/vault_selection_panel.svelte
+msgid "Search vaults..."
+msgstr "Search vaults..."
+
+#: src/lib/components/vault_selection_panel.svelte
+msgid "Search vaults"
+msgstr "Search vaults"
+
+#: src/lib/components/vault_selection_panel.svelte
+msgid "VaultPanel__sections"
+msgstr "VaultPanel__sections"
+
+#: src/lib/components/vault_selection_panel.svelte
+#: src/lib/components/vault_selection_panel.svelte
+msgid "VaultPanel__section"
+msgstr "VaultPanel__section"
+
+#: src/lib/components/vault_selection_panel.svelte
+#: src/lib/components/vault_selection_panel.svelte
+msgid "VaultPanel__section-title"
+msgstr "VaultPanel__section-title"
+
+#: src/lib/components/vault_selection_panel.svelte
+msgid "VaultPanel__section-icon"
+msgstr "VaultPanel__section-icon"
+
+#: src/lib/components/vault_selection_panel.svelte
+msgid "<0/> Pinned"
+msgstr "<0/> Pinned"
+
+#: src/lib/components/vault_selection_panel.svelte
+#: src/lib/components/vault_selection_panel.svelte
+msgid "VaultPanel__list"
+msgstr "VaultPanel__list"
+
+#: src/lib/components/vault_selection_panel.svelte
+msgid "VaultPanel__divider"
+msgstr "VaultPanel__divider"
+
+#: src/lib/components/vault_selection_panel.svelte
+msgid "VaultPanel__empty-filter"
+msgstr "VaultPanel__empty-filter"
+
+#: src/lib/components/vault_selection_panel.svelte
+msgid "No vaults match your search"
+msgstr "No vaults match your search"
+
+#: src/lib/components/vault_selection_panel.svelte
+msgid "VaultPanel__empty"
+msgstr "VaultPanel__empty"
+
+#: src/lib/components/vault_selection_panel.svelte
+msgid "VaultPanel__empty-title"
+msgstr "VaultPanel__empty-title"
+
+#: src/lib/components/vault_selection_panel.svelte
+msgid "No recent vaults"
+msgstr "No recent vaults"
+
+#: src/lib/components/vault_selection_panel.svelte
+msgid "VaultPanel__empty-desc"
+msgstr "VaultPanel__empty-desc"
+
+#: src/lib/components/vault_selection_panel.svelte
+msgid "Choose a vault directory to get started"
+msgstr "Choose a vault directory to get started"
+
+#: src/lib/components/version_history_dialog.svelte
+msgid "VersionHistory__dialog"
+msgstr "VersionHistory__dialog"
+
+#: src/lib/components/version_history_dialog.svelte
+msgid "VersionHistory__title"
+msgstr "VersionHistory__title"
+
+#: src/lib/components/version_history_dialog.svelte
+msgid "VersionHistory__title-icon"
+msgstr "VersionHistory__title-icon"
+
+#: src/lib/components/version_history_dialog.svelte
+msgid "<0/> Version History"
+msgstr "<0/> Version History"
+
+#: src/lib/components/version_history_dialog.svelte
+msgid "VersionHistory__description"
+msgstr "VersionHistory__description"
+
+#: src/lib/components/version_history_dialog.svelte
+msgid "VersionHistory__body"
+msgstr "VersionHistory__body"
+
+#: src/lib/components/version_history_dialog.svelte
+msgid "VersionHistory__timeline"
+msgstr "VersionHistory__timeline"
+
+#: src/lib/components/version_history_dialog.svelte
+msgid "VersionHistory__loading"
+msgstr "VersionHistory__loading"
+
+#: src/lib/components/version_history_dialog.svelte
+msgid "Loading history..."
+msgstr "Loading history..."
+
+#: src/lib/components/version_history_dialog.svelte
+msgid "VersionHistory__empty"
+msgstr "VersionHistory__empty"
+
+#: src/lib/components/version_history_dialog.svelte
+msgid "No commits found"
+msgstr "No commits found"
+
+#: src/lib/components/version_history_dialog.svelte
+msgid "VersionHistory__commit"
+msgstr "VersionHistory__commit"
+
+#: src/lib/components/version_history_dialog.svelte
+msgid "VersionHistory__commit-time"
+msgstr "VersionHistory__commit-time"
+
+#: src/lib/components/version_history_dialog.svelte
+msgid "VersionHistory__commit-message"
+msgstr "VersionHistory__commit-message"
+
+#: src/lib/components/version_history_dialog.svelte
+msgid "VersionHistory__commit-author"
+msgstr "VersionHistory__commit-author"
+
+#: src/lib/components/version_history_dialog.svelte
+msgid "VersionHistory__commit-hash"
+msgstr "VersionHistory__commit-hash"
+
+#: src/lib/components/version_history_dialog.svelte
+msgid "VersionHistory__detail"
+msgstr "VersionHistory__detail"
+
+#: src/lib/components/version_history_dialog.svelte
+msgid "VersionHistory__diff-header"
+msgstr "VersionHistory__diff-header"
+
+#: src/lib/components/version_history_dialog.svelte
+msgid "VersionHistory__diff-stats"
+msgstr "VersionHistory__diff-stats"
+
+#: src/lib/components/version_history_dialog.svelte
+msgid "VersionHistory__diff-additions"
+msgstr "VersionHistory__diff-additions"
+
+#: src/lib/components/version_history_dialog.svelte
+msgid "VersionHistory__diff-deletions"
+msgstr "VersionHistory__diff-deletions"
+
+#: src/lib/components/version_history_dialog.svelte
+msgid "VersionHistory__diff-content"
+msgstr "VersionHistory__diff-content"
+
+#: src/lib/components/version_history_dialog.svelte
+msgid "VersionHistory__preview"
+msgstr "VersionHistory__preview"
+
+#: src/lib/components/version_history_dialog.svelte
+msgid "VersionHistory__placeholder"
+msgstr "VersionHistory__placeholder"
+
+#: src/lib/components/version_history_dialog.svelte
+msgid "Select a commit to view changes"
+msgstr "Select a commit to view changes"
+
+#: src/lib/components/version_history_dialog.svelte
+msgid "Restoring..."
+msgstr "Restoring..."
+
+#: src/lib/components/version_history_dialog.svelte
+msgid "Restore This Version"
+msgstr "Restore This Version"
+
+#: src/lib/components/virtual_file_tree.svelte
+msgid "File tree"
+msgstr "File tree"
+
+#: src/lib/components/virtual_file_tree.svelte
+msgid "DragGhost"
+msgstr "DragGhost"
+
+#: src/lib/components/workspace_layout.svelte
+#: src/lib/components/workspace_layout.svelte
+#: src/lib/components/workspace_layout.svelte
+msgid "Refresh"
+msgstr "Refresh"
+
+#: src/lib/components/workspace_layout.svelte
+#: src/lib/components/workspace_layout.svelte
+msgid "Collapse All"
+msgstr "Collapse All"
+
+#: src/lib/components/workspace_layout.svelte
+msgid "SidebarHeader"
+msgstr "SidebarHeader"
+
+#: src/lib/components/workspace_layout.svelte
+#: src/lib/components/workspace_layout.svelte
+msgid "SidebarHeader__title"
+msgstr "SidebarHeader__title"
+
+#: src/lib/components/workspace_layout.svelte
+msgid "SidebarHeader__title SidebarHeader__title--button"
+msgstr "SidebarHeader__title SidebarHeader__title--button"
+
+#: src/lib/components/workspace_layout.svelte
+msgid "Select vault root"
+msgstr "Select vault root"
+
+#: src/lib/components/workspace_layout.svelte
+msgid "SidebarHeader__actions"
+msgstr "SidebarHeader__actions"
+
+#: src/lib/components/workspace_layout.svelte
+msgid "SidebarHeaderButton"
+msgstr "SidebarHeaderButton"
+
+#: src/lib/components/workspace_layout.svelte
+msgid "SidebarHeaderIcon"
+msgstr "SidebarHeaderIcon"
+
+#: src/lib/reactors/op_toast.reactor.svelte.ts
+msgid "Copied to clipboard"
+msgstr "Copied to clipboard"
+
+#: src/lib/reactors/op_toast.reactor.svelte.ts
+msgid "Clipboard write failed"
+msgstr "Clipboard write failed"
+
+#: src/lib/reactors/op_toast.reactor.svelte.ts
+msgid "Failed to copy to clipboard"
+msgstr "Failed to copy to clipboard"
+
+#: src/lib/components/ui/sidebar/sidebar-rail.svelte
+#: src/lib/components/ui/sidebar/sidebar-rail.svelte
+#: src/lib/components/ui/sidebar/sidebar-trigger.svelte
+msgid "Toggle Sidebar"
+msgstr "Toggle Sidebar"
+
+#: src/lib/components/ui/sidebar/sidebar.svelte
+msgid "Sidebar"
+msgstr "Sidebar"
+
+#: src/lib/components/ui/sidebar/sidebar.svelte
+msgid "Displays the mobile sidebar."
+msgstr "Displays the mobile sidebar."

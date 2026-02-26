@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "version": "0.1.0",
-  "packageManager": "pnpm@10.27.0",
+  "packageManager": "pnpm@10.30.2",
   "engines": {
     "node": ">=20"
   },
@@ -37,13 +37,16 @@
     "@tauri-apps/plugin-log": "^2.8.0",
     "@tauri-apps/plugin-opener": "^2.5.3",
     "@tauri-apps/plugin-updater": "^2.10.0",
+    "@wuchale/svelte": "^0.18.2",
+    "@wuchale/vite-plugin": "^0.17.0",
     "clsx": "^2.1.1",
     "codemirror": "^6.0.2",
     "formsnap": "^2.0.1",
     "isomorphic-git": "^1.37.1",
     "lucide-static": "^0.563.0",
     "prismjs": "^1.30.0",
-    "svelte-themes": "^2.0.10"
+    "svelte-themes": "^2.0.10",
+    "wuchale": "^0.20.0"
   },
   "devDependencies": {
     "@internationalized/date": "^3.10.1",
