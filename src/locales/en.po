@@ -1,19 +1,22 @@
 msgid ""
 msgstr ""
-"Plural-Forms: nplurals=2; plural=n == 1 ? 0 : 1;\n"
-"Source-Language: en\n"
-"Language: en\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
-"Content-Transfer-Encoding: 8bit\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-02-26T08:57:46.598Z\n"
 "PO-Revision-Date: 2026-02-26T08:57:46.598Z\n"
+"Last-Translator: \n"
+"Language: en\n"
+"Language-Team: \n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n == 1 ? 0 : 1;\n"
+"Source-Language: en\n"
+"MIME-Version: 1.0\n"
 
 #: src/routes/+layout.svelte
 msgid "Unhandled error"
 msgstr "Unhandled error"
 
-#: src/routes/+layout.svelte
 #: src/routes/+layout.svelte
 msgid "Something went wrong"
 msgstr "Something went wrong"
@@ -27,14 +30,9 @@ msgid "ActivityBar"
 msgstr "ActivityBar"
 
 #: src/lib/components/activity_bar.svelte
-#: src/lib/components/activity_bar.svelte
 msgid "ActivityBar__section"
 msgstr "ActivityBar__section"
 
-#: src/lib/components/activity_bar.svelte
-#: src/lib/components/activity_bar.svelte
-#: src/lib/components/activity_bar.svelte
-#: src/lib/components/activity_bar.svelte
 #: src/lib/components/activity_bar.svelte
 msgid "ActivityBar__button"
 msgstr "ActivityBar__button"
@@ -43,10 +41,6 @@ msgstr "ActivityBar__button"
 msgid "Explorer"
 msgstr "Explorer"
 
-#: src/lib/components/activity_bar.svelte
-#: src/lib/components/activity_bar.svelte
-#: src/lib/components/activity_bar.svelte
-#: src/lib/components/activity_bar.svelte
 #: src/lib/components/activity_bar.svelte
 msgid "ActivityBar__icon"
 msgstr "ActivityBar__icon"
@@ -63,19 +57,16 @@ msgstr "Starred"
 
 #: src/lib/components/activity_bar.svelte
 #: src/lib/components/help_dialog.svelte
-#: src/lib/components/help_dialog.svelte
 msgid "Help"
 msgstr "Help"
 
 #: src/lib/components/activity_bar.svelte
-#: src/lib/components/settings_dialog.svelte
 #: src/lib/components/settings_dialog.svelte
 msgid "Settings"
 msgstr "Settings"
 
 #: src/lib/components/checkpoint_dialog.svelte
 #: src/lib/components/create_folder_dialog.svelte
-#: src/lib/components/file_tree_row.svelte
 #: src/lib/components/file_tree_row.svelte
 #: src/lib/components/find_in_file_bar.svelte
 #: src/lib/components/rename_folder_dialog.svelte
@@ -88,7 +79,6 @@ msgstr "Settings"
 msgid "Enter"
 msgstr "Enter"
 
-#: src/lib/components/checkpoint_dialog.svelte
 #: src/lib/components/checkpoint_dialog.svelte
 msgid "Create Checkpoint"
 msgstr "Create Checkpoint"
@@ -114,13 +104,8 @@ msgstr "What changed?"
 #: src/lib/components/filetree_move_conflict_dialog.svelte
 #: src/lib/components/hotkey_recorder_dialog.svelte
 #: src/lib/components/image_paste_dialog.svelte
-#: src/lib/components/image_paste_dialog.svelte
 #: src/lib/components/rename_folder_dialog.svelte
 #: src/lib/components/rename_note_dialog.svelte
-#: src/lib/components/rename_note_dialog.svelte
-#: src/lib/components/rename_note_dialog.svelte
-#: src/lib/components/save_note_dialog.svelte
-#: src/lib/components/save_note_dialog.svelte
 #: src/lib/components/save_note_dialog.svelte
 #: src/lib/components/settings_dialog.svelte
 #: src/lib/components/tab_close_confirm_dialog.svelte
@@ -132,7 +117,6 @@ msgstr "Cancel"
 msgid "Creating..."
 msgstr "Creating..."
 
-#: src/lib/components/confirm_cross_vault_open_dialog.svelte
 #: src/lib/components/confirm_cross_vault_open_dialog.svelte
 msgid "Switch Vault"
 msgstr "Switch Vault"
@@ -166,7 +150,6 @@ msgstr "Don't Save"
 
 #: src/lib/components/confirm_vault_switch_dialog.svelte
 #: src/lib/components/image_paste_dialog.svelte
-#: src/lib/components/save_note_dialog.svelte
 #: src/lib/components/save_note_dialog.svelte
 #: src/lib/components/settings_dialog.svelte
 msgid "Saving..."
@@ -265,7 +248,6 @@ msgstr "Deleting..."
 #: src/lib/components/delete_folder_dialog.svelte
 #: src/lib/components/delete_note_dialog.svelte
 #: src/lib/components/file_tree_row.svelte
-#: src/lib/components/file_tree_row.svelte
 #: src/lib/components/tab_bar.svelte
 msgid "Delete"
 msgstr "Delete"
@@ -293,12 +275,9 @@ msgid "StatusBar"
 msgstr "StatusBar"
 
 #: src/lib/components/editor_status_bar.svelte
-#: src/lib/components/editor_status_bar.svelte
 msgid "StatusBar__section"
 msgstr "StatusBar__section"
 
-#: src/lib/components/editor_status_bar.svelte
-#: src/lib/components/editor_status_bar.svelte
 #: src/lib/components/editor_status_bar.svelte
 msgid "StatusBar__item"
 msgstr "StatusBar__item"
@@ -308,12 +287,6 @@ msgstr "StatusBar__item"
 msgid "Ln {0}, Col {1}"
 msgstr "Ln {0}, Col {1}"
 
-#: src/lib/components/editor_status_bar.svelte
-#: src/lib/components/editor_status_bar.svelte
-#: src/lib/components/editor_status_bar.svelte
-#: src/lib/components/editor_status_bar.svelte
-#: src/lib/components/editor_status_bar.svelte
-#: src/lib/components/editor_status_bar.svelte
 #: src/lib/components/editor_status_bar.svelte
 msgid "StatusBar__separator"
 msgstr "StatusBar__separator"
@@ -386,8 +359,6 @@ msgid "TreeRow"
 msgstr "TreeRow"
 
 #: src/lib/components/file_tree_row.svelte
-#: src/lib/components/file_tree_row.svelte
-#: src/lib/components/file_tree_row.svelte
 msgid "TreeRow__toggle"
 msgstr "TreeRow__toggle"
 
@@ -396,11 +367,9 @@ msgid "Failed to load folder"
 msgstr "Failed to load folder"
 
 #: src/lib/components/file_tree_row.svelte
-#: src/lib/components/file_tree_row.svelte
 msgid "Retry loading"
 msgstr "Retry loading"
 
-#: src/lib/components/file_tree_row.svelte
 #: src/lib/components/file_tree_row.svelte
 msgid "TreeRow__icon TreeRow__icon--error"
 msgstr "TreeRow__icon TreeRow__icon--error"
@@ -414,21 +383,17 @@ msgid "Expand"
 msgstr "Expand"
 
 #: src/lib/components/file_tree_row.svelte
-#: src/lib/components/file_tree_row.svelte
 msgid "TreeRow__icon TreeRow__icon--spin"
 msgstr "TreeRow__icon TreeRow__icon--spin"
 
-#: src/lib/components/file_tree_row.svelte
 #: src/lib/components/file_tree_row.svelte
 msgid "TreeRow__icon"
 msgstr "TreeRow__icon"
 
 #: src/lib/components/file_tree_row.svelte
-#: src/lib/components/file_tree_row.svelte
 msgid "TreeRow__label"
 msgstr "TreeRow__label"
 
-#: src/lib/components/file_tree_row.svelte
 #: src/lib/components/file_tree_row.svelte
 msgid "TreeRow__star-icon"
 msgstr "TreeRow__star-icon"
@@ -449,7 +414,6 @@ msgstr "TreeRow TreeRow--load-more"
 msgid "Retry loading more"
 msgstr "Retry loading more"
 
-#: src/lib/components/file_tree_row.svelte
 #: src/lib/components/file_tree_row.svelte
 msgid "TreeRow__label TreeRow__label--muted"
 msgstr "TreeRow__label TreeRow__label--muted"
@@ -492,18 +456,15 @@ msgid "New Folder"
 msgstr "New Folder"
 
 #: src/lib/components/file_tree_row.svelte
-#: src/lib/components/file_tree_row.svelte
 #: src/lib/components/tab_bar.svelte
 msgid "Unstar"
 msgstr "Unstar"
 
 #: src/lib/components/file_tree_row.svelte
-#: src/lib/components/file_tree_row.svelte
 #: src/lib/components/tab_bar.svelte
 msgid "Star"
 msgstr "Star"
 
-#: src/lib/components/file_tree_row.svelte
 #: src/lib/components/file_tree_row.svelte
 #: src/lib/components/rename_folder_dialog.svelte
 #: src/lib/components/rename_note_dialog.svelte
@@ -554,7 +515,6 @@ msgstr "Find in file..."
 msgid "FindInFileBar__count"
 msgstr "FindInFileBar__count"
 
-#: src/lib/components/find_in_file_bar.svelte
 #: src/lib/components/find_in_file_bar.svelte
 msgid "FindInFileBar__nav"
 msgstr "FindInFileBar__nav"
@@ -679,7 +639,6 @@ msgstr "Editing"
 #: src/lib/components/help_dialog.svelte
 #: src/lib/components/hotkeys_panel.svelte
 #: src/lib/components/settings_dialog.svelte
-#: src/lib/components/settings_dialog.svelte
 msgid "Git"
 msgstr "Git"
 
@@ -712,7 +671,6 @@ msgid "HelpDialog__content"
 msgstr "HelpDialog__content"
 
 #: src/lib/components/help_dialog.svelte
-#: src/lib/components/help_dialog.svelte
 msgid "HelpDialog__content-header"
 msgstr "HelpDialog__content-header"
 
@@ -721,11 +679,9 @@ msgid "Keyboard Shortcuts"
 msgstr "Keyboard Shortcuts"
 
 #: src/lib/components/help_dialog.svelte
-#: src/lib/components/help_dialog.svelte
 msgid "HelpDialog__search-wrapper"
 msgstr "HelpDialog__search-wrapper"
 
-#: src/lib/components/help_dialog.svelte
 #: src/lib/components/help_dialog.svelte
 msgid "HelpDialog__search-icon"
 msgstr "HelpDialog__search-icon"
@@ -735,7 +691,6 @@ msgid "Filter shortcuts..."
 msgstr "Filter shortcuts..."
 
 #: src/lib/components/help_dialog.svelte
-#: src/lib/components/help_dialog.svelte
 msgid "HelpDialog__search"
 msgstr "HelpDialog__search"
 
@@ -744,26 +699,21 @@ msgid "HelpDialog__shortcut-list"
 msgstr "HelpDialog__shortcut-list"
 
 #: src/lib/components/help_dialog.svelte
-#: src/lib/components/help_dialog.svelte
 msgid "HelpDialog__section"
 msgstr "HelpDialog__section"
 
-#: src/lib/components/help_dialog.svelte
 #: src/lib/components/help_dialog.svelte
 msgid "HelpDialog__section-header"
 msgstr "HelpDialog__section-header"
 
 #: src/lib/components/help_dialog.svelte
-#: src/lib/components/help_dialog.svelte
 msgid "HelpDialog__section-content"
 msgstr "HelpDialog__section-content"
 
 #: src/lib/components/help_dialog.svelte
-#: src/lib/components/help_dialog.svelte
 msgid "HelpDialog__shortcut-row"
 msgstr "HelpDialog__shortcut-row"
 
-#: src/lib/components/help_dialog.svelte
 #: src/lib/components/help_dialog.svelte
 msgid "HelpDialog__shortcut-label"
 msgstr "HelpDialog__shortcut-label"
@@ -782,7 +732,6 @@ msgstr "Not bound"
 msgid "Editor"
 msgstr "Editor"
 
-#: src/lib/components/help_dialog.svelte
 #: src/lib/components/help_dialog.svelte
 msgid "HelpDialog__empty"
 msgstr "HelpDialog__empty"
@@ -998,7 +947,6 @@ msgid "HotkeysPanel__controls"
 msgstr "HotkeysPanel__controls"
 
 #: src/lib/components/hotkeys_panel.svelte
-#: src/lib/components/hotkeys_panel.svelte
 msgid "HotkeysPanel__icon-btn"
 msgstr "HotkeysPanel__icon-btn"
 
@@ -1125,7 +1073,6 @@ msgid "Backlinks"
 msgstr "Backlinks"
 
 #: src/lib/components/links_panel.svelte
-#: src/lib/components/links_panel.svelte
 msgid "LinksPanel__loading"
 msgstr "LinksPanel__loading"
 
@@ -1134,7 +1081,6 @@ msgid "Loading backlinks..."
 msgstr "Loading backlinks..."
 
 #: src/lib/components/links_panel.svelte
-#: src/lib/components/links_panel.svelte
 msgid "LinksPanel__error"
 msgstr "LinksPanel__error"
 
@@ -1142,9 +1088,6 @@ msgstr "LinksPanel__error"
 msgid "Backlinks unavailable"
 msgstr "Backlinks unavailable"
 
-#: src/lib/components/links_panel.svelte
-#: src/lib/components/links_panel.svelte
-#: src/lib/components/links_panel.svelte
 #: src/lib/components/links_panel.svelte
 msgid "LinksPanel__empty"
 msgstr "LinksPanel__empty"
@@ -1199,19 +1142,9 @@ msgid "NoteDetailsDialog__grid"
 msgstr "NoteDetailsDialog__grid"
 
 #: src/lib/components/note_details_dialog.svelte
-#: src/lib/components/note_details_dialog.svelte
-#: src/lib/components/note_details_dialog.svelte
-#: src/lib/components/note_details_dialog.svelte
-#: src/lib/components/note_details_dialog.svelte
-#: src/lib/components/note_details_dialog.svelte
 msgid "NoteDetailsDialog__row"
 msgstr "NoteDetailsDialog__row"
 
-#: src/lib/components/note_details_dialog.svelte
-#: src/lib/components/note_details_dialog.svelte
-#: src/lib/components/note_details_dialog.svelte
-#: src/lib/components/note_details_dialog.svelte
-#: src/lib/components/note_details_dialog.svelte
 #: src/lib/components/note_details_dialog.svelte
 msgid "NoteDetailsDialog__label"
 msgstr "NoteDetailsDialog__label"
@@ -1220,10 +1153,6 @@ msgstr "NoteDetailsDialog__label"
 msgid "Title"
 msgstr "Title"
 
-#: src/lib/components/note_details_dialog.svelte
-#: src/lib/components/note_details_dialog.svelte
-#: src/lib/components/note_details_dialog.svelte
-#: src/lib/components/note_details_dialog.svelte
 #: src/lib/components/note_details_dialog.svelte
 msgid "NoteDetailsDialog__value"
 msgstr "NoteDetailsDialog__value"
@@ -1331,7 +1260,6 @@ msgstr "Enter a new name for the folder."
 
 #: src/lib/components/rename_folder_dialog.svelte
 #: src/lib/components/rename_note_dialog.svelte
-#: src/lib/components/rename_note_dialog.svelte
 msgid "Renaming..."
 msgstr "Renaming..."
 
@@ -1363,7 +1291,6 @@ msgstr "Omnibar__spinner"
 msgid "Omnibar__scope"
 msgstr "Omnibar__scope"
 
-#: src/lib/components/omnibar.svelte
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__scope-btn"
 msgstr "Omnibar__scope-btn"
@@ -1422,7 +1349,6 @@ msgid "Omnibar__vault-facet-meta"
 msgstr "Omnibar__vault-facet-meta"
 
 #: src/lib/components/omnibar.svelte
-#: src/lib/components/omnibar.svelte
 msgid "Omnibar__vault-facet-chip"
 msgstr "Omnibar__vault-facet-chip"
 
@@ -1442,43 +1368,25 @@ msgid "Opened --"
 msgstr "Opened --"
 
 #: src/lib/components/omnibar.svelte
-#: src/lib/components/omnibar.svelte
 msgid "Omnibar__item"
 msgstr "Omnibar__item"
 
-#: src/lib/components/omnibar.svelte
-#: src/lib/components/omnibar.svelte
-#: src/lib/components/omnibar.svelte
-#: src/lib/components/omnibar.svelte
-#: src/lib/components/omnibar.svelte
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__item-row"
 msgstr "Omnibar__item-row"
 
 #: src/lib/components/omnibar.svelte
-#: src/lib/components/omnibar.svelte
-#: src/lib/components/omnibar.svelte
-#: src/lib/components/omnibar.svelte
 msgid "Omnibar__item-content"
 msgstr "Omnibar__item-content"
 
-#: src/lib/components/omnibar.svelte
-#: src/lib/components/omnibar.svelte
-#: src/lib/components/omnibar.svelte
-#: src/lib/components/omnibar.svelte
-#: src/lib/components/omnibar.svelte
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__item-title"
 msgstr "Omnibar__item-title"
 
 #: src/lib/components/omnibar.svelte
-#: src/lib/components/omnibar.svelte
-#: src/lib/components/omnibar.svelte
-#: src/lib/components/omnibar.svelte
 msgid "Omnibar__item-path"
 msgstr "Omnibar__item-path"
 
-#: src/lib/components/omnibar.svelte
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__item-snippet"
 msgstr "Omnibar__item-snippet"
@@ -1488,8 +1396,6 @@ msgid "Omnibar__vault-badge"
 msgstr "Omnibar__vault-badge"
 
 #: src/lib/components/omnibar.svelte
-#: src/lib/components/omnibar.svelte
-#: src/lib/components/omnibar.svelte
 msgid "Omnibar__empty"
 msgstr "Omnibar__empty"
 
@@ -1497,7 +1403,6 @@ msgstr "Omnibar__empty"
 msgid "No results across vaults"
 msgstr "No results across vaults"
 
-#: src/lib/components/omnibar.svelte
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__header"
 msgstr "Omnibar__header"
@@ -1507,7 +1412,6 @@ msgstr "Omnibar__header"
 msgid "Recent"
 msgstr "Recent"
 
-#: src/lib/components/omnibar.svelte
 #: src/lib/components/omnibar.svelte
 msgid "Commands"
 msgstr "Commands"
@@ -1521,11 +1425,9 @@ msgid "Omnibar__item-icon"
 msgstr "Omnibar__item-icon"
 
 #: src/lib/components/omnibar.svelte
-#: src/lib/components/omnibar.svelte
 msgid "Omnibar__item-desc"
 msgstr "Omnibar__item-desc"
 
-#: src/lib/components/omnibar.svelte
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__badge"
 msgstr "Omnibar__badge"
@@ -1551,8 +1453,6 @@ msgstr "Type to search across all vaults"
 msgid "Omnibar__footer"
 msgstr "Omnibar__footer"
 
-#: src/lib/components/omnibar.svelte
-#: src/lib/components/omnibar.svelte
 #: src/lib/components/omnibar.svelte
 msgid "Omnibar__hint"
 msgstr "Omnibar__hint"
@@ -1638,26 +1538,21 @@ msgid "Checking..."
 msgstr "Checking..."
 
 #: src/lib/components/settings_dialog.svelte
-#: src/lib/components/settings_dialog.svelte
 msgid "Theme"
 msgstr "Theme"
 
-#: src/lib/components/settings_dialog.svelte
 #: src/lib/components/settings_dialog.svelte
 msgid "Layout"
 msgstr "Layout"
 
 #: src/lib/components/settings_dialog.svelte
-#: src/lib/components/settings_dialog.svelte
 msgid "Files"
 msgstr "Files"
 
 #: src/lib/components/settings_dialog.svelte
-#: src/lib/components/settings_dialog.svelte
 msgid "Misc"
 msgstr "Misc"
 
-#: src/lib/components/settings_dialog.svelte
 #: src/lib/components/settings_dialog.svelte
 msgid "Hotkeys"
 msgstr "Hotkeys"
@@ -1691,43 +1586,21 @@ msgid "SettingsDialog__content"
 msgstr "SettingsDialog__content"
 
 #: src/lib/components/settings_dialog.svelte
-#: src/lib/components/settings_dialog.svelte
-#: src/lib/components/settings_dialog.svelte
-#: src/lib/components/settings_dialog.svelte
-#: src/lib/components/settings_dialog.svelte
-#: src/lib/components/settings_dialog.svelte
 msgid "SettingsDialog__content-header"
 msgstr "SettingsDialog__content-header"
 
-#: src/lib/components/settings_dialog.svelte
-#: src/lib/components/settings_dialog.svelte
-#: src/lib/components/settings_dialog.svelte
 #: src/lib/components/settings_dialog.svelte
 msgid "SettingsDialog__section-content"
 msgstr "SettingsDialog__section-content"
 
 #: src/lib/components/settings_dialog.svelte
-#: src/lib/components/settings_dialog.svelte
-#: src/lib/components/settings_dialog.svelte
-#: src/lib/components/settings_dialog.svelte
-#: src/lib/components/settings_dialog.svelte
-#: src/lib/components/settings_dialog.svelte
 msgid "SettingsDialog__row"
 msgstr "SettingsDialog__row"
 
 #: src/lib/components/settings_dialog.svelte
-#: src/lib/components/settings_dialog.svelte
-#: src/lib/components/settings_dialog.svelte
-#: src/lib/components/settings_dialog.svelte
-#: src/lib/components/settings_dialog.svelte
 msgid "SettingsDialog__label-group"
 msgstr "SettingsDialog__label-group"
 
-#: src/lib/components/settings_dialog.svelte
-#: src/lib/components/settings_dialog.svelte
-#: src/lib/components/settings_dialog.svelte
-#: src/lib/components/settings_dialog.svelte
-#: src/lib/components/settings_dialog.svelte
 #: src/lib/components/settings_dialog.svelte
 msgid "SettingsDialog__label"
 msgstr "SettingsDialog__label"
@@ -1736,10 +1609,6 @@ msgstr "SettingsDialog__label"
 msgid "Max Open Tabs"
 msgstr "Max Open Tabs"
 
-#: src/lib/components/settings_dialog.svelte
-#: src/lib/components/settings_dialog.svelte
-#: src/lib/components/settings_dialog.svelte
-#: src/lib/components/settings_dialog.svelte
 #: src/lib/components/settings_dialog.svelte
 msgid "SettingsDialog__description"
 msgstr "SettingsDialog__description"
@@ -1812,7 +1681,6 @@ msgstr "TabBar__scroll-btn TabBar__scroll-btn--left"
 msgid "Scroll tabs left"
 msgstr "Scroll tabs left"
 
-#: src/lib/components/tab_bar.svelte
 #: src/lib/components/tab_bar.svelte
 msgid "TabBar__scroll-icon"
 msgstr "TabBar__scroll-icon"
@@ -1972,11 +1840,9 @@ msgid "Heavy (700)"
 msgstr "Heavy (700)"
 
 #: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
 msgid "Accent Color"
 msgstr "Accent Color"
 
-#: src/lib/components/theme_settings.svelte
 #: src/lib/components/theme_settings.svelte
 msgid "Default"
 msgstr "Default"
@@ -2026,8 +1892,6 @@ msgid "ColorField__channel-label ColorField__channel-label--pad"
 msgstr "ColorField__channel-label ColorField__channel-label--pad"
 
 #: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
 msgid "ColorField__channel-label"
 msgstr "ColorField__channel-label"
 
@@ -2063,8 +1927,6 @@ msgstr "ColorField__hsl"
 msgid "ColorField__preview"
 msgstr "ColorField__preview"
 
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
 #: src/lib/components/theme_settings.svelte
 msgid "ColorField__channel-input"
 msgstr "ColorField__channel-input"
@@ -2110,30 +1972,9 @@ msgid "Create"
 msgstr "Create"
 
 #: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
 msgid "ThemeSettings__row"
 msgstr "ThemeSettings__row"
 
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
 #: src/lib/components/theme_settings.svelte
 msgid "ThemeSettings__label"
 msgstr "ThemeSettings__label"
@@ -2153,13 +1994,6 @@ msgid "Duplicate this theme to customize it."
 msgstr "Duplicate this theme to customize it."
 
 #: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
 msgid "ThemeSettings__section-header"
 msgstr "ThemeSettings__section-header"
 
@@ -2167,13 +2001,6 @@ msgstr "ThemeSettings__section-header"
 msgid "Interface"
 msgstr "Interface"
 
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
 #: src/lib/components/theme_settings.svelte
 msgid "ThemeSettings__section-content"
 msgstr "ThemeSettings__section-content"
@@ -2191,10 +2018,6 @@ msgid "Mono Font"
 msgstr "Mono Font"
 
 #: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
 msgid "ThemeSettings__row--stacked"
 msgstr "ThemeSettings__row--stacked"
 
@@ -2202,10 +2025,6 @@ msgstr "ThemeSettings__row--stacked"
 msgid "ThemeSettings__color-dot"
 msgstr "ThemeSettings__color-dot"
 
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
 #: src/lib/components/theme_settings.svelte
 msgid "ThemeSettings__badge"
 msgstr "ThemeSettings__badge"
@@ -2272,7 +2091,6 @@ msgid "Blockquotes"
 msgstr "Blockquotes"
 
 #: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
 msgid "Style"
 msgstr "Style"
 
@@ -2281,9 +2099,6 @@ msgid "Border"
 msgstr "Border"
 
 #: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
 msgid "Text"
 msgstr "Text"
 
@@ -2291,8 +2106,6 @@ msgstr "Text"
 msgid "Inline Code"
 msgstr "Inline Code"
 
-#: src/lib/components/theme_settings.svelte
-#: src/lib/components/theme_settings.svelte
 #: src/lib/components/theme_settings.svelte
 msgid "Background"
 msgstr "Background"
@@ -2330,14 +2143,9 @@ msgid "VaultDashboard__body"
 msgstr "VaultDashboard__body"
 
 #: src/lib/components/vault_dashboard_dialog.svelte
-#: src/lib/components/vault_dashboard_dialog.svelte
-#: src/lib/components/vault_dashboard_dialog.svelte
 msgid "VaultDashboard__section"
 msgstr "VaultDashboard__section"
 
-#: src/lib/components/vault_dashboard_dialog.svelte
-#: src/lib/components/vault_dashboard_dialog.svelte
-#: src/lib/components/vault_dashboard_dialog.svelte
 #: src/lib/components/vault_dashboard_dialog.svelte
 msgid "VaultDashboard__section-header"
 msgstr "VaultDashboard__section-header"
@@ -2352,21 +2160,17 @@ msgid "VaultDashboard__stats"
 msgstr "VaultDashboard__stats"
 
 #: src/lib/components/vault_dashboard_dialog.svelte
-#: src/lib/components/vault_dashboard_dialog.svelte
 msgid "VaultDashboard__stat"
 msgstr "VaultDashboard__stat"
 
-#: src/lib/components/vault_dashboard_dialog.svelte
 #: src/lib/components/vault_dashboard_dialog.svelte
 msgid "VaultDashboard__stat-icon"
 msgstr "VaultDashboard__stat-icon"
 
 #: src/lib/components/vault_dashboard_dialog.svelte
-#: src/lib/components/vault_dashboard_dialog.svelte
 msgid "VaultDashboard__stat-value"
 msgstr "VaultDashboard__stat-value"
 
-#: src/lib/components/vault_dashboard_dialog.svelte
 #: src/lib/components/vault_dashboard_dialog.svelte
 msgid "VaultDashboard__stat-label"
 msgstr "VaultDashboard__stat-label"
@@ -2451,17 +2255,9 @@ msgid "VaultDashboard__info-grid"
 msgstr "VaultDashboard__info-grid"
 
 #: src/lib/components/vault_dashboard_dialog.svelte
-#: src/lib/components/vault_dashboard_dialog.svelte
-#: src/lib/components/vault_dashboard_dialog.svelte
-#: src/lib/components/vault_dashboard_dialog.svelte
-#: src/lib/components/vault_dashboard_dialog.svelte
-#: src/lib/components/vault_dashboard_dialog.svelte
 msgid "VaultDashboard__info-label"
 msgstr "VaultDashboard__info-label"
 
-#: src/lib/components/vault_dashboard_dialog.svelte
-#: src/lib/components/vault_dashboard_dialog.svelte
-#: src/lib/components/vault_dashboard_dialog.svelte
 #: src/lib/components/vault_dashboard_dialog.svelte
 msgid "VaultDashboard__info-value"
 msgstr "VaultDashboard__info-value"
@@ -2512,14 +2308,9 @@ msgid "DashboardPanel"
 msgstr "DashboardPanel"
 
 #: src/lib/components/vault_dashboard_panel.svelte
-#: src/lib/components/vault_dashboard_panel.svelte
-#: src/lib/components/vault_dashboard_panel.svelte
 msgid "DashboardPanel__section"
 msgstr "DashboardPanel__section"
 
-#: src/lib/components/vault_dashboard_panel.svelte
-#: src/lib/components/vault_dashboard_panel.svelte
-#: src/lib/components/vault_dashboard_panel.svelte
 #: src/lib/components/vault_dashboard_panel.svelte
 msgid "DashboardPanel__section-title"
 msgstr "DashboardPanel__section-title"
@@ -2529,26 +2320,21 @@ msgid "DashboardPanel__cards"
 msgstr "DashboardPanel__cards"
 
 #: src/lib/components/vault_dashboard_panel.svelte
-#: src/lib/components/vault_dashboard_panel.svelte
 msgid "DashboardPanel__card"
 msgstr "DashboardPanel__card"
 
-#: src/lib/components/vault_dashboard_panel.svelte
 #: src/lib/components/vault_dashboard_panel.svelte
 msgid "DashboardPanel__card-icon"
 msgstr "DashboardPanel__card-icon"
 
 #: src/lib/components/vault_dashboard_panel.svelte
-#: src/lib/components/vault_dashboard_panel.svelte
 msgid "DashboardPanel__card-body"
 msgstr "DashboardPanel__card-body"
 
 #: src/lib/components/vault_dashboard_panel.svelte
-#: src/lib/components/vault_dashboard_panel.svelte
 msgid "DashboardPanel__card-value"
 msgstr "DashboardPanel__card-value"
 
-#: src/lib/components/vault_dashboard_panel.svelte
 #: src/lib/components/vault_dashboard_panel.svelte
 msgid "DashboardPanel__card-label"
 msgstr "DashboardPanel__card-label"
@@ -2586,15 +2372,9 @@ msgid "DashboardPanel__actions"
 msgstr "DashboardPanel__actions"
 
 #: src/lib/components/vault_dashboard_panel.svelte
-#: src/lib/components/vault_dashboard_panel.svelte
-#: src/lib/components/vault_dashboard_panel.svelte
-#: src/lib/components/vault_dashboard_panel.svelte
 msgid "DashboardPanel__action-button"
 msgstr "DashboardPanel__action-button"
 
-#: src/lib/components/vault_dashboard_panel.svelte
-#: src/lib/components/vault_dashboard_panel.svelte
-#: src/lib/components/vault_dashboard_panel.svelte
 #: src/lib/components/vault_dashboard_panel.svelte
 msgid "DashboardPanel__action-icon"
 msgstr "DashboardPanel__action-icon"
@@ -2620,18 +2400,13 @@ msgid "DashboardPanel__info-list"
 msgstr "DashboardPanel__info-list"
 
 #: src/lib/components/vault_dashboard_panel.svelte
-#: src/lib/components/vault_dashboard_panel.svelte
-#: src/lib/components/vault_dashboard_panel.svelte
 msgid "DashboardPanel__info-row"
 msgstr "DashboardPanel__info-row"
 
 #: src/lib/components/vault_dashboard_panel.svelte
-#: src/lib/components/vault_dashboard_panel.svelte
-#: src/lib/components/vault_dashboard_panel.svelte
 msgid "DashboardPanel__info-label"
 msgstr "DashboardPanel__info-label"
 
-#: src/lib/components/vault_dashboard_panel.svelte
 #: src/lib/components/vault_dashboard_panel.svelte
 msgid "DashboardPanel__info-value"
 msgstr "DashboardPanel__info-value"
@@ -2665,16 +2440,13 @@ msgid "VaultPanel__dialog-header"
 msgstr "VaultPanel__dialog-header"
 
 #: src/lib/components/vault_selection_panel.svelte
-#: src/lib/components/vault_selection_panel.svelte
 msgid "Select Vault"
 msgstr "Select Vault"
 
 #: src/lib/components/vault_selection_panel.svelte
-#: src/lib/components/vault_selection_panel.svelte
 msgid "Choose a vault directory or select from recent vaults"
 msgstr "Choose a vault directory or select from recent vaults"
 
-#: src/lib/components/vault_selection_panel.svelte
 #: src/lib/components/vault_selection_panel.svelte
 msgid "VaultPanel__body"
 msgstr "VaultPanel__body"
@@ -2719,7 +2491,6 @@ msgstr "VaultPanel__meta-sep"
 msgid "VaultPanel__vault-actions"
 msgstr "VaultPanel__vault-actions"
 
-#: src/lib/components/vault_selection_panel.svelte
 #: src/lib/components/vault_selection_panel.svelte
 msgid "VaultPanel__icon-btn"
 msgstr "VaultPanel__icon-btn"
@@ -2773,11 +2544,9 @@ msgid "VaultPanel__sections"
 msgstr "VaultPanel__sections"
 
 #: src/lib/components/vault_selection_panel.svelte
-#: src/lib/components/vault_selection_panel.svelte
 msgid "VaultPanel__section"
 msgstr "VaultPanel__section"
 
-#: src/lib/components/vault_selection_panel.svelte
 #: src/lib/components/vault_selection_panel.svelte
 msgid "VaultPanel__section-title"
 msgstr "VaultPanel__section-title"
@@ -2790,7 +2559,6 @@ msgstr "VaultPanel__section-icon"
 msgid "<0/> Pinned"
 msgstr "<0/> Pinned"
 
-#: src/lib/components/vault_selection_panel.svelte
 #: src/lib/components/vault_selection_panel.svelte
 msgid "VaultPanel__list"
 msgstr "VaultPanel__list"
@@ -2944,12 +2712,9 @@ msgid "DragGhost"
 msgstr "DragGhost"
 
 #: src/lib/components/workspace_layout.svelte
-#: src/lib/components/workspace_layout.svelte
-#: src/lib/components/workspace_layout.svelte
 msgid "Refresh"
 msgstr "Refresh"
 
-#: src/lib/components/workspace_layout.svelte
 #: src/lib/components/workspace_layout.svelte
 msgid "Collapse All"
 msgstr "Collapse All"
@@ -2958,7 +2723,6 @@ msgstr "Collapse All"
 msgid "SidebarHeader"
 msgstr "SidebarHeader"
 
-#: src/lib/components/workspace_layout.svelte
 #: src/lib/components/workspace_layout.svelte
 msgid "SidebarHeader__title"
 msgstr "SidebarHeader__title"
@@ -2995,7 +2759,6 @@ msgstr "Clipboard write failed"
 msgid "Failed to copy to clipboard"
 msgstr "Failed to copy to clipboard"
 
-#: src/lib/components/ui/sidebar/sidebar-rail.svelte
 #: src/lib/components/ui/sidebar/sidebar-rail.svelte
 #: src/lib/components/ui/sidebar/sidebar-trigger.svelte
 msgid "Toggle Sidebar"
