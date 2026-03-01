@@ -12,7 +12,7 @@
   import { loadLocale } from "wuchale/load-utils";
   import "../locales/main.loader.svelte.js";
 
-  let locale = $state("en");
+  let locale = $state("fr");
   $effect(() => {
     loadLocale(locale);
   });
