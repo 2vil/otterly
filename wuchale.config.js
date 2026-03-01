@@ -1,18 +1,19 @@
-import { adapter as svelte } from "@wuchale/svelte"
-import { adapter as js } from 'wuchale/adapter-vanilla'
-import { defineConfig } from "wuchale"
+import { adapter as svelte } from "@wuchale/svelte";
+import { adapter as js } from "wuchale/adapter-vanilla";
+import { defineConfig } from "wuchale";
 
 export default defineConfig({
-    locales: ['en', 'fr'],
-    ai: undefined,
-    adapters: {
-        main: svelte({ loader: 'sveltekit' }),
-        js: js({
-            loader: 'vite',
-            files: [
-                'src/**/+{page,layout}.{js,ts}',
-                'src/**/+{page,layout}.server.{js,ts}',
-            ],
-        })
-    }
-})
+  locales: ["en", "fr"],
+  ai: undefined,
+  adapters: {
+    main: svelte({ loader: "sveltekit" }),
+    js: js({
+      loader: "vite",
+      files: [
+        "src/**/+{page,layout}.{js,ts}",
+        "src/**/+{page,layout}.server.{js,ts}",
+        "src/**/utils/**/*.{js,ts}",
+      ],
+    }),
+  },
+});

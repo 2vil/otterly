@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-02-26T08:57:46.598Z\n"
-"PO-Revision-Date: 2026-02-26T08:57:46.598Z\n"
+"POT-Creation-Date: 2026-03-01T19:58:02.755Z\n"
+"PO-Revision-Date: 2026-03-01T19:58:02.755Z\n"
 "Last-Translator: \n"
 "Language: en\n"
 "Language-Team: \n"
@@ -608,6 +608,18 @@ msgstr "GitStatusWidget__state"
 msgid "GitStatusWidget__badge"
 msgstr "GitStatusWidget__badge"
 
+#: src/lib/components/hotkey_key.svelte
+msgid "HotkeyKey"
+msgstr "HotkeyKey"
+
+#: src/lib/components/hotkey_key.svelte
+msgid "HotkeyKey__kbd"
+msgstr "HotkeyKey__kbd"
+
+#: src/lib/components/hotkey_key.svelte
+msgid "HotkeyKey__separator"
+msgstr "HotkeyKey__separator"
+
 #: src/lib/components/help_dialog.svelte
 msgid "Shortcuts"
 msgstr "Shortcuts"
@@ -765,18 +777,6 @@ msgstr "HelpDialog__markdown-label"
 #: src/lib/components/help_dialog.svelte
 msgid "No syntax matching \"{0}\""
 msgstr "No syntax matching \"{0}\""
-
-#: src/lib/components/hotkey_key.svelte
-msgid "HotkeyKey"
-msgstr "HotkeyKey"
-
-#: src/lib/components/hotkey_key.svelte
-msgid "HotkeyKey__kbd"
-msgstr "HotkeyKey__kbd"
-
-#: src/lib/components/hotkey_key.svelte
-msgid "HotkeyKey__separator"
-msgstr "HotkeyKey__separator"
 
 #: src/lib/components/hotkey_recorder_dialog.svelte
 msgid "Control"
@@ -1129,6 +1129,59 @@ msgstr "External"
 msgid "No external links"
 msgstr "No external links"
 
+#: src/lib/components/note_editor.svelte
+msgid "NoteEditor"
+msgstr "NoteEditor"
+
+#: src/lib/components/note_editor.svelte
+msgid "NoteEditor__content"
+msgstr "NoteEditor__content"
+
+#: src/lib/components/note_editor.svelte
+msgid "NoteEditor__empty"
+msgstr "NoteEditor__empty"
+
+#: src/lib/components/note_editor.svelte
+msgid "NoteEditor__empty-content"
+msgstr "NoteEditor__empty-content"
+
+#: src/lib/components/note_editor.svelte
+msgid "NoteEditor__empty-icon"
+msgstr "NoteEditor__empty-icon"
+
+#: src/lib/components/note_editor.svelte
+msgid "NoteEditor__empty-title"
+msgstr "NoteEditor__empty-title"
+
+#: src/lib/components/note_editor.svelte
+msgid "No note open"
+msgstr "No note open"
+
+#: src/lib/components/note_editor.svelte
+msgid "NoteEditor__empty-hint"
+msgstr "NoteEditor__empty-hint"
+
+#: src/lib/components/note_editor.svelte
+msgid "Select a note from the sidebar or create a new one"
+msgstr "Select a note from the sidebar or create a new one"
+
+#: src/lib/components/note_editor.svelte
+msgid "NoteEditor__empty-actions"
+msgstr "NoteEditor__empty-actions"
+
+#: src/lib/components/note_editor.svelte
+#: src/lib/components/vault_dashboard_dialog.svelte
+msgid "<0/> New Note"
+msgstr "<0/> New Note"
+
+#: src/lib/components/note_editor.svelte
+msgid "NoteEditor__empty-shortcut-label"
+msgstr "NoteEditor__empty-shortcut-label"
+
+#: src/lib/components/note_editor.svelte
+msgid "or press"
+msgstr "or press"
+
 #: src/lib/components/note_details_dialog.svelte
 msgid "Note Details"
 msgstr "Note Details"
@@ -1191,59 +1244,6 @@ msgstr "Lines"
 #: src/lib/components/version_history_dialog.svelte
 msgid "Close"
 msgstr "Close"
-
-#: src/lib/components/note_editor.svelte
-msgid "NoteEditor"
-msgstr "NoteEditor"
-
-#: src/lib/components/note_editor.svelte
-msgid "NoteEditor__content"
-msgstr "NoteEditor__content"
-
-#: src/lib/components/note_editor.svelte
-msgid "NoteEditor__empty"
-msgstr "NoteEditor__empty"
-
-#: src/lib/components/note_editor.svelte
-msgid "NoteEditor__empty-content"
-msgstr "NoteEditor__empty-content"
-
-#: src/lib/components/note_editor.svelte
-msgid "NoteEditor__empty-icon"
-msgstr "NoteEditor__empty-icon"
-
-#: src/lib/components/note_editor.svelte
-msgid "NoteEditor__empty-title"
-msgstr "NoteEditor__empty-title"
-
-#: src/lib/components/note_editor.svelte
-msgid "No note open"
-msgstr "No note open"
-
-#: src/lib/components/note_editor.svelte
-msgid "NoteEditor__empty-hint"
-msgstr "NoteEditor__empty-hint"
-
-#: src/lib/components/note_editor.svelte
-msgid "Select a note from the sidebar or create a new one"
-msgstr "Select a note from the sidebar or create a new one"
-
-#: src/lib/components/note_editor.svelte
-msgid "NoteEditor__empty-actions"
-msgstr "NoteEditor__empty-actions"
-
-#: src/lib/components/note_editor.svelte
-#: src/lib/components/vault_dashboard_dialog.svelte
-msgid "<0/> New Note"
-msgstr "<0/> New Note"
-
-#: src/lib/components/note_editor.svelte
-msgid "NoteEditor__empty-shortcut-label"
-msgstr "NoteEditor__empty-shortcut-label"
-
-#: src/lib/components/note_editor.svelte
-msgid "or press"
-msgstr "or press"
 
 #: src/lib/components/rename_folder_dialog.svelte
 #: src/lib/components/rename_note_dialog.svelte
@@ -2118,6 +2118,147 @@ msgstr "Code Blocks"
 msgid "Highlights"
 msgstr "Highlights"
 
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel"
+msgstr "DashboardPanel"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__section"
+msgstr "DashboardPanel__section"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__section-title"
+msgstr "DashboardPanel__section-title"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "Overview"
+msgstr "Overview"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__cards"
+msgstr "DashboardPanel__cards"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__card"
+msgstr "DashboardPanel__card"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__card-icon"
+msgstr "DashboardPanel__card-icon"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__card-body"
+msgstr "DashboardPanel__card-body"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__card-value"
+msgstr "DashboardPanel__card-value"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__card-label"
+msgstr "DashboardPanel__card-label"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "Notes"
+msgstr "Notes"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "Folders"
+msgstr "Folders"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "Recent Notes"
+msgstr "Recent Notes"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__recent-list"
+msgstr "DashboardPanel__recent-list"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__recent-item"
+msgstr "DashboardPanel__recent-item"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__recent-name"
+msgstr "DashboardPanel__recent-name"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__recent-time"
+msgstr "DashboardPanel__recent-time"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__empty"
+msgstr "DashboardPanel__empty"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "No recent notes yet"
+msgstr "No recent notes yet"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "Quick Actions"
+msgstr "Quick Actions"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__actions"
+msgstr "DashboardPanel__actions"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__action-button"
+msgstr "DashboardPanel__action-button"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__action-icon"
+msgstr "DashboardPanel__action-icon"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "Search Vault"
+msgstr "Search Vault"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "Reindex Vault"
+msgstr "Reindex Vault"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "View Tags"
+msgstr "View Tags"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__section DashboardPanel__section--info"
+msgstr "DashboardPanel__section DashboardPanel__section--info"
+
+#: src/lib/components/vault_dashboard_dialog.svelte
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "Vault Info"
+msgstr "Vault Info"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__info-list"
+msgstr "DashboardPanel__info-list"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__info-row"
+msgstr "DashboardPanel__info-row"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__info-label"
+msgstr "DashboardPanel__info-label"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__info-value"
+msgstr "DashboardPanel__info-value"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "DashboardPanel__info-value DashboardPanel__info-value--mono"
+msgstr "DashboardPanel__info-value DashboardPanel__info-value--mono"
+
+#: src/lib/components/vault_dashboard_panel.svelte
+msgid "Recent Size"
+msgstr "Recent Size"
+
 #: src/lib/components/vault_dashboard_dialog.svelte
 msgid "VaultDashboard"
 msgstr "VaultDashboard"
@@ -2151,11 +2292,6 @@ msgid "VaultDashboard__section-header"
 msgstr "VaultDashboard__section-header"
 
 #: src/lib/components/vault_dashboard_dialog.svelte
-#: src/lib/components/vault_dashboard_panel.svelte
-msgid "Overview"
-msgstr "Overview"
-
-#: src/lib/components/vault_dashboard_dialog.svelte
 msgid "VaultDashboard__stats"
 msgstr "VaultDashboard__stats"
 
@@ -2174,11 +2310,6 @@ msgstr "VaultDashboard__stat-value"
 #: src/lib/components/vault_dashboard_dialog.svelte
 msgid "VaultDashboard__stat-label"
 msgstr "VaultDashboard__stat-label"
-
-#: src/lib/components/vault_dashboard_dialog.svelte
-#: src/lib/components/vault_dashboard_panel.svelte
-msgid "Quick Actions"
-msgstr "Quick Actions"
 
 #: src/lib/components/vault_dashboard_dialog.svelte
 msgid "VaultDashboard__actions"
@@ -2237,18 +2368,8 @@ msgid "VaultDashboard__empty-text"
 msgstr "VaultDashboard__empty-text"
 
 #: src/lib/components/vault_dashboard_dialog.svelte
-#: src/lib/components/vault_dashboard_panel.svelte
-msgid "No recent notes yet"
-msgstr "No recent notes yet"
-
-#: src/lib/components/vault_dashboard_dialog.svelte
 msgid "VaultDashboard__section VaultDashboard__section--info"
 msgstr "VaultDashboard__section VaultDashboard__section--info"
-
-#: src/lib/components/vault_dashboard_dialog.svelte
-#: src/lib/components/vault_dashboard_panel.svelte
-msgid "Vault Info"
-msgstr "Vault Info"
 
 #: src/lib/components/vault_dashboard_dialog.svelte
 msgid "VaultDashboard__info-grid"
@@ -2265,11 +2386,6 @@ msgstr "VaultDashboard__info-value"
 #: src/lib/components/vault_dashboard_dialog.svelte
 msgid "VaultDashboard__info-value VaultDashboard__info-value--mono"
 msgstr "VaultDashboard__info-value VaultDashboard__info-value--mono"
-
-#: src/lib/components/vault_dashboard_dialog.svelte
-#: src/lib/components/vault_dashboard_panel.svelte
-msgid "Notes"
-msgstr "Notes"
 
 #: src/lib/components/vault_dashboard_dialog.svelte
 msgid "Created"
@@ -2302,122 +2418,6 @@ msgstr "VaultDashboard__info-status-icon VaultDashboard__info-status-icon--unava
 #: src/lib/components/vault_dashboard_dialog.svelte
 msgid "<0/> Unavailable"
 msgstr "<0/> Unavailable"
-
-#: src/lib/components/vault_dashboard_panel.svelte
-msgid "DashboardPanel"
-msgstr "DashboardPanel"
-
-#: src/lib/components/vault_dashboard_panel.svelte
-msgid "DashboardPanel__section"
-msgstr "DashboardPanel__section"
-
-#: src/lib/components/vault_dashboard_panel.svelte
-msgid "DashboardPanel__section-title"
-msgstr "DashboardPanel__section-title"
-
-#: src/lib/components/vault_dashboard_panel.svelte
-msgid "DashboardPanel__cards"
-msgstr "DashboardPanel__cards"
-
-#: src/lib/components/vault_dashboard_panel.svelte
-msgid "DashboardPanel__card"
-msgstr "DashboardPanel__card"
-
-#: src/lib/components/vault_dashboard_panel.svelte
-msgid "DashboardPanel__card-icon"
-msgstr "DashboardPanel__card-icon"
-
-#: src/lib/components/vault_dashboard_panel.svelte
-msgid "DashboardPanel__card-body"
-msgstr "DashboardPanel__card-body"
-
-#: src/lib/components/vault_dashboard_panel.svelte
-msgid "DashboardPanel__card-value"
-msgstr "DashboardPanel__card-value"
-
-#: src/lib/components/vault_dashboard_panel.svelte
-msgid "DashboardPanel__card-label"
-msgstr "DashboardPanel__card-label"
-
-#: src/lib/components/vault_dashboard_panel.svelte
-msgid "Folders"
-msgstr "Folders"
-
-#: src/lib/components/vault_dashboard_panel.svelte
-msgid "Recent Notes"
-msgstr "Recent Notes"
-
-#: src/lib/components/vault_dashboard_panel.svelte
-msgid "DashboardPanel__recent-list"
-msgstr "DashboardPanel__recent-list"
-
-#: src/lib/components/vault_dashboard_panel.svelte
-msgid "DashboardPanel__recent-item"
-msgstr "DashboardPanel__recent-item"
-
-#: src/lib/components/vault_dashboard_panel.svelte
-msgid "DashboardPanel__recent-name"
-msgstr "DashboardPanel__recent-name"
-
-#: src/lib/components/vault_dashboard_panel.svelte
-msgid "DashboardPanel__recent-time"
-msgstr "DashboardPanel__recent-time"
-
-#: src/lib/components/vault_dashboard_panel.svelte
-msgid "DashboardPanel__empty"
-msgstr "DashboardPanel__empty"
-
-#: src/lib/components/vault_dashboard_panel.svelte
-msgid "DashboardPanel__actions"
-msgstr "DashboardPanel__actions"
-
-#: src/lib/components/vault_dashboard_panel.svelte
-msgid "DashboardPanel__action-button"
-msgstr "DashboardPanel__action-button"
-
-#: src/lib/components/vault_dashboard_panel.svelte
-msgid "DashboardPanel__action-icon"
-msgstr "DashboardPanel__action-icon"
-
-#: src/lib/components/vault_dashboard_panel.svelte
-msgid "Search Vault"
-msgstr "Search Vault"
-
-#: src/lib/components/vault_dashboard_panel.svelte
-msgid "Reindex Vault"
-msgstr "Reindex Vault"
-
-#: src/lib/components/vault_dashboard_panel.svelte
-msgid "View Tags"
-msgstr "View Tags"
-
-#: src/lib/components/vault_dashboard_panel.svelte
-msgid "DashboardPanel__section DashboardPanel__section--info"
-msgstr "DashboardPanel__section DashboardPanel__section--info"
-
-#: src/lib/components/vault_dashboard_panel.svelte
-msgid "DashboardPanel__info-list"
-msgstr "DashboardPanel__info-list"
-
-#: src/lib/components/vault_dashboard_panel.svelte
-msgid "DashboardPanel__info-row"
-msgstr "DashboardPanel__info-row"
-
-#: src/lib/components/vault_dashboard_panel.svelte
-msgid "DashboardPanel__info-label"
-msgstr "DashboardPanel__info-label"
-
-#: src/lib/components/vault_dashboard_panel.svelte
-msgid "DashboardPanel__info-value"
-msgstr "DashboardPanel__info-value"
-
-#: src/lib/components/vault_dashboard_panel.svelte
-msgid "DashboardPanel__info-value DashboardPanel__info-value--mono"
-msgstr "DashboardPanel__info-value DashboardPanel__info-value--mono"
-
-#: src/lib/components/vault_dashboard_panel.svelte
-msgid "Recent Size"
-msgstr "Recent Size"
 
 #: src/lib/components/vault_dialog.svelte
 msgid "VaultDialog"
@@ -2771,3 +2771,26 @@ msgstr "Sidebar"
 #: src/lib/components/ui/sidebar/sidebar.svelte
 msgid "Displays the mobile sidebar."
 msgstr "Displays the mobile sidebar."
+
+#: src/lib/utils/error_message.ts
+msgid "Unknown error"
+msgstr "Unknown error"
+
+#: src/lib/utils/relative_time.ts
+msgid "just now"
+msgstr "just now"
+
+#. 0: String(minutes)
+#: src/lib/utils/relative_time.ts
+msgid "{0}m ago"
+msgstr "{0}m ago"
+
+#. 0: String(hours)
+#: src/lib/utils/relative_time.ts
+msgid "{0}h ago"
+msgstr "{0}h ago"
+
+#. 0: String(days)
+#: src/lib/utils/relative_time.ts
+msgid "{0}d ago"
+msgstr "{0}d ago"
